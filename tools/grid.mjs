@@ -1,0 +1,4 @@
+// node grid.mjs out.png w h a.png b.png …  puts screenshots side by side
+import fs from 'node:fs'; import { spawnSync } from 'node:child_process';
+const [out, w, h, ...f] = process.argv.slice(2), S = process.env.SCRATCH, html = '<body style="margin:0;display:flex;gap:8px;background:#888">' + f.map(p => `<img src="data:image/png;base64,${fs.readFileSync(p).toString('base64')}" width=${w} height=${h}>`).join(''), page = S + '/grid-' + process.pid + '.html', cfg = S + '/grid-' + process.pid + '.json';
+fs.writeFileSync(page, '<!DOCTYPE html>' + html); fs.writeFileSync(cfg, JSON.stringify({ url: 'file://' + page, w: f.length * (+w + 8) - 8, h: +h, dpr: 1, mobile: false, limit: 12, steps: [{ wait: 350 }, { shot: out }] })); console.log(spawnSync('node', ['shot.mjs', cfg], { encoding: 'utf8' }).stdout.trim());

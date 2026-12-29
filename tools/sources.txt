@@ -1,0 +1,28 @@
+# Where the originals in raw/ came from. They are not in this repository; put them back to rebuild the models.
+# raw/vet-atlas    https://github.com/ketbome/vet-atlas
+# raw/human-atlas  https://github.com/ashemag/human-atlas
+# raw/new/<name>/model.glb:
+z-splanchnology https://huggingface.co/datasets/allenai/objaverse/resolve/main/glbs/000-127/5cfafb312f504815aa3fec55735607a6.glb
+cat-fripouille https://huggingface.co/datasets/allenai/objaverse/resolve/main/glbs/000-125/0ab14bf98e754f8d90fe1bf1c84ca66c.glb
+cow-boisvert https://huggingface.co/datasets/allenai/objaverse/resolve/main/glbs/000-042/99d333e3b4e4470a8d7d38436489c001.glb
+cow-rocket95 https://huggingface.co/datasets/allenai/objaverse/resolve/main/glbs/000-089/dfa314a5b6bb4ec6b3fdbdc2ab59cbad.glb
+horse-agrippa https://huggingface.co/datasets/allenai/objaverse/resolve/main/glbs/000-142/9589c8dad61841e4ab409695288a9518.glb
+horse-stabel https://huggingface.co/datasets/allenai/objaverse/resolve/main/glbs/000-014/cd75d662c61e47be9b7eed198bbc4653.glb
+dog-doberman https://huggingface.co/datasets/allenai/objaverse/resolve/main/glbs/000-082/2f9986e6ba4345fdabf71ed43c1086dd.glb
+dog-misiyuk https://huggingface.co/datasets/allenai/objaverse/resolve/main/glbs/000-116/a89b49b3d9c647a8805d8d5287f47f48.glb
+man-mandrake https://huggingface.co/datasets/allenai/objaverse/resolve/main/glbs/000-104/9311f4f8fa1a4fe4bb0027ff7e8fd795.glb
+man-ecorche https://huggingface.co/datasets/allenai/objaverse/resolve/main/glbs/000-122/ab11ebff89224f03bd75efede1164cf6.glb
+heart-freddan https://huggingface.co/datasets/allenai/objaverse/resolve/main/glbs/000-095/3342c8c438904ee2b3b6b68fedf30531.glb
+guts-sundberg https://huggingface.co/datasets/allenai/objaverse/resolve/main/glbs/000-137/8a1ca8e3ca224cdeb9264674416bde38.glb
+brain-johansson https://huggingface.co/datasets/allenai/objaverse/resolve/main/glbs/000-056/0aa0e33c5c854d1bab7bac9e1c7acaec.glb
+hra-heart https://cdn.humanatlas.io/digital-objects/ref-organ/heart-male/v1.3/assets/3d-vh-m-heart.glb
+hra-lung https://cdn.humanatlas.io/digital-objects/ref-organ/lung-male/v1.4/assets/3d-vh-m-lung.glb
+hra-liver https://cdn.humanatlas.io/digital-objects/ref-organ/liver-male/v1.2/assets/3d-vh-m-liver.glb
+hra-kidney-l https://cdn.humanatlas.io/digital-objects/ref-organ/kidney-male-left/v1.3/assets/3d-vh-m-kidney-l.glb
+hra-kidney-r https://cdn.humanatlas.io/digital-objects/ref-organ/kidney-male-right/v1.3/assets/3d-vh-m-kidney-r.glb
+hra-colon https://cdn.humanatlas.io/digital-objects/ref-organ/large-intestine-male/v1.3/assets/3d-sbu-m-large-intestine.glb
+hra-gut https://cdn.humanatlas.io/digital-objects/ref-organ/small-intestine-male/v1.2/assets/3d-vh-m-small-intestine.glb
+hra-pancreas https://cdn.humanatlas.io/digital-objects/ref-organ/pancreas-male/v1.3/assets/3d-vh-m-pancreas.glb
+hra-spleen https://cdn.humanatlas.io/digital-objects/ref-organ/spleen-male/v1.3/assets/3d-vh-m-spleen.glb
+hra-brain https://cdn.humanatlas.io/digital-objects/ref-organ/brain-male/v1.4/assets/3d-allen-m-brain.glb
+hra-skin https://cdn.humanatlas.io/digital-objects/ref-organ/skin-male/v1.4/assets/3d-vh-m-skin.glb

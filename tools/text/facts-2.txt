@@ -1,0 +1,583 @@
+# skull
+cat
+r У саблезубых кошек клыки вырастали до 28 сантиметров. Это в три раза длиннее всей этой головы.
+e Sabre-toothed cats had fangs up to 28 centimetres long. That is three times the length of this whole head.
+d Säbelzahnkatzen hatten bis zu 28 Zentimeter lange Eckzähne. Das ist dreimal so lang wie dieser ganze Kopf.
+r Боковые зубы кошки режут мясо, как ножницы. Жевать она почти не умеет.
+e A cat's side teeth cut meat like scissors. It can hardly chew.
+d Die Seitenzähne der Katze schneiden Fleisch wie eine Schere. Kauen kann sie kaum.
+dog
+r У щенка 28 молочных зубов. К полугоду они сменяются на 42 взрослых.
+e A puppy has 28 milk teeth. By six months they are replaced by 42 adult ones.
+d Ein Welpe hat 28 Milchzähne. Mit etwa einem halben Jahr sind es 42 bleibende.
+r У мопса столько же зубов, сколько у овчарки. Просто им очень тесно.
+e A pug has as many teeth as a shepherd dog. They are just very squashed.
+d Ein Mops hat genauso viele Zähne wie ein Schäferhund. Sie haben nur viel weniger Platz.
+horse
+r По зубам узнают возраст лошади. Отсюда поговорка «дарёному коню в зубы не смотрят».
+e You can tell a horse's age from its teeth. Hence the saying "Don't look a gift horse in the mouth".
+d Am Gebiss erkennt man das Alter eines Pferdes. Daher das Sprichwort: „Einem geschenkten Gaul schaut man nicht ins Maul.“
+r Зубы лошади стираются о траву, но всю жизнь понемногу выдвигаются из челюсти.
+e Grass wears a horse's teeth down, but they keep sliding out of the jaw a little all its life.
+d Gras nutzt die Pferdezähne ab, aber sie schieben sich ein Leben lang nach.
+cow
+r Внутри рогов у взрослой коровы есть пустота. Она соединена с полостями носа.
+e In a grown cow the horns are hollow inside, and the hollow is linked to the cavities of the nose.
+d Bei einer erwachsenen Kuh sind die Hörner innen hohl und mit den Nasenhöhlen verbunden.
+r Голова огромная, но мозг занимает в ней совсем немного места. Остальное — челюсти, нос и пазухи.
+e The head is huge, but the brain takes up only a little of it. The rest is jaws, nose and air spaces.
+d Der Kopf ist riesig, aber das Gehirn braucht nur wenig Platz. Der Rest sind Kiefer, Nase und Hohlräume.
+human
+r У младенца на голове есть мягкое место, родничок. Кости срастаются там к двум годам.
+e A baby has a soft spot on top of its head. The bones there close up by the age of two.
+d Ein Baby hat oben am Kopf eine weiche Stelle, die Fontanelle. Bis zum Alter von zwei Jahren schließt sie sich.
+r Почти все кости черепа держатся намертво. Двигается только нижняя челюсть.
+e Almost all the skull bones are locked together. Only the lower jaw moves.
+d Fast alle Schädelknochen sind fest verbunden. Bewegen lässt sich nur der Unterkiefer.
+# mandible
+cat
+r Когда кошка видит птицу за окном, она часто стучит зубами. Зачем, до сих пор точно не знают.
+e When a cat sees a bird through the window, its teeth often chatter. Nobody knows exactly why.
+d Sieht eine Katze einen Vogel vor dem Fenster, klappert sie oft mit den Zähnen. Warum, weiß man bis heute nicht genau.
+dog
+r Щенки учатся кусать мягко, когда играют друг с другом. Если больно, братик взвизгнет.
+e Puppies learn to bite gently by playing together. If it hurts, a brother or sister yelps.
+d Welpen lernen beim Spielen, sanft zu beißen. Tut es weh, quietscht das Geschwisterchen.
+horse
+r Нижняя челюсть лошади уже верхней. Поэтому она жуёт то левой стороной, то правой.
+e A horse's lower jaw is narrower than the upper one, so it chews on the left side or the right, never both.
+d Der Unterkiefer ist schmaler als der Oberkiefer. Deshalb kaut das Pferd mal links, mal rechts.
+cow
+r Пока корова жуёт, она выделяет больше ста литров слюны в день.
+e While chewing, a cow makes more than a hundred litres of saliva a day.
+d Beim Kauen bildet eine Kuh mehr als hundert Liter Speichel am Tag.
+human
+r Подбородок есть только у человека. Ни у шимпанзе, ни у неандертальцев его не было.
+e Only modern humans have a chin. Neither chimpanzees nor Neanderthals ever had one.
+d Ein Kinn hat nur der Mensch. Weder Schimpansen noch Neandertaler hatten eins.
+all
+r Нащупай сустав перед ухом и открой рот. Чувствуешь, как челюсть скользит?
+e Find the joint in front of your ear and open your mouth. Can you feel the jaw sliding?
+d Fühl mal das Gelenk vor deinem Ohr und öffne den Mund. Spürst du, wie der Kiefer gleitet?
+# teeth
+horse
+r Коренной зуб молодой лошади длиной почти с твой палец. Снаружи видно только кончик.
+e A young horse's cheek tooth is almost as long as your finger. Only the tip shows.
+d Der Backenzahn eines jungen Pferdes ist fast so lang wie dein Finger. Man sieht nur die Spitze.
+cow
+r Нижние передние зубы коровы чуть шатаются, и это нормально. Так они не ранят твёрдую подушечку сверху.
+e A cow's lower front teeth wobble a little, and that is normal. This way they do not hurt the hard pad above.
+d Die unteren Schneidezähne der Kuh wackeln ein bisschen, und das ist normal. So verletzen sie die harte Platte oben nicht.
+all
+r Эмаль зубов — самое твёрдое вещество в теле. Она твёрже костей.
+e Tooth enamel is the hardest thing in the body. It is harder than bone.
+d Zahnschmelz ist das härteste Material im Körper. Er ist härter als Knochen.
+r Акула меняет за жизнь тысячи зубов. А мы и наши звери — только один раз.
+e A shark goes through thousands of teeth in its life. We and our animals change them only once.
+d Ein Hai wechselt in seinem Leben Tausende Zähne. Wir und unsere Tiere nur ein einziges Mal.
+# hyoid
+cat
+r У кошки эта косточка твёрдая, а у льва часть её упругая. Может быть, поэтому кошка мурлычет, а лев рычит.
+e In a cat this bone is hard, in a lion part of it is stretchy. Maybe that is why cats purr and lions roar.
+d Bei der Katze ist dieser Knochen fest, beim Löwen teils elastisch. Vielleicht schnurrt die Katze deshalb, und der Löwe brüllt.
+human
+r Это единственная кость, которая не касается других. Она висит на мышцах и связках.
+e This is the only bone that touches no other bone. It hangs from muscles and ligaments.
+d Das ist der einzige Knochen, der keinen anderen berührt. Er hängt an Muskeln und Bändern.
+r Она держит основание языка. Без неё не получилось бы говорить и глотать.
+e It anchors the base of the tongue. Without it you could not talk or swallow.
+d Er hält den Zungengrund. Ohne ihn könntest du nicht sprechen und schlucken.
+cat,dog,horse,cow
+r У животных это целая цепочка косточек. Она подвешена к черепу возле уха, как качели.
+e In animals it is a whole chain of little bones, hung from the skull near the ear like a swing.
+d Bei Tieren ist es eine ganze Kette kleiner Knochen, die neben dem Ohr am Schädel hängt wie eine Schaukel.
+dog,horse,cow
+r Когда зверь глотает, косточка быстро подпрыгивает вверх и закрывает путь к лёгким.
+e When an animal swallows, this bone hops up and helps close the way to the lungs.
+d Beim Schlucken hüpft der Knochen nach oben und hilft, den Weg zur Lunge zu verschließen.
+# cervical
+all
+r Первый позвонок зовут атлант, как титана, который держал небо. А он держит голову.
+e The first vertebra is called the atlas, after the titan who held up the sky. This one holds up the head.
+d Der erste Wirbel heißt Atlas, wie der Riese, der den Himmel trug. Er trägt den Kopf.
+r Первым позвонком ты киваешь «да», а вторым качаешь головой «нет».
+e You nod "yes" with the first vertebra and shake your head "no" with the second.
+d Mit dem ersten Wirbel nickst du „Ja“, mit dem zweiten schüttelst du „Nein“.
+r Семь позвонков есть даже у жирафа. Исключений мало: это ленивцы и ламантины.
+e Even a giraffe has seven. There are very few exceptions, such as sloths and manatees.
+d Sogar die Giraffe hat sieben. Ausnahmen gibt es kaum: Faultiere und Seekühe.
+# thoracic
+dog
+r Рост собаки меряют до холки, это верх грудных позвонков. Самый высокий пёс, дог Зевс, был там почти 1 метр 12 сантиметров.
+e A dog is measured up to the withers, the top of the chest vertebrae. The tallest dog, a Great Dane called Zeus, stood almost 1.12 metres there.
+d Die Größe eines Hundes misst man bis zum Widerrist, oben an den Brustwirbeln. Die Dogge Zeus war dort fast 1,12 Meter hoch.
+cat
+r Когда кошка падает, она сначала поворачивает перед, потом зад и приземляется на лапы.
+e When a cat falls, it turns its front half first, then its back half, and lands on its feet.
+d Fällt eine Katze, dreht sie erst den vorderen Teil, dann den hinteren und landet auf den Pfoten.
+horse
+r Рост лошади меряют до холки. Самый высокий конь, Сэмпсон, был в ней 2 метра 19 сантиметров.
+e A horse is measured up to the withers. The tallest ever, Sampson, stood 2.19 metres there.
+d Die Größe eines Pferdes misst man bis zum Widerrist. Das größte, Sampson, war dort 2,19 Meter hoch.
+cow
+r У бизона эти отростки такие длинные, что из них получается горб.
+e In a bison these spines are so long that they form its hump.
+d Beim Bison sind diese Fortsätze so lang, dass daraus sein Buckel wird.
+human
+r Проведи пальцами по спине. Бугорки посередине и есть отростки позвонков.
+e Run your fingers down your back. The bumps in the middle are the tips of your vertebrae.
+d Fahr mit den Fingern über deinen Rücken. Die Höcker in der Mitte sind die Spitzen der Wirbel.
+all
+r Внутри позвонков есть канал. По нему от мозга ко всему телу идёт спинной мозг.
+e There is a tunnel through the vertebrae. The spinal cord runs in it from the brain to the whole body.
+d Durch die Wirbel führt ein Kanal. Darin läuft das Rückenmark vom Gehirn in den ganzen Körper.
+# lumbar
+cat
+r На бегу кошка сгибает и выпрямляет поясницу, как лук. Так каждый прыжок становится длиннее.
+e When a cat runs, its lower back bends and straightens like a bow. That makes every leap longer.
+d Beim Rennen biegt und streckt die Katze den Rücken wie einen Bogen. So wird jeder Sprung länger.
+dog
+r У таксы столько же позвонков, сколько у овчарки. Длинной она кажется из-за коротких ног.
+e A dachshund has as many vertebrae as a shepherd dog. It only looks long because its legs are short.
+d Ein Dackel hat genauso viele Wirbel wie ein Schäferhund. Lang wirkt er nur, weil seine Beine kurz sind.
+horse
+r У некоторых арабских лошадей на один поясничный позвонок и на одну пару рёбер меньше.
+e Some Arabian horses have one lumbar vertebra and one pair of ribs fewer.
+d Manche Araberpferde haben einen Lendenwirbel und ein Rippenpaar weniger.
+cow
+r Поясница у коровы держит огромный живот, поэтому почти не гнётся.
+e A cow's lower back carries a huge belly, so it hardly bends.
+d Die Lende der Kuh trägt einen riesigen Bauch. Deshalb biegt sie sich kaum.
+human
+r У шимпанзе здесь обычно четыре позвонка, у нас пять. Изгиб помогает стоять прямо.
+e Chimpanzees usually have four vertebrae here, we have five. The curve helps us stand upright.
+d Schimpansen haben hier meist vier Wirbel, wir fünf. Die Biegung hilft uns, aufrecht zu stehen.
+all
+r Чем ниже позвонок, тем он толще: на нём лежит больше веса.
+e The lower the vertebra, the thicker it is, because it carries more weight.
+d Je weiter hinten ein Wirbel sitzt, desto kräftiger ist er, denn er trägt mehr Gewicht.
+# sacrum
+all
+r По-латыни она называется «священная кость». Почему, спорят до сих пор.
+e Its Latin name means "holy bone". People still argue about why.
+d Auf Lateinisch heißt er „heiliger Knochen“. Warum, darüber streitet man bis heute.
+r У кошки и собаки здесь срослись три позвонка, у лошади, коровы и человека — пять.
+e In cats and dogs three vertebrae have fused here. In horses, cows and humans it is five.
+d Bei Katze und Hund sind hier drei Wirbel verwachsen, bei Pferd, Kuh und Mensch fünf.
+human
+r У ребёнка это пять отдельных позвонков. Они срастаются только к двадцати пяти годам.
+e In a child these are five separate vertebrae. They fuse only by about the age of twenty-five.
+d Bei Kindern sind es noch fünf einzelne Wirbel. Erst mit etwa fünfundzwanzig sind sie verwachsen.
+# caudal
+cat
+r В хвосте прячется почти десятая часть всех костей кошки.
+e Almost a tenth of all the cat's bones are hidden in its tail.
+d Fast ein Zehntel aller Katzenknochen steckt im Schwanz.
+dog
+r Бывают щенки, которые рождаются с коротким хвостиком. Так распорядился один-единственный ген.
+e Some puppies are born with a stubby tail. A single gene decides that.
+d Manche Welpen kommen mit einem Stummelschwanz zur Welt. Dafür sorgt ein einziges Gen.
+horse
+r Косточки заканчиваются примерно на трети хвоста. Дальше только волосы.
+e The bones end about a third of the way down the tail. The rest is only hair.
+d Die Knochen reichen nur etwa ein Drittel des Schweifs hinunter. Danach kommen nur noch Haare.
+cow
+r Хвост гнётся во все стороны, поэтому корова может хлестнуть муху даже на боку.
+e The tail bends every way, so a cow can swat a fly even on its side.
+d Der Schwanz biegt sich in alle Richtungen. So trifft die Kuh sogar eine Fliege an der Seite.
+all
+r У зародыша человека тоже есть хвостик. Он исчезает задолго до рождения.
+e A human embryo has a little tail too. It disappears long before birth.
+d Auch ein menschlicher Embryo hat ein Schwänzchen. Es verschwindet lange vor der Geburt.
+# discs
+all
+r Космонавты в полёте вырастают на несколько сантиметров: без тяжести диски расправляются.
+e Astronauts grow a few centimetres in space. Without gravity the discs puff up.
+d Astronauten wachsen im All um ein paar Zentimeter. Ohne Schwerkraft dehnen sich die Scheiben aus.
+r Внутри диска мягкая серединка, почти целиком из воды.
+e Inside each disc is a soft centre that is mostly water.
+d In jeder Scheibe steckt ein weicher Kern, der fast nur aus Wasser besteht.
+# sternum
+all
+r У птиц на грудине большой гребень. К нему крепятся мышцы крыльев.
+e Birds have a big keel on the breastbone. The wing muscles are fixed to it.
+d Vögel haben am Brustbein einen großen Kamm. Daran sitzen die Flugmuskeln.
+human
+r Она похожа на маленький меч: у неё есть рукоятка и острый кончик.
+e It looks like a little sword, with a handle and a pointed tip.
+d Es sieht aus wie ein kleines Schwert, mit Griff und Spitze.
+cat,dog
+r У кошки и собаки грудина собрана из восьми маленьких косточек, как бусы.
+e In cats and dogs the breastbone is made of eight little bones, like a string of beads.
+d Bei Katze und Hund besteht das Brustbein aus acht kleinen Knochen, wie eine Perlenkette.
+horse,cow
+r У лошади она похожа на киль лодки, а у коровы широкая и плоская.
+e In a horse it looks like the keel of a boat, in a cow it is wide and flat.
+d Beim Pferd sieht es aus wie ein Bootskiel, bei der Kuh ist es breit und flach.
+# ribs
+cat
+r Последнее, тринадцатое ребро у кошки ни к чему не прикреплено спереди.
+e A cat's last rib, the thirteenth, is not attached to anything in front.
+d Die letzte, dreizehnte Rippe der Katze ist vorn nirgends befestigt.
+dog
+r У борзых клетка очень глубокая: туда помещаются большое сердце и лёгкие спринтера.
+e Greyhounds have a very deep chest, with room for a sprinter's big heart and lungs.
+d Windhunde haben einen sehr tiefen Brustkorb. Da passen das große Herz und die Lunge eines Sprinters hinein.
+horse
+r Восемь пар рёбер держатся за грудину. Остальные десять свободнее и помогают глубоко дышать.
+e Eight pairs of ribs are fixed to the breastbone. The other ten are freer and help the horse breathe deeply.
+d Acht Rippenpaare sitzen fest am Brustbein. Die anderen zehn sind freier und helfen beim tiefen Atmen.
+cow
+r Под рёбрами слева прячется рубец. Поэтому корова сыта, если бок у неё круглый.
+e The rumen hides under the left ribs. A round left side means a full cow.
+d Unter den linken Rippen liegt der Pansen. Ist die linke Seite rund, ist die Kuh satt.
+human
+r Примерно один человек из двухсот рождается с лишним ребром на шее.
+e About one person in two hundred is born with an extra rib in the neck.
+d Etwa einer von zweihundert Menschen hat von Geburt an eine zusätzliche Rippe am Hals.
+all
+r Человек вдыхает больше двадцати тысяч раз в день. И каждый раз рёбра поднимаются.
+e You breathe in more than twenty thousand times a day, and your ribs rise every time.
+d Du atmest mehr als zwanzigtausendmal am Tag ein. Und jedes Mal heben sich die Rippen.
+# clavicle
+cat
+r Куда пролезла голова, туда пролезет и вся кошка: плечи ей почти не мешают.
+e Where a cat's head fits, the whole cat fits. Its shoulders hardly get in the way.
+d Wo der Kopf durchpasst, passt die ganze Katze durch. Die Schultern stören kaum.
+r На рентгене эту косточку легко принять за кусочек проглоченной кости.
+e On an X-ray this tiny bone can look like something the cat has swallowed.
+d Auf dem Röntgenbild sieht dieses Knöchelchen aus, als hätte die Katze etwas verschluckt.
+human
+r Она начинает твердеть первой, ещё до рождения, а растёт дольше всех, лет до двадцати пяти.
+e It is the first bone to harden, long before birth, and one of the last to stop growing, at about twenty-five.
+d Es verknöchert als erster Knochen, lange vor der Geburt, und wächst am längsten, bis etwa fünfundzwanzig.
+r Ключицу люди ломают чаще многих других костей: например, когда падают на вытянутую руку.
+e The collarbone is one of the bones people break most often, for example by falling on an outstretched arm.
+d Das Schlüsselbein bricht besonders oft, zum Beispiel beim Sturz auf den ausgestreckten Arm.
+r Название значит «ключик». Старинные ключи и правда были похожи на неё.
+e Its Latin name means "little key". Old keys really did look like it.
+d Der lateinische Name heißt „kleiner Schlüssel“. Alte Schlüssel sahen wirklich so aus.
+# scapula
+cat
+r Когда кошка крадётся, её лопатки по очереди поднимаются над спиной.
+e When a cat stalks, its shoulder blades rise above its back one after the other.
+d Schleicht eine Katze, heben sich ihre Schulterblätter abwechselnd über den Rücken.
+dog
+r Лопатка скользит вместе с ногой и делает шаг собаки длиннее.
+e The shoulder blade slides along with the leg and makes the dog's stride longer.
+d Das Schulterblatt gleitet mit dem Bein mit und macht den Schritt des Hundes länger.
+horse
+r Перед лошади висит между лопатками на мышцах, как на рессорах. Поэтому прыжки такие мягкие.
+e The front of a horse hangs between its shoulder blades on muscles, like on springs. That softens its landings.
+d Vorn hängt das Pferd zwischen den Schulterblättern an Muskeln wie an Federn. Deshalb landet es so weich.
+cow
+r Из коровьих лопаток древние люди делали настоящие лопаты и копали ими землю.
+e Stone Age people used the shoulder blades of cattle as real shovels.
+d Steinzeitmenschen benutzten die Schulterblätter von Rindern als richtige Schaufeln.
+human
+r К одной лопатке крепятся целых семнадцать мышц.
+e Seventeen muscles are attached to a single shoulder blade.
+d An einem einzigen Schulterblatt sitzen siebzehn Muskeln.
+all
+r У птиц лопатка узкая и длинная, как сабля. Она помогает махать крыльями.
+e A bird's shoulder blade is narrow and long like a sabre. It helps the wings flap.
+d Bei Vögeln ist das Schulterblatt schmal und lang wie ein Säbel. Es hilft beim Flügelschlag.
+# humerus
+human
+r Если удариться локтем, руку «бьёт током». Виновата не кость, а нерв, который лежит прямо на ней.
+e Bump your elbow and it tingles like electricity. It is not the bone but a nerve lying right on top of it.
+d Stößt du dir den Ellenbogen, kribbelt es wie Strom. Schuld ist nicht der Knochen, sondern ein Nerv direkt darauf.
+r Наверху у неё шарик. Он крутится в ямке лопатки почти во все стороны.
+e It has a ball at the top that turns in a socket of the shoulder blade almost every way.
+d Oben sitzt eine Kugel. Sie dreht sich in der Pfanne des Schulterblatts fast in alle Richtungen.
+cat,dog,horse,cow
+r Локоть у зверей прижат к груди. Найди его: он выше, чем кажется.
+e An animal's elbow is tucked against its chest. Look for it: it is higher than you think.
+d Der Ellenbogen der Tiere liegt an der Brust an. Such ihn mal: Er sitzt höher, als man denkt.
+all
+r У крота эта кость короткая и широкая, как совок. Ею удобно рыть.
+e In a mole this bone is short and wide like a scoop, just right for digging.
+d Beim Maulwurf ist dieser Knochen kurz und breit wie eine Schaufel, perfekt zum Graben.
+r Такая же кость спрятана внутри ласта у кита.
+e A whale has the same bone hidden inside its flipper.
+d Derselbe Knochen steckt auch in der Flosse eines Wals.
+# radius
+human
+r Поверни ладонь вниз. В этот момент лучевая кость ложится накрест на локтевую.
+e Turn your palm down. As you do, the radius crosses over the ulna.
+d Dreh die Handfläche nach unten. Dabei legt sich die Speiche über die Elle.
+r Приложи стопу к предплечью. Их длина почти одинаковая!
+e Hold your foot against your forearm. They are almost the same length!
+d Halte deinen Fuß an den Unterarm. Beide sind fast gleich lang!
+cat
+r Кошка поворачивает лапу подушечками к себе. Поэтому она умывается и ловко хватает игрушку.
+e A cat can turn its paw towards itself. That is how it washes its face and grabs toys so neatly.
+d Eine Katze kann die Pfote zu sich drehen. So putzt sie sich und greift geschickt nach Spielzeug.
+dog
+r Собака поворачивает лапу хуже кошки. Зато на бегу нога у неё крепче.
+e A dog cannot turn its paw as well as a cat, but its leg is steadier for running.
+d Ein Hund kann die Pfote schlechter drehen als eine Katze. Dafür ist sein Bein beim Laufen stabiler.
+horse,cow
+r Нога не может повернуться вбок, зато не подвернётся на бегу.
+e The leg cannot twist sideways, but it will not turn over at a gallop either.
+d Das Bein kann sich nicht seitlich drehen. Dafür knickt es beim Rennen nicht um.
+all
+r По-латыни «радиус» — это спица колеса. Кость и правда крутится, как спица.
+e "Radius" is Latin for the spoke of a wheel. The bone really does turn like one.
+d „Radius“ heißt auf Lateinisch Radspeiche. Der Knochen dreht sich wirklich wie eine Speiche.
+# ulna
+all
+r Раньше локтями мерили ткань. Один локоть — это примерно полметра, от локтя до кончиков пальцев.
+e People once measured cloth in cubits. One cubit runs from the elbow to the fingertips, about half a metre.
+d Früher maß man Stoff in Ellen. Eine Elle reicht vom Ellenbogen bis zu den Fingerspitzen, etwa ein halber Meter.
+r За выступ локтя тянет трицепс. Чем он длиннее, тем сильнее толчок ноги.
+e The triceps pulls on the point of the elbow. The longer that point, the stronger the push.
+d An der Spitze der Elle zieht der Trizeps. Je länger sie ist, desto kräftiger der Schub.
+# carpus
+human
+r У новорождённого запястье ещё из мягкого хряща. Косточки твердеют по очереди лет до двенадцати.
+e A newborn's wrist is still soft cartilage. The little bones harden one by one until about twelve.
+d Bei Neugeborenen ist das Handgelenk noch weicher Knorpel. Die Knöchelchen verhärten nacheinander, bis etwa zwölf.
+r Одна из косточек похожа на горошину. Её так и называют: гороховидная.
+e One of the bones looks like a pea, and its name, pisiform, means just that.
+d Einer der Knochen sieht aus wie eine Erbse und heißt auch so: Erbsenbein.
+cat,dog
+r Косточек здесь семь, а не восемь, как у нас: две из них срослись.
+e There are seven bones here, not eight like ours, because two have fused.
+d Hier sind es sieben Knochen statt acht wie bei uns, denn zwei sind verwachsen.
+r Сзади торчит косточка с подушечкой. Она тормозит, когда зверь приземляется.
+e A little bone with a pad sticks out at the back. It works as a brake when the animal lands.
+d Hinten steht ein Knöchelchen mit einem Ballen ab. Es bremst, wenn das Tier landet.
+horse
+r Если сложить все косточки «колена» лошади, получится семь или восемь, как в твоём запястье.
+e Count the little bones in a horse's "knee" and you get seven or eight, just like in your wrist.
+d Zählt man die Knochen im „Knie“ des Pferdes, kommt man auf sieben oder acht, wie in deinem Handgelenk.
+cow
+r У коровы здесь только шесть косточек: часть срослась, чтобы держать большой вес.
+e A cow has only six bones here. Some have fused to carry its great weight.
+d Die Kuh hat hier nur sechs Knochen. Einige sind verwachsen, um das große Gewicht zu tragen.
+r Когда корова ложится, она сначала опускается именно на запястья.
+e When a cow lies down, it goes down on its wrists first.
+d Wenn sich eine Kuh hinlegt, geht sie zuerst auf die Handgelenke.
+horse
+r Лошадь может запереть этот сустав и отдыхать стоя.
+e A horse can lock this joint and rest standing up.
+d Ein Pferd kann dieses Gelenk feststellen und im Stehen ausruhen.
+# metacarpus
+human
+r Сожми кулак: костяшки — это концы пястных костей.
+e Make a fist. Your knuckles are the ends of these bones.
+d Mach eine Faust. Die Knöchel sind die Enden dieser Knochen.
+r По костяшкам удобно считать месяцы: бугорок — 31 день, ямка — короче.
+e Count the months on your knuckles: a bump has 31 days, a dip has fewer.
+d An den Knöcheln kannst du die Monate abzählen: Höcker hat 31 Tage, Tal hat weniger.
+horse
+r На галопе эта кость держит груз, который в два с половиной раза тяжелее всей лошади.
+e At a gallop this one bone carries two and a half times the weight of the whole horse.
+d Im Galopp trägt dieser eine Knochen das Zweieinhalbfache des ganzen Pferdes.
+horse,cow
+r Из таких костей делали первые коньки. Их привязывали к ногам тысячи лет назад.
+e The first ice skates were made from bones like these. People tied them to their feet thousands of years ago.
+d Aus solchen Knochen machte man die ersten Schlittschuhe. Man band sie sich vor Tausenden Jahren an die Füße.
+cow
+r Телёнок в животе у мамы начинает с двух отдельных костей. К рождению они уже срослись.
+e Inside its mother a calf starts with two separate bones. By birth they have joined into one.
+d Im Bauch der Mutter hat das Kalb hier noch zwei Knochen. Bis zur Geburt sind sie verwachsen.
+cat,dog
+r Ладонь зверя никогда не касается пола. Она стоит почти вертикально.
+e An animal's palm never touches the floor. It stands almost upright.
+d Die „Handfläche“ berührt nie den Boden. Sie steht fast senkrecht.
+r Пястных костей пять, как у тебя. Самая короткая ведёт к пятому пальцу, который висит выше.
+e There are five of them, just as in your hand. The shortest leads to the fifth toe, which hangs higher up.
+d Es sind fünf, wie in deiner Hand. Der kürzeste führt zur fünften Zehe, die weiter oben hängt.
+# phalanges-thoracic
+human
+r Отпечатки пальцев у всех разные, даже у близнецов.
+e Everyone's fingerprints are different, even those of twins.
+d Fingerabdrücke sind bei jedem verschieden, sogar bei Zwillingen.
+r Почти такие же отпечатки, как у человека, есть у коалы.
+e Koalas have fingerprints almost like ours.
+d Koalas haben fast die gleichen Fingerabdrücke wie wir.
+cat
+r Последняя косточка держит коготь. Она откинута назад, поэтому коготь спрятан.
+e The last little bone carries the claw. It is folded back, and that keeps the claw hidden.
+d Der letzte kleine Knochen trägt die Kralle. Er ist zurückgeklappt, deshalb ist die Kralle versteckt.
+r Чтобы выпустить когти, кошка напрягает лапу. Сами по себе они спрятаны.
+e To show its claws a cat tenses its paw. When it relaxes, they stay hidden.
+d Um die Krallen zu zeigen, spannt die Katze die Pfote an. Entspannt sind sie versteckt.
+dog
+r У норвежского лундехунда по шесть пальцев на каждой лапе. Он лазил по скалам за птицами.
+e The Norwegian lundehund has six toes on every paw. It was bred to climb cliffs after birds.
+d Der Norwegische Lundehund hat sechs Zehen an jeder Pfote. Er kletterte auf Klippen nach Vögeln.
+r Между пальцами есть кожа. У ньюфаундленда она большая, как ласты, и он отлично плавает.
+e There is skin between the toes. In Newfoundlands it is as big as flippers, so they swim superbly.
+d Zwischen den Zehen ist Haut. Beim Neufundländer ist sie groß wie eine Schwimmflosse, und er schwimmt bestens.
+horse
+r Косточка внутри копыта сама похожа на маленькое копытце.
+e The bone inside the hoof looks like a tiny hoof itself.
+d Der Knochen im Huf sieht selbst aus wie ein kleiner Huf.
+r Вся лошадь весом в полтонны стоит на четырёх таких косточках.
+e The whole horse, half a tonne of it, stands on just four of these bones.
+d Das ganze Pferd, eine halbe Tonne schwer, steht auf nur vier dieser Knochen.
+cow
+r На мягкой земле пальцы расходятся, и нога не проваливается.
+e On soft ground the two toes spread apart and the foot does not sink.
+d Auf weichem Boden spreizen sich die Zehen, und der Fuß sinkt nicht ein.
+r Два маленьких пальца сзади почти не касаются земли. Это остатки второго и пятого.
+e Two tiny toes at the back hardly touch the ground. They are what is left of the second and fifth.
+d Zwei kleine Zehen hinten berühren kaum den Boden. Es sind die Reste der zweiten und fünften.
+# os-coxae
+human
+r По форме таза учёные узнают, мужчине или женщине принадлежал скелет.
+e From the shape of the pelvis scientists can tell whether a skeleton was a man or a woman.
+d An der Form des Beckens erkennen Forscher, ob ein Skelett von einem Mann oder einer Frau stammt.
+r У младенца каждая половина таза собрана из трёх костей. Срастаются они у подростков.
+e In a baby each half of the pelvis is made of three bones. They join up in the teenage years.
+d Beim Baby besteht jede Beckenhälfte aus drei Knochen. Erst bei Jugendlichen wachsen sie zusammen.
+cow
+r Острые бугры на заду у коровы — это углы её таза.
+e The sharp bumps on a cow's rump are the corners of its pelvis.
+d Die spitzen Höcker am Hinterteil der Kuh sind die Ecken ihres Beckens.
+all
+r В ямку таза вставлен круглый шарик бедра. Получается шарнир, как у джойстика.
+e The round head of the thigh bone sits in a socket of the pelvis. It moves like a joystick.
+d In der Pfanne des Beckens sitzt die runde Kugel des Oberschenkels. Das Gelenk bewegt sich wie ein Joystick.
+r У китов ног давно нет, а маленькие косточки таза внутри остались.
+e Whales lost their legs long ago, but tiny pelvis bones are still hidden inside them.
+d Wale haben längst keine Beine mehr, aber kleine Beckenknochen stecken noch immer in ihnen.
+# femur
+all
+r Кусочек кости размером со спичечный коробок может выдержать девять тонн.
+e A piece of bone the size of a matchbox can hold up nine tonnes.
+d Ein Stück Knochen, so groß wie eine Streichholzschachtel, hält neun Tonnen aus.
+r У самых больших динозавров бедренная кость была длиной больше двух метров.
+e In the largest dinosaurs the thigh bone was more than two metres long.
+d Bei den größten Dinosauriern war der Oberschenkelknochen über zwei Meter lang.
+r Внутри больших костей есть костный мозг. Там каждую секунду рождаются миллионы клеток крови.
+e Big bones have marrow inside. Millions of blood cells are born there every second.
+d In großen Knochen steckt Knochenmark. Dort entstehen jede Sekunde Millionen Blutzellen.
+# patella
+human
+r Малыши рождаются с коленными чашечками из мягкого хряща. Костью они становятся годам к пяти.
+e Babies are born with kneecaps of soft cartilage. They turn to bone by about the age of five.
+d Babys kommen mit Kniescheiben aus weichem Knorpel zur Welt. Mit etwa fünf Jahren sind sie aus Knochen.
+dog,cat
+r У маленьких собачек она иногда соскакивает с места, и собака прыгает на трёх лапах.
+e In small dogs it sometimes slips out of place, and the dog hops along on three legs.
+d Bei kleinen Hunden rutscht sie manchmal heraus. Dann hüpft der Hund auf drei Beinen.
+horse
+r Лошадь отдыхает стоя и меняет ногу каждые несколько минут. Лечь ей нужно только для глубокого сна.
+e A horse rests standing up and switches legs every few minutes. It has to lie down only for deep sleep.
+d Pferde ruhen im Stehen und wechseln alle paar Minuten das Bein. Nur für den Tiefschlaf legen sie sich hin.
+cow
+r Коровы, в отличие от лошадей, крепко спят только лёжа.
+e Unlike horses, cows only really sleep lying down.
+d Anders als Pferde schlafen Kühe nur im Liegen richtig.
+all
+r Она спрятана внутри сухожилия, как бусина на нитке.
+e It sits inside a tendon, like a bead on a string.
+d Sie steckt in einer Sehne wie eine Perle auf der Schnur.
+r Она работает как блок в подъёмном кране и делает мышцу бедра сильнее.
+e It works like the pulley of a crane and makes the thigh muscle stronger.
+d Sie wirkt wie die Rolle an einem Kran und macht den Oberschenkelmuskel stärker.
+# tibia
+human
+r Спереди голени кость лежит прямо под кожей. Поэтому удариться там так больно.
+e At the front of the shin the bone lies right under the skin. That is why a knock there hurts so much.
+d Vorn am Schienbein liegt der Knochen direkt unter der Haut. Deshalb tut ein Stoß dort so weh.
+all
+r По-латыни «тибия» — это ещё и флейта. Из таких костей делали дудочки.
+e In Latin "tibia" also means flute. People used to make pipes out of these bones.
+d „Tibia“ heißt auf Lateinisch auch Flöte. Aus solchen Knochen hat man Flöten gebaut.
+r Живая кость немного гнётся. Без этого она ломалась бы при каждом прыжке.
+e Living bone bends a little. Otherwise it would break at every jump.
+d Lebender Knochen biegt sich ein wenig. Sonst würde er bei jedem Sprung brechen.
+# fibula
+all
+r По-латыни «фибула» — это застёжка. Вместе с большой костью она похожа на булавку.
+e "Fibula" is Latin for a clasp. Next to the big bone it looks like a safety pin.
+d „Fibula“ heißt auf Lateinisch Spange. Neben dem großen Knochen sieht sie aus wie eine Sicherheitsnadel.
+r Веса она почти не держит. Зато хирурги иногда берут её кусочек, чтобы починить другую кость.
+e It carries almost no weight, but surgeons sometimes use a piece of it to repair another bone.
+d Sie trägt fast kein Gewicht. Aber Chirurgen nehmen manchmal ein Stück davon, um andere Knochen zu reparieren.
+horse,cow
+r У лошади от неё осталась тонкая щепочка наверху, а у коровы и того меньше.
+e In a horse only a thin splinter is left at the top, and in a cow even less.
+d Beim Pferd ist oben nur ein dünner Splitter übrig, bei der Kuh noch weniger.
+# tarsus
+cat,dog
+r Пятка здесь работает как рычаг. За неё тянет сухожилие, и зверь прыгает.
+e The heel works as a lever here. A tendon pulls on it, and the animal jumps.
+d Die Ferse wirkt hier wie ein Hebel. Eine Sehne zieht daran, und das Tier springt.
+horse
+r Этот сустав у лошади называют скакательным. С него начинается каждый прыжок.
+e In a horse this joint is called the hock. Every jump starts here.
+d Beim Pferd heißt dieses Gelenk Sprunggelenk. Hier beginnt jeder Sprung.
+cow,horse
+r Косточками из этого места, только овечьими, играли ещё в Древнем Риме: их бросали, как кубики.
+e People in ancient Rome played with bones from this joint, usually from sheep. They threw them like dice.
+d Mit Knochen aus diesem Gelenk, meist vom Schaf, spielte man schon im alten Rom. Man warf sie wie Würfel.
+human
+r На бегу пятка принимает удар в два-три раза тяжелее тебя.
+e When you run, your heel takes a blow two or three times your weight.
+d Beim Laufen fängt deine Ferse einen Stoß ab, der zwei- bis dreimal so schwer ist wie du.
+r Следы на Луне оставили именно пятки и подошвы двенадцати человек.
+e The footprints on the Moon were left by the heels and soles of just twelve people.
+d Die Fußspuren auf dem Mond stammen von den Fersen und Sohlen von nur zwölf Menschen.
+all
+r Медведь, ёж и человек ходят на всей стопе. Кошка и собака ходят на пальцах, лошадь — на ногте.
+e Bears, hedgehogs and humans walk on the whole foot. Cats and dogs walk on their toes, horses on a nail.
+d Bär, Igel und Mensch gehen auf dem ganzen Fuß, Katze und Hund auf den Zehen, das Pferd auf dem Nagel.
+# metatarsus
+human
+r Солдаты иногда ломали эти кости просто от долгой ходьбы. Врачи зовут это маршевым переломом.
+e Soldiers sometimes broke these bones just by marching. Doctors call it a march fracture.
+d Soldaten brachen sich diese Knochen manchmal allein vom Marschieren. Ärzte nennen das Marschfraktur.
+r Намочи стопу и встань на бумагу. Пустое место на отпечатке — это свод, который держат эти кости.
+e Wet your foot and step on paper. The empty part of the print is the arch held up by these bones.
+d Mach deinen Fuß nass und stell dich auf Papier. Die leere Stelle im Abdruck ist das Gewölbe, das diese Knochen halten.
+cat,dog
+r Больших костей здесь четыре: пятый палец сзади почти исчез.
+e There are four big bones here. The fifth toe at the back has almost disappeared.
+d Hier gibt es vier große Knochen. Die fünfte Zehe hinten ist fast verschwunden.
+horse
+r У задней ноги эта кость чуть длиннее, чем у передней. Так удобнее отталкиваться.
+e In the back leg this bone is a little longer than in the front leg. That gives a better push.
+d Am Hinterbein ist dieser Knochen etwas länger als am Vorderbein. So stößt sich das Pferd besser ab.
+cow
+r Ниже этого места у коровы и лошади мышц почти нет, только сухожилия. Поэтому ноги такие тонкие.
+e Below this point cows and horses have almost no muscle, only tendons. That is why their legs are so thin.
+d Unterhalb davon haben Kuh und Pferd fast keine Muskeln, nur Sehnen. Deshalb sind die Beine so dünn.
+all
+r Чем длиннее эти кости, тем быстрее зверь. Сравни их у лошади и у человека.
+e The longer these bones, the faster the animal. Compare a horse with a human.
+d Je länger diese Knochen, desto schneller das Tier. Vergleich mal Pferd und Mensch.
+# phalanges-pelvic
+human
+r У многих людей в мизинце на ноге всего две косточки вместо трёх.
+e Many people have only two bones in their little toe instead of three.
+d Viele Menschen haben in der kleinen Zehe nur zwei statt drei Knochen.
+r Большой палец — главный толкатель. На нём заканчивается каждый шаг.
+e The big toe does the pushing. Every step ends on it.
+d Die große Zehe ist der Anschieber. Jeder Schritt endet auf ihr.
+cat,dog
+r Сзади пальцев по четыре, спереди по пять. Проверь на модели!
+e There are four toes at the back and five at the front. Check it on the model!
+d Hinten sind es vier Zehen, vorn fünf. Prüf es am Modell!
+r На бегу пальцы раскрываются и цепляются за землю.
+e At a run the toes spread and grip the ground.
+d Beim Rennen spreizen sich die Zehen und krallen sich in den Boden.
+horse
+r На галопе бывает миг, когда лошадь не касается земли ни одной ногой. Это доказали фотографии 1878 года.
+e At a gallop there is a moment when no hoof touches the ground. Photographs from 1878 proved it.
+d Im Galopp gibt es einen Moment, in dem kein Huf den Boden berührt. Das bewiesen Fotos aus dem Jahr 1878.
+r Копыто, подкова и гвозди держатся на роговой стенке толщиной около сантиметра.
+e The hoof wall that holds the shoe and its nails is only about a centimetre thick.
+d Die Hufwand, die Eisen und Nägel hält, ist nur etwa einen Zentimeter dick.
+cow
+r Между двумя копытцами у коровы чувствительная кожа. Туда иногда попадают камешки.
+e Between its two claws a cow has sensitive skin. Little stones sometimes get stuck there.
+d Zwischen den beiden Klauen hat die Kuh empfindliche Haut. Manchmal klemmt dort ein Steinchen.
+r По следу корову легко узнать: он похож на две половинки кофейного зерна.
+e A cow's track is easy to recognise. It looks like the two halves of a coffee bean.
+d Die Spur einer Kuh erkennt man leicht: Sie sieht aus wie die zwei Hälften einer Kaffeebohne.

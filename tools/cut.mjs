@@ -1,0 +1,8 @@
+// Cuts the chosen recordings out of the MP3 files without encoding them again. node cut.mjs
+import fs from 'node:fs';
+const src = new URL('../raw/sounds-new/', import.meta.url), out = new URL('../site/sounds/', import.meta.url);
+const CUT = { meow: ['meow7', .35, 2.95], purr: ['purr3', 1.0, 7.2], bark: ['bark1', 2.7, 4.6], howl: ['howl1', 0, 3.45], neigh: ['neigh2', 3.35, 6.89], snort: ['snort2', 1.0, 1.98], moo: ['moo1', .4, 2.7], moo2: ['moo2', 0, 2.17], beat: ['beat6', .40, 1.10] };
+const BR = [0, 32, 40, 48, 56, 64, 80, 96, 112, 128, 160, 192, 224, 256, 320], SR = [44100, 48000, 32000];
+function frames(b) { let o = b.toString('latin1', 0, 3) === 'ID3' ? 10 + ((b[6] & 127) << 21 | (b[7] & 127) << 14 | (b[8] & 127) << 7 | b[9] & 127) : 0; const f = []; while (o + 4 < b.length) { if (b[o] !== 255 || (b[o + 1] & 0xfe) !== 0xfa) { o++; continue; } const r = SR[b[o + 2] >> 2 & 3], n = Math.floor(144 * BR[b[o + 2] >> 4] * 1000 / r) + (b[o + 2] >> 1 & 1); if (!n || !r) { o++; continue; } const d = b.subarray(o, o + n); if (!f.length && /Xing|Info|VBRI/.test(d.toString('latin1', 0, 60))) { o += n; f.sr = r; continue; } f.push(d); f.sr = r; o += n; } return f; }
+let sum = 0; for (const [k, [n, a, z]] of Object.entries(CUT)) { const f = frames(fs.readFileSync(new URL(n + '.mp3', src))), t = 1152 / f.sr, i = Math.max(0, Math.floor(a / t) - 2), j = Math.min(f.length, Math.ceil(z / t) + 2), b = Buffer.concat(f.slice(i, j)); fs.writeFileSync(new URL(k + '.mp3', out), b); sum += b.length; console.log(k.padEnd(6), n, `${((j - i) * t).toFixed(2)} s`, b.length, 'lead', (a - i * t).toFixed(3)); }
+console.log('all', sum);

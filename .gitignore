@@ -1,0 +1,8 @@
+.DS_Store
+.vercel/
+node_modules/
+# downloaded originals (about 385 MB), see tools/sources.txt
+raw/
+# build leftovers; the site loads the .json models
+site/models/*.bin
+tools/out/

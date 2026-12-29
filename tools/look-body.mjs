@@ -1,0 +1,9 @@
+// Downloaded bodies next to our skins: side, front, top. Also prints where the UVs lie.
+import path from 'node:path'; import { loadGLB, RAW, bbox } from './lib/load.mjs'; import { paint } from './lib/tex.mjs'; import { sheet } from './lib/peek.mjs';
+const S = process.env.SCRATCH, T = [], rot = (p, f) => { for (const a of ['pos', 'nor']) for (let i = 0; i < p[a].length; i += 3) p[a].set(f(p[a][i], p[a][i + 1], p[a][i + 2]), i); return p; };
+const load = async (n) => (await loadGLB(path.join(RAW, 'new', n, 'model.glb'))).map(p => { const c = paint(p, 1024), v = new Float32Array(c.length); for (let i = 0; i < c.length; i++) v[i] = 255 * Math.min(1, c[i]) ** (1 / 2.2); return { ...p, vcol: v }; });
+const uv = (p) => { if (!p.uv) return 'none'; const b = [9, 9, -9, -9]; for (let i = 0; i < p.uv.length; i += 2) { b[0] = Math.min(b[0], p.uv[i]); b[1] = Math.min(b[1], p.uv[i + 1]); b[2] = Math.max(b[2], p.uv[i]); b[3] = Math.max(b[3], p.uv[i + 1]); } return b.map(v => v.toFixed(2)).join(' '); };
+for (const [sp, ...c] of [['cat', 'cat-fripouille'], ['dog', 'dog-doberman', 'dog-misiyuk'], ['horse', 'horse-agrippa'], ['cow', 'cow-rocket95', 'cow-boisvert']]) { const o = (await loadGLB(path.join(RAW, 'vet-atlas', `${sp}-integumentary.glb`))).map(p => ({ ...p, color: [200, 180, 160] })); T.push(...[-Math.PI / 2, Math.PI, 0].map((y, i) => ({ meshes: o, yaw: y, pitch: i === 2 ? Math.PI / 2 : 0 })));
+  for (const n of c) { const m = await load(n); console.log(n, m.map(p => `${p.name}|${p.mat}|${p.idx.length / 3}|uv ${uv(p)}|${bbox(p.pos).map(q => q.map(v => v.toFixed(2)).join(',')).join(' ')}`).join('\n   ')); T.push(...[-Math.PI / 2, Math.PI, 0].map((y, i) => ({ meshes: m, yaw: y, pitch: i === 2 ? Math.PI / 2 : 0 }))); } }
+sheet(S + '/bodies.png', T, 6, 260, 230);
+for (const n of ['heart-freddan', 'guts-sundberg', 'brain-johansson']) for (const p of await loadGLB(path.join(RAW, 'new', n, 'model.glb'))) console.log(n, p.name, p.mat, 'uv', uv(p));
