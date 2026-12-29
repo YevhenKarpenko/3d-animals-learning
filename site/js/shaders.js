@@ -238,14 +238,16 @@ attribute vec3 aL;uniform mat3 uFrame;uniform vec3 uCam0;varying vec3 vL,vV,vN,v
 void main(){vec3 p=position;cutAt(p);vL=aL;vN=normalize(uFrame*aL);vec4 w=modelMatrix*vec4(live(p),1.);vW=w.xyz;vec3 v=normalize((inverse(modelMatrix)*vec4(uCam0,1.)).xyz-live(p));float c=cos(vTurn),s=sin(vTurn);v=vec3(c*v.x-s*v.z,v.y,s*v.x+c*v.z);vV=v*uFrame;gl_Position=projectionMatrix*viewMatrix*w;}
 `;
 export const EYE_F = `
-uniform sampler2D tFibre,tOrgan;uniform vec2 uGaze;uniform float uPupil,uDim;varying vec3 vL,vV,vN;
+uniform sampler2D tFibre,tOrgan;uniform vec2 uGaze;uniform float uPupil,uDim,uNight;uniform vec3 uShine;varying vec3 vL,vV,vN;
 void main(){float e=cutEdge();vec3 p=normalize(vL),v=normalize(vV);mat2 a=mat2(cos(uGaze.x),-sin(uGaze.x),sin(uGaze.x),cos(uGaze.x)),b=mat2(cos(uGaze.y),-sin(uGaze.y),sin(uGaze.y),cos(uGaze.y));p.xz=a*p.xz;v.xz=a*v.xz;p.yz=b*p.yz;v.yz=b*v.yz;
 float ri=IRIS,zi=sqrt(1.-ri*ri)*.93;vec3 r=refract(-v,p,.752);vec2 q=p.xy+r.xy*max((zi-p.z)/min(r.z,-.05),0.);float d=length(q)/ri,ds=length(p.xy)/ri,an=atan(q.y,q.x)/6.28318;
 vec4 t=texture2D(tOrgan,vL.xy*.7+.2);vec3 sc=mix(SCL0,SCL1,smoothstep(.95,1.5,length(vL.xy)/ri*.8)*.7+(1.-t.b)*.2);sc=mix(sc,vec3(.55,.08,.07),t.a*.30*step(.02,p.z));
 float f1=texture2D(tFibre,vec2(an*2.,d*.18)).b,f2=texture2D(tFibre,vec2(an*5.+.3,d*.10+.4)).b;vec3 ir=mix(IR_IN,IR_OUT,smoothstep(.35,.95,d+(f1-.5)*.35));ir*=.55+f1*.75+f2*.35;ir=mix(ir,IR_IN*1.25,smoothstep(.62,.40,d+(f2-.5)*.3)*.5);ir*=1.-smoothstep(.80,1.02,d)*.82;
 vec2 k=q/ri;float pu=PUPIL;ir=mix(ir,vec3(.004),1.-smoothstep(-.05,.05,pu));ir*=1.+.9*max(0.,dot(normalize(vec3(k,.6)),vec3(.45,-.6,.3)))*(1.-smoothstep(.9,1.,d));
 float io=1.-smoothstep(.97,1.05,ds);vec3 c=mix(sc,ir,io);vec3 N=wn(vN),V=normalize(uCam-vW);float lid=smoothstep(-.95,.25,-vL.y*1.0+.30)*smoothstep(1.02,.62,length(vL.xy));lid=mix(.28,1.,clamp(lid,0.,1.));float sh=shadow(vW,N);
-vec3 ii=irr(uRig*N);ii=mix(vec3(dot(ii,vec3(.3,.6,.1))),ii,.25);c=c*(KEY*max(dot(N,uKeyD)*.6+.4,0.)*mix(.55,1.,sh)*.8+ii)*lid;float nv=max(dot(N,V),.03);vec3 ev=env(uRig*reflect(-V,N),.035);ev=mix(vec3(dot(ev,vec3(.3,.6,.1))),ev,.35);c+=ev*(.04+.60*pow(1.-nv,5.))*mix(.5,1.,lid)*1.35;c+=vec3(.45,.95,1.)*e*2.;gl_FragColor=vec4(finish(c*uDim),1.);}
+vec3 ii=irr(uRig*N);ii=mix(vec3(dot(ii,vec3(.3,.6,.1))),ii,.25);c=c*(KEY*max(dot(N,uKeyD)*.6+.4,0.)*mix(.55,1.,sh)*.8+ii)*lid;float nv=max(dot(N,V),.03);vec3 ev=env(uRig*reflect(-V,N),.035);ev=mix(vec3(dot(ev,vec3(.3,.6,.1))),ev,.35);c+=ev*(.04+.60*pow(1.-nv,5.))*mix(.5,1.,lid)*1.35;c+=vec3(.45,.95,1.)*e*2.;
+// At night the mirror layer behind the retina throws the light back.
+if(uNight>0.)c+=uShine*uNight*(1.-smoothstep(-.10,.16,pu))*io*smoothstep(.05,.85,v.z)*(.75+.25*f1)/uExp;gl_FragColor=vec4(finish(c*uDim),1.);}
 `;
 // ---------- helper passes: shadows and finding what was touched ----------
 export const AUX_V = `

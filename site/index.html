@@ -2,8 +2,8 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<title>Звери изнутри</title>
-<meta name="claude:search" content="Звери изнутри, Tiere von innen, Animals Inside Out. Трёхмерный атлас анатомии для детей и взрослых на русском, немецком и английском: кошка, собака, лошадь, корова и человек. Модель можно крутить пальцем и снимать слои от шерсти до мышц, органов и костей. У каждой части тела есть интересные факты. Есть сравнение с человеком, голоса и биение сердца, экскурсия и игра с вопросами.">
+<title>Tiere von innen</title>
+<meta name="claude:search" content="Tiere von innen, Animals Inside Out, Звірі зсередини. A 3D anatomy atlas for children and adults in German, English and Ukrainian: cat, dog, horse, cow and human. Turn the model with a finger and take off the layers from the fur to the muscles, organs and bones. Every part of the body has interesting facts. There is a comparison with humans, voices and heartbeats, a guided tour, a quiz and an explorer passport.">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#2fbfb7">
 <link rel="icon" href="img/face-cat.webp">
@@ -40,14 +40,17 @@
   </div>
 </div>
 
+<div id="toast" aria-live="polite"></div>
+<div id="lamp" hidden></div>
 <dialog id="info" aria-labelledby="info-h"></dialog>
-<noscript><p class="nojs">Чтобы увидеть 3D-модели, включите JavaScript. Bitte JavaScript einschalten, um die 3D-Modelle zu sehen. Please turn on JavaScript to see the 3D models.</p></noscript>
+<dialog id="pass" aria-labelledby="pass-h"></dialog>
+<noscript><p class="nojs">Bitte JavaScript einschalten, um die 3D-Modelle zu sehen. Please turn on JavaScript to see the 3D models. Щоб побачити 3D-моделі, увімкни JavaScript.</p></noscript>
 <script>
 // Which language: the address (#cat-de), the last choice, or the language of the browser.
 (function () {
-  var words = { ru: ['Звери изнутри', 'Загружаю', 'Не получилось загрузить. Проверь интернет.', 'Попробовать ещё раз'], de: ['Tiere von innen', 'Wird geladen', 'Laden hat nicht geklappt. Prüfe dein Internet.', 'Noch einmal versuchen'], en: ['Animals Inside Out', 'Loading', 'Could not load. Check your internet.', 'Try again'] }, like = { uk: 'ru', be: 'ru', kk: 'ru' }, code = (location.hash.match(/-(ru|de|en)$/) || [])[1];
+  var words = { uk: ['Звірі зсередини', 'Завантажую', 'Не вдалося завантажити. Перевір інтернет.', 'Спробувати ще раз'], de: ['Tiere von innen', 'Wird geladen', 'Laden hat nicht geklappt. Prüfe dein Internet.', 'Noch einmal versuchen'], en: ['Animals Inside Out', 'Loading', 'Could not load. Check your internet.', 'Try again'] }, code = (location.hash.match(/-(de|en|uk)$/) || [])[1];
   try { code = code || localStorage.getItem('lang'); } catch (e) { /* not kept */ }
-  if (!words[code]) { code = 'en'; var list = navigator.languages || [navigator.language || 'en']; for (var i = 0; i < list.length; i++) { var c = list[i].slice(0, 2).toLowerCase(); c = like[c] || c; if (words[c]) { code = c; break; } } }
+  if (!words[code]) { code = 'en'; var list = navigator.languages || [navigator.language || 'en']; for (var i = 0; i < list.length; i++) { var c = list[i].slice(0, 2).toLowerCase(); if (words[c]) { code = c; break; } } }
   var w = words[code]; document.documentElement.lang = code; document.querySelector('.cur-brand').textContent = w[0]; document.getElementById('cur-text').textContent = w[1]; document.getElementById('cur-again').textContent = w[3]; window.LATER = w[2];
 })();
 </script>

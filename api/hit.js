@@ -25,7 +25,7 @@ export default { async fetch(request) {
     const first = [];
     if (q.begin === true) {
       const [fresh] = await run(['SADD', `seen:${day}`, mark]);
-      Object.assign(n, { begin: 1, h: hour, n: fresh, ...place(h), ...device(ua), l: ['ru', 'de', 'en'].includes(q.l) ? q.l : '', f: typeof q.f === 'string' && /^[a-z0-9.-]{3,60}$/.test(q.f) ? q.f.replace(/^www\./, '') : '', k: typeof q.k === 'string' && /^[\p{L}\p{N}_-]{1,30}$/u.test(q.k) ? q.k.toLowerCase() : '' });
+      Object.assign(n, { begin: 1, h: hour, n: fresh, ...place(h), ...device(ua), l: ['de', 'en', 'uk'].includes(q.l) ? q.l : '', f: typeof q.f === 'string' && /^[a-z0-9.-]{3,60}$/.test(q.f) ? q.f.replace(/^www\./, '') : '', k: typeof q.k === 'string' && /^[\p{L}\p{N}_-]{1,30}$/u.test(q.k) ? q.k.toLowerCase() : '' });
     }
     if (dated !== day) { dated = day; first.push(['EXPIRE', `seen:${day}`, 172800], ['EXPIRE', `log:${day}`, KEEP], ['SADD', 'open', day]); }
     const [length] = await run(['RPUSH', `log:${day}`, JSON.stringify(n)], ...first); if (length > FULL) full = day;

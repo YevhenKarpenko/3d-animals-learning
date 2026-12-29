@@ -1,737 +1,737 @@
 # brain
 cat
-r Кошка спит по 12–16 часов в день и видит сны. Поэтому во сне у неё дёргаются лапы и усы.
+u Кішка спить по 12–16 годин на день і бачить сни. Тому уві сні в неї смикаються лапи й вуса.
 e A cat sleeps 12 to 16 hours a day and has dreams. That is why its paws and whiskers twitch in its sleep.
 d Eine Katze schläft 12 bis 16 Stunden am Tag und träumt dabei. Deshalb zucken ihre Pfoten und Schnurrhaare.
-r Рисунок складок на мозге кошки немного похож на наш, только складок гораздо меньше.
+u Малюнок складок на мозку кішки трохи схожий на наш, лише складок набагато менше.
 e The folds of a cat's brain look a little like ours, there are just far fewer of them.
 d Die Falten im Katzengehirn ähneln unseren ein wenig, es sind nur viel weniger.
 dog
-r Собака может выучить больше ста слов. А бордер-колли по кличке Чейсер знала имена тысячи игрушек.
+u Собака може вивчити понад сто слів. А бордер-колі на ім’я Чейсер знала назви тисячі іграшок.
 e A dog can learn more than a hundred words. A border collie called Chaser knew the names of a thousand toys.
 d Ein Hund kann über hundert Wörter lernen. Die Border-Collie-Hündin Chaser kannte die Namen von tausend Spielzeugen.
-r В коре мозга собаки примерно вдвое больше нервных клеток, чем у кошки.
+u У корі мозку собаки приблизно вдвічі більше нервових клітин, ніж у кішки.
 e The outer layer of a dog's brain has about twice as many nerve cells as a cat's.
 d Die Hirnrinde eines Hundes hat etwa doppelt so viele Nervenzellen wie die einer Katze.
 horse
-r Лошадь узнаёт человека, который за ней ухаживает, даже на фотографии.
+u Кінь впізнає людину, яка за ним доглядає, навіть на фотографії.
 e A horse can recognise its keeper even in a photograph.
 d Ein Pferd erkennt den Menschen, der es pflegt, sogar auf einem Foto.
-r Лошади хватает примерно трёх часов сна в сутки.
+u Коневі вистачає приблизно трьох годин сну на добу.
 e About three hours of sleep a day are enough for a horse.
 d Einem Pferd reichen etwa drei Stunden Schlaf am Tag.
 cow
-r У коров есть лучшие подруги. Рядом с подругой корова спокойнее, и сердце у неё стучит реже.
+u У корів є найкращі подруги. Поруч із подругою корова спокійніша, і серце в неї стукає рідше.
 e Cows have best friends. Next to a friend a cow is calmer and its heart beats more slowly.
 d Kühe haben beste Freundinnen. Neben einer Freundin ist eine Kuh ruhiger, und ihr Herz schlägt langsamer.
-r Когда корова сама решает задачку, она радуется: сердце стучит быстрее, и ей хочется побегать.
+u Коли корова сама розв’язує задачку, вона радіє: серце стукає швидше, і їй хочеться побігати.
 e When a cow solves a puzzle on its own, it gets excited. Its heart beats faster and it wants to run.
 d Löst eine Kuh selbst eine Aufgabe, freut sie sich: Ihr Herz schlägt schneller, und sie will losrennen.
 human
-r В твоём мозге около 86 миллиардов нервных клеток. Это в десять раз больше, чем людей на Земле.
+u У твоєму мозку близько 86 мільярдів нервових клітин. Це в десять разів більше, ніж людей на Землі.
 e Your brain has about 86 billion nerve cells. That is ten times the number of people on Earth.
 d Dein Gehirn hat rund 86 Milliarden Nervenzellen. Das sind zehnmal so viele, wie es Menschen auf der Erde gibt.
-r Мозг тратит пятую часть всей энергии тела, хотя весит всего пару процентов.
+u Мозок витрачає п’яту частину всієї енергії тіла, хоча важить лише кілька відсотків.
 e The brain uses a fifth of all the body's energy, although it is only about two percent of its weight.
 d Das Gehirn verbraucht ein Fünftel der ganzen Energie, obwohl es nur etwa zwei Prozent des Körpers wiegt.
-r Сам мозг не чувствует боли. Когда болит голова, болит то, что вокруг него.
+u Сам мозок не відчуває болю. Коли болить голова, болить те, що навколо нього.
 e The brain itself feels no pain. When you have a headache, it is the parts around it that hurt.
 d Das Gehirn selbst spürt keinen Schmerz. Bei Kopfweh tut nur das weh, was drum herum liegt.
 # heart
 cat
-r У котёнка сердце стучит больше 200 раз в минуту. Это три-четыре удара каждую секунду.
+u У кошеняти серце стукає понад 200 разів на хвилину. Це три-чотири удари щосекунди.
 e A kitten's heart beats more than 200 times a minute. That is three or four beats every second.
 d Das Herz eines Kätzchens schlägt über 200-mal pro Minute. Das sind drei bis vier Schläge jede Sekunde.
-r Сердце землеройки ещё быстрее: оно может стучать больше тысячи раз в минуту.
+u Серце землерийки ще швидше: воно може стукати понад тисячу разів на хвилину.
 e A shrew's heart is even faster. It can beat more than a thousand times a minute.
 d Noch schneller ist das Herz einer Spitzmaus: Es kann über tausendmal pro Minute schlagen.
 dog
-r У спокойной собаки сердце стучит неровно: на вдохе быстрее, на выдохе медленнее. Это нормально.
+u У спокійного собаки серце стукає нерівно: на вдиху швидше, на видиху повільніше. Це нормально.
 e In a calm dog the heart does not beat evenly. It speeds up breathing in and slows down breathing out. That is normal.
 d Bei einem ruhigen Hund schlägt das Herz ungleich: beim Einatmen schneller, beim Ausatmen langsamer. Das ist normal.
-r Чем меньше собака, тем быстрее у неё пульс. У чихуахуа сердце стучит чаще, чем у дога.
+u Що менший собака, то швидший у нього пульс. У чихуахуа серце стукає частіше, ніж у дога.
 e The smaller the dog, the faster its pulse. A chihuahua's heart beats faster than a Great Dane's.
 d Je kleiner der Hund, desto schneller sein Puls. Beim Chihuahua schlägt das Herz schneller als bei der Dogge.
 horse
-r На скачках сердце лошади разгоняется до 240 ударов в минуту. Это в семь раз быстрее, чем в покое.
+u На перегонах серце коня розганяється до 240 ударів за хвилину. Це в сім разів швидше, ніж у спокої.
 e In a race a horse's heart goes up to 240 beats a minute. That is seven times faster than at rest.
 d Im Rennen schlägt das Pferdeherz bis zu 240-mal pro Minute. Das ist siebenmal so schnell wie in Ruhe.
-r У чемпиона Секретариата, по оценке врача, сердце весило около десяти килограммов, вдвое больше обычного.
+u У чемпіона Секретаріата, за оцінкою лікаря, серце важило близько десяти кілограмів, удвічі більше за звичайне.
 e The vet who examined the champion Secretariat guessed his heart weighed about ten kilograms, twice the usual.
 d Das Herz des Rennpferds Secretariat wog nach Schätzung des Tierarztes rund zehn Kilogramm, doppelt so viel wie üblich.
 cow
-r В сердце коровы есть настоящая косточка! Наверное, она помогает держать клапаны.
+u У серці корови є справжня кісточка! Мабуть, вона допомагає тримати клапани.
 e There is a real bone inside a cow's heart! It probably helps to support the valves.
 d Im Herzen einer Kuh steckt ein echter Knochen! Wahrscheinlich stützt er die Herzklappen.
-r За сутки сердце коровы ударяет почти сто тысяч раз.
+u За добу серце корови б’ється майже сто тисяч разів.
 e A cow's heart beats almost a hundred thousand times a day.
 d Das Herz einer Kuh schlägt fast hunderttausendmal am Tag.
 human
-r За день сердце бьётся около ста тысяч раз, а за всю жизнь примерно три миллиарда.
+u За день серце б’ється близько ста тисяч разів, а за все життя приблизно три мільярди.
 e Your heart beats about a hundred thousand times a day and around three billion times in a lifetime.
 d Dein Herz schlägt etwa hunderttausendmal am Tag und rund drei Milliarden Mal in einem Leben.
-r Сердце начинает стучать задолго до рождения, когда малыш размером с маковое зёрнышко.
+u Серце починає стукати задовго до народження, коли малюк завбільшки з макове зернятко.
 e The heart starts beating long before birth, when the baby is as small as a poppy seed.
 d Das Herz beginnt lange vor der Geburt zu schlagen, wenn das Baby so klein ist wie ein Mohnkorn.
-r У синего кита сердце весит около 180 килограммов. А под водой оно иногда бьётся всего два раза в минуту.
+u У синього кита серце важить близько 180 кілограмів. А під водою воно іноді б’ється лише двічі на хвилину.
 e A blue whale's heart weighs about 180 kilograms. On deep dives it sometimes beats only twice a minute.
 d Das Herz eines Blauwals wiegt etwa 180 Kilogramm. Beim Tauchen schlägt es manchmal nur zweimal pro Minute.
 # vessels
 all
-r Самая широкая труба здесь — аорта. У взрослого человека она шириной с садовый шланг.
+u Найширша труба тут — аорта. У дорослої людини вона завширшки із садовий шланг.
 e The widest pipe here is the aorta. In an adult human it is as wide as a garden hose.
 d Das dickste Rohr hier ist die Aorta. Beim erwachsenen Menschen ist sie so breit wie ein Gartenschlauch.
-r У синего кита аорта шириной с обеденную тарелку.
+u У синього кита аорта завширшки з обідню тарілку.
 e A blue whale's aorta is as wide as a dinner plate.
 d Beim Blauwal ist die Aorta so breit wie ein Essteller.
 # arteries
 all
-r Приложи два пальца к запястью под большим пальцем. Толчки, которые ты чувствуешь, — это волна в артерии.
+u Приклади два пальці до зап’ястка під великим пальцем. Поштовхи, які ти відчуваєш, — це хвиля в артерії.
 e Put two fingers on your wrist below the thumb. The little pushes you feel are waves in an artery.
 d Leg zwei Finger unter dem Daumen ans Handgelenk. Das Pochen ist die Welle in einer Arterie.
-r Капля крови обегает всё тело примерно за минуту.
+u Крапля крові оббігає все тіло приблизно за хвилину.
 e A drop of blood travels round the whole body in about a minute.
 d Ein Tropfen Blut läuft in etwa einer Minute durch den ganzen Körper.
-r Если сложить все сосуды взрослого в одну линию, получатся многие тысячи километров.
+u Якщо скласти всі судини дорослого в одну лінію, вийдуть багато тисяч кілометрів.
 e Laid end to end, an adult's blood vessels would stretch for many thousands of kilometres.
 d Aneinandergelegt wären die Blutgefäße eines Erwachsenen viele Tausend Kilometer lang.
 # veins
 all
-r Вены на руке кажутся синими, но кровь в них тёмно-красная. Синими их делает свет в коже.
+u Вени на руці здаються синіми, але кров у них темно-червона. Синіми їх робить світло в шкірі.
 e The veins on your hand look blue, but the blood inside is dark red. It is the way skin scatters light.
 d Die Venen an deiner Hand sehen blau aus, aber das Blut darin ist dunkelrot. Das macht das Licht in der Haut.
-r А вот у осьминога кровь и правда голубая.
+u А ось у восьминога кров і справді блакитна.
 e An octopus, on the other hand, really does have blue blood.
 d Ein Oktopus hat dagegen wirklich blaues Blut.
-r Опусти руку вниз, и вены набухнут. Подними её вверх, и они спрячутся.
+u Опусти руку вниз, і вени набухнуть. Підніми її вгору, і вони сховаються.
 e Let your hand hang down and the veins swell. Hold it up high and they disappear.
 d Lass die Hand hängen, und die Venen treten hervor. Halte sie hoch, und sie verschwinden.
 # lungs
 cat
-r Спокойная кошка делает 20–30 вдохов в минуту. Это примерно вдвое чаще, чем взрослый человек.
+u Спокійна кішка робить 20–30 вдихів за хвилину. Це приблизно вдвічі частіше, ніж доросла людина.
 e A calm cat takes 20 to 30 breaths a minute, about twice as many as a grown-up.
 d Eine ruhige Katze atmet 20- bis 30-mal pro Minute, etwa doppelt so oft wie ein Erwachsener.
 dog
-r Когда собаке жарко, она делает до 300 быстрых вдохов в минуту.
+u Коли собаці жарко, він робить до 300 швидких вдихів за хвилину.
 e When a dog is hot, it can take up to 300 quick breaths a minute.
 d Ist einem Hund heiß, hechelt er bis zu 300-mal pro Minute.
 horse
-r На галопе лошадь прогоняет через лёгкие больше полутора тысяч литров воздуха в минуту. Это десять ванн!
+u На галопі кінь проганяє через легені понад півтори тисячі літрів повітря за хвилину. Це десять ванн!
 e At a gallop a horse moves more than 1,500 litres of air through its lungs every minute. That is ten bathtubs!
 d Im Galopp strömen über 1.500 Liter Luft pro Minute durch die Pferdelunge. Das sind zehn Badewannen!
 cow
-r Для такого большого тела лёгкие у коровы маленькие. Поэтому долго бегать она не любит.
+u Для такого великого тіла легені в корови маленькі. Тому довго бігати вона не любить.
 e For such a big body a cow has small lungs. That is why it does not like running for long.
 d Für ihren großen Körper hat die Kuh eine kleine Lunge. Deshalb rennt sie nicht gern lange.
 human
-r Если расправить все пузырьки лёгких, они накроют половину теннисного корта.
+u Якщо розправити всі бульбашки легень, вони накриють половину тенісного корту.
 e Spread out, all the little air sacs in your lungs would cover half a tennis court.
 d Ausgebreitet würden alle Lungenbläschen etwa einen halben Tennisplatz bedecken.
-r Левое лёгкое меньше правого: оно уступает место сердцу.
+u Ліва легеня менша за праву: вона поступається місцем серцю.
 e The left lung is smaller than the right one. It makes room for the heart.
 d Der linke Lungenflügel ist kleiner als der rechte. Er macht Platz für das Herz.
 all
-r Лёгкие и правда лёгкие: в них столько воздуха, что они не тонут в воде.
+u Легені й справді легкі: у них стільки повітря, що вони не тонуть у воді.
 e Lungs hold so much air that they float on water. The word "lung" even comes from an old word for "light".
 d Lungen enthalten so viel Luft, dass sie auf dem Wasser schwimmen. Das Wort „Lunge“ kommt sogar von „leicht“.
 # bronchi
 all
-r Самые большие бронхи толщиной с палец, а самые маленькие тоньше волоска.
+u Найбільші бронхи завтовшки з палець, а найменші тонші за волосинку.
 e The biggest bronchi are as thick as a finger. The smallest branches are thinner than a grain of sand.
 d Die größten Bronchien sind fingerdick. Die kleinsten Äste sind dünner als ein Sandkorn.
-r Внутри шевелятся крошечные реснички. Они, как эскалатор, поднимают пыль наверх.
+u Усередині ворушаться крихітні війки. Вони, як ескалатор, піднімають пил нагору.
 e Tiny hairs move inside them. Like an escalator, they carry dust up and out.
 d Innen bewegen sich winzige Härchen. Wie eine Rolltreppe tragen sie den Staub nach oben.
 # trachea
 all
-r Колечки трахеи не замкнуты, они похожи на букву С. Сзади остаётся место, чтобы проходила еда по пищеводу.
+u Кільця трахеї не замкнені, вони схожі на літеру С. Ззаду залишається місце, щоб проходила їжа стравоходом.
 e The rings of the windpipe are not closed. They look like the letter C and leave room for food passing behind.
 d Die Ringe der Luftröhre sind nicht geschlossen, sie sehen aus wie ein C. So ist dahinter Platz für das Essen.
-r Потрогай горло спереди: эти твёрдые колечки можно нащупать пальцем.
+u Помацай горло спереду: ці тверді кільця можна намацати пальцем.
 e Gently touch the front of your throat. You can feel these firm rings with your finger.
 d Fühl vorsichtig vorn an deinem Hals: Diese festen Ringe kannst du ertasten.
-r У лебедя-трубача трахея свёрнута петлёй внутри грудины. Поэтому голос у него как труба.
+u У лебедя-трубача трахея згорнута петлею всередині грудини. Тому голос у нього як труба.
 e In a trumpeter swan the windpipe is coiled inside the breastbone. That gives it a voice like a trumpet.
 d Beim Trompeterschwan liegt die Luftröhre in einer Schleife im Brustbein. Deshalb klingt er wie eine Trompete.
 # esophagus
 all
-r Можно проглотить еду даже вниз головой: её толкают мышцы, а не тяжесть.
+u Можна проковтнути їжу навіть догори ногами: її штовхають м’язи, а не вага.
 e You can swallow even upside down. Muscles push the food along, not gravity.
 d Schlucken klappt sogar kopfüber: Muskeln schieben das Essen weiter, nicht die Schwerkraft.
-r У человека кусочек яблока едет по этой трубке меньше десяти секунд.
+u У людини шматочок яблука їде цією трубкою менш як десять секунд.
 e In a human a bite of apple takes less than ten seconds to slide down this tube.
 d Beim Menschen rutscht ein Stück Apfel in weniger als zehn Sekunden durch dieses Rohr.
 horse
-r Когда лошадь глотает воду, по левой стороне шеи видно, как бегут волны.
+u Коли кінь ковтає воду, на лівому боці шиї видно, як біжать хвилі.
 e When a horse drinks, you can see the gulps running down the left side of its neck.
 d Wenn ein Pferd trinkt, sieht man die Schlucke an der linken Halsseite hinunterwandern.
 cow
-r Пока корова жуёт жвачку, новый комок травы возвращается в рот примерно раз в минуту.
+u Поки корова жує жуйку, новий клубок трави повертається в рот приблизно раз на хвилину.
 e While a cow chews the cud, a new ball of grass comes back up about once a minute.
 d Beim Wiederkäuen kommt etwa jede Minute ein neuer Grasballen zurück ins Maul.
 # stomach
 all
-r Желудок каждые несколько дней строит себе новую внутреннюю стенку. Иначе он переварил бы сам себя.
+u Шлунок кожні кілька днів будує собі нову внутрішню стінку. Інакше він перетравив би сам себе.
 e The stomach builds itself a new lining every few days. Otherwise it would digest itself.
 d Der Magen baut sich alle paar Tage eine neue Innenwand. Sonst würde er sich selbst verdauen.
 cat
-r На свободе кошка ест маленькими порциями: примерно десять мышей за день.
+u На волі кішка їсть маленькими порціями: приблизно десять мишей за день.
 e Out in the wild a cat eats many small meals, about ten mice a day.
 d Draußen frisst eine Katze viele kleine Portionen: etwa zehn Mäuse am Tag.
 dog
-r Волк, предок собаки, может съесть за раз девять килограммов мяса.
+u Вовк, предок собаки, може з’їсти за раз дев’ять кілограмів м’яса.
 e A wolf, the dog's ancestor, can eat nine kilograms of meat in one go.
 d Ein Wolf, der Vorfahr des Hundes, kann neun Kilogramm Fleisch auf einmal fressen.
 horse
-r На воле лошадь щиплет траву по 16 часов в день, почти без перерыва.
+u На волі кінь щипає траву по 16 годин на день, майже без перерви.
 e In the open a horse grazes up to 16 hours a day, almost without a break.
 d Draußen grast ein Pferd bis zu 16 Stunden am Tag, fast ohne Pause.
 human
-r За всю жизнь через желудок человека проходит больше 30 тонн еды. Это как пять слонов.
+u За все життя через шлунок людини проходить понад 30 тонн їжі. Це як п’ять слонів.
 e In a lifetime more than 30 tonnes of food pass through a human stomach. That is like five elephants.
 d In einem Leben wandern über 30 Tonnen Essen durch den Magen. Das ist so viel wie fünf Elefanten.
 # rumen
 cow
-r В одной чайной ложке из рубца живёт больше микробов, чем людей на всей Земле.
+u В одній чайній ложці з рубця живе більше мікробів, ніж людей на всій Землі.
 e One teaspoon from the rumen holds more microbes than there are people on Earth.
 d In einem Teelöffel aus dem Pansen leben mehr Mikroben als Menschen auf der ganzen Erde.
-r Микробы делают из травы газ, и корова его отрыгивает: до 500 литров метана в день.
+u Мікроби роблять із трави газ, і корова його відригує: до 500 літрів метану на день.
 e The microbes turn grass into gas and the cow burps it out, up to 500 litres of methane a day.
 d Die Mikroben machen aus Gras Gas, und die Kuh rülpst es aus: bis zu 500 Liter Methan am Tag.
-r Жвачные животные — это ещё овцы, козы, олени и жирафы. У всех есть рубец.
+u Жуйні тварини — це ще вівці, кози, олені й жирафи. В усіх є рубець.
 e Sheep, goats, deer and giraffes chew the cud too. All of them have a rumen.
 d Auch Schafe, Ziegen, Hirsche und Giraffen sind Wiederkäuer. Sie alle haben einen Pansen.
 # reticulum
 cow
-r Сюда падает всё тяжёлое, что корова случайно проглотила. Фермеры дают коровам магнит: он лежит здесь и ловит гвозди.
+u Сюди падає все важке, що корова випадково проковтнула. Фермери дають коровам магніт: він лежить тут і ловить цвяхи.
 e Heavy things a cow swallows by mistake end up here. Farmers give cows a magnet that stays here and catches nails.
 d Alles Schwere, was die Kuh aus Versehen schluckt, landet hier. Bauern geben ihr einen Magneten, der hier Nägel fängt.
-r Сетка лежит совсем рядом с сердцем, между ними только тонкая диафрагма.
+u Сітка лежить зовсім поруч із серцем, між ними лише тонка діафрагма.
 e The reticulum sits right next to the heart, with only the thin diaphragm in between.
 d Der Netzmagen liegt ganz nah am Herzen, dazwischen ist nur das dünne Zwerchfell.
 # omasum
 cow
-r В этой «книжке» около ста страниц.
+u У цій «книжці» близько ста сторінок.
 e This "book" has about a hundred pages.
 d Dieses „Buch“ hat etwa hundert Seiten.
-r Он почти круглый и размером с баскетбольный мяч.
+u Вона майже кругла й завбільшки з баскетбольний м’яч.
 e It is almost round and about as big as a basketball.
 d Er ist fast rund und etwa so groß wie ein Basketball.
 # abomasum
 cow
-r У новорождённого телёнка работает только сычуг. Молоко попадает сюда по специальному желобку, мимо рубца.
+u У новонародженого теляти працює лише сичуг. Молоко потрапляє сюди спеціальним жолобком, повз рубець.
 e In a newborn calf only this stomach works. Milk runs straight into it along a special groove, past the rumen.
 d Beim neugeborenen Kalb arbeitet nur der Labmagen. Die Milch fließt durch eine Rinne direkt hierher, am Pansen vorbei.
-r Из сычуга телят получают фермент, который превращает молоко в сыр.
+u Із сичуга телят отримують фермент, який перетворює молоко на сир.
 e Calves' stomachs like this one give us rennet, which turns milk into cheese.
 d Aus dem Labmagen von Kälbern gewinnt man Lab. Damit wird Milch zu Käse.
 # liver
 human
-r Печень умеет отрастать. Даже из четверти может вырасти почти целая.
+u Печінка вміє відростати. Навіть із чверті може вирости майже ціла.
 e The liver can grow back. Even from a quarter of it, almost a whole one can regrow.
 d Die Leber kann nachwachsen. Selbst aus einem Viertel wird fast wieder eine ganze.
-r У печени больше пятисот разных дел.
+u У печінки понад п’ятсот різних справ.
 e The liver has more than five hundred different jobs.
 d Die Leber hat mehr als fünfhundert verschiedene Aufgaben.
 cat
-r Кошка не умеет делать витамин А из морковки, как мы. Ей нужно мясо.
+u Кішка не вміє робити вітамін А з морквини, як ми. Їй потрібне м’ясо.
 e A cat cannot make vitamin A from carrots the way we do. It needs meat.
 d Eine Katze kann aus Möhren kein Vitamin A machen wie wir. Sie braucht Fleisch.
 dog
-r Собаке нельзя шоколад! Её печень разбирает его очень медленно, и он становится ядом.
+u Собаці не можна шоколад! Його печінка розкладає шоколад дуже повільно, і той стає отрутою.
 e Never give a dog chocolate! Its liver breaks it down so slowly that it becomes poison.
 d Gib einem Hund nie Schokolade! Seine Leber baut sie so langsam ab, dass sie zu Gift wird.
 all
-r Печень всегда тёплая: она одна из главных печек тела.
+u Печінка завжди тепла: вона одна з головних пічок тіла.
 e The liver is always warm. It is one of the body's main heaters.
 d Die Leber ist immer warm. Sie ist einer der wichtigsten Öfen des Körpers.
-r У больших животных печень огромная: у коровы она весит несколько килограммов.
+u У великих тварин печінка величезна: у корови вона важить кілька кілограмів.
 e Big animals have huge livers. A cow's weighs several kilograms.
 d Große Tiere haben eine riesige Leber. Bei der Kuh wiegt sie mehrere Kilogramm.
 # gallbladder
 all
-r Какашки коричневые именно из-за желчи.
+u Какашки коричневі саме через жовч.
 e Bile is the reason why poo is brown.
 d Wegen der Galle ist Kacke braun.
-r Без желчного пузыря живут не только лошади, но и олени, крысы и голуби.
+u Без жовчного міхура живуть не лише коні, а й олені, щури та голуби.
 e Horses are not the only ones without a gallbladder. Deer, rats and pigeons have none either.
 d Nicht nur Pferde haben keine Gallenblase. Auch Hirsche, Ratten und Tauben kommen ohne aus.
 # pancreas
 all
-r В январе 1922 года инсулин впервые спас мальчика с диабетом. Его получили из поджелудочной железы коров.
+u У січні 1922 року інсулін уперше врятував хлопчика з діабетом. Його отримали з підшлункової залози корів.
 e In January 1922 insulin saved a boy with diabetes for the first time. It came from the pancreas of cattle.
 d Im Januar 1922 rettete Insulin zum ersten Mal einen Jungen mit Diabetes. Es stammte aus der Bauchspeicheldrüse von Rindern.
-r У человека она делает больше литра сока в день.
+u У людини вона робить понад літр соку на день.
 e In humans it makes more than a litre of juice a day.
 d Beim Menschen macht sie mehr als einen Liter Saft am Tag.
 # spleen
 horse
-r В селезёнке прячется не меньше трети всех красных клеток крови лошади.
+u У селезінці ховається не менш як третина всіх червоних клітин крові коня.
 e At least a third of all the horse's red blood cells wait in its spleen.
 d In der Milz wartet mindestens ein Drittel aller roten Blutkörperchen des Pferdes.
 dog
-r У собаки селезёнка тоже умеет сжиматься и подбрасывать кровь для бега.
+u У собаки селезінка теж уміє стискатися й підкидати кров для бігу.
 e A dog's spleen can also squeeze and add extra blood for a run.
 d Auch die Milz des Hundes kann sich zusammenziehen und zusätzliches Blut fürs Rennen liefern.
 human
-r Морские кочевники баджо ныряют за рыбой уже много веков. Селезёнка у них в полтора раза больше, чем у соседей.
+u Морські кочівники баджо пірнають по рибу вже багато століть. Селезінка в них у півтора раза більша, ніж у сусідів.
 e The Bajau people have been diving for fish for centuries. Their spleens are one and a half times as big as their neighbours'.
 d Die Seenomaden der Bajau tauchen seit Jahrhunderten nach Fisch. Ihre Milz ist anderthalbmal so groß wie die ihrer Nachbarn.
-r Без селезёнки можно жить: её работу берут на себя другие органы.
+u Без селезінки можна жити: її роботу беруть на себе інші органи.
 e You can live without a spleen. Other organs take over its work.
 d Man kann ohne Milz leben. Andere Organe übernehmen ihre Arbeit.
 all
-r Селезёнка разбирает старые клетки крови. У человека они живут около 120 дней, у кошки около 70.
+u Селезінка розбирає старі клітини крові. У людини вони живуть близько 120 днів, у кішки близько 70.
 e The spleen takes old blood cells apart. They live about 120 days in humans and about 70 in cats.
 d Die Milz zerlegt alte Blutzellen. Beim Menschen leben sie etwa 120 Tage, bei der Katze etwa 70.
-r Железо из старых клеток не пропадает: из него строят новые.
+u Залізо зі старих клітин не пропадає: з нього будують нові.
 e The iron from old cells is not wasted. It is used to build new ones.
 d Das Eisen aus alten Zellen geht nicht verloren. Daraus entstehen neue.
 # small-intestine
 cat
-r Она примерно в три раза длиннее самой кошки.
+u Вона приблизно втричі довша за саму кішку.
 e It is about three times as long as the cat itself.
 d Er ist etwa dreimal so lang wie die Katze selbst.
 dog
-r Собаки, в отличие от волков, хорошо переваривают крахмал. Они научились этому, живя рядом с людьми.
+u Собаки, на відміну від вовків, добре перетравлюють крохмаль. Вони навчилися цього, живучи поруч із людьми.
 e Unlike wolves, dogs digest starch well. They learned it while living with people.
 d Anders als Wölfe verdauen Hunde Stärke gut. Das haben sie im Leben mit den Menschen gelernt.
 horse
-r Если её вытянуть, она будет длиннее автобуса почти вдвое.
+u Якщо її витягнути, вона буде довша за автобус майже вдвічі.
 e Stretched out, it would be almost twice as long as a bus.
 d Ausgestreckt wäre er fast doppelt so lang wie ein Bus.
 cow
-r Если поставить её вертикально, она достанет до двенадцатого этажа.
+u Якщо поставити її вертикально, вона дістане до дванадцятого поверху.
 e Stood on end, it would reach the twelfth floor.
 d Aufrecht gestellt würde er bis zum zwölften Stock reichen.
 human
-r Она длиннее, чем рост жирафа, а помещается у тебя в животе.
+u Вона довша, ніж зріст жирафа, а вміщується в тебе в животі.
 e It is longer than a giraffe is tall, and yet it fits in your belly.
 d Er ist länger, als eine Giraffe hoch ist, und passt trotzdem in deinen Bauch.
 all
-r Внутри она покрыта крошечными ворсинками, как махровое полотенце.
+u Усередині вона вкрита крихітними ворсинками, як махровий рушник.
 e Inside it is covered with tiny bumps, like a fluffy towel.
 d Innen ist er mit winzigen Zotten bedeckt, wie ein flauschiges Handtuch.
 # large-intestine
 human
-r Здесь живут триллионы бактерий. Их примерно столько же, сколько собственных клеток во всём теле.
+u Тут живуть трильйони бактерій. Їх приблизно стільки ж, скільки власних клітин у всьому тілі.
 e Trillions of bacteria live here, about as many as there are cells in your whole body.
 d Hier leben Billionen Bakterien, etwa so viele, wie dein ganzer Körper Zellen hat.
 horse
-r В неё помещается около 80 литров, как в половину ванны.
+u У неї вміщується близько 80 літрів, як у половину ванни.
 e It holds about 80 litres, half a bathtub.
 d In ihn passen rund 80 Liter, eine halbe Badewanne.
 cow
-r У коровы она закручена спиралью, как раковина улитки.
+u У корови вона закручена спіраллю, як мушля равлика.
 e In a cow it is coiled into a spiral like a snail shell.
 d Bei der Kuh ist er spiralförmig aufgerollt wie ein Schneckenhaus.
 all
-r У вомбата какашки кубиками! Такими их делает толстая кишка.
+u У вомбата какашки кубиками! Такими їх робить товста кишка.
 e Wombats make cube-shaped poo! Their large intestine shapes it.
 d Wombats machen würfelförmige Kacke! Ihr Dickdarm formt sie so.
-r Еда проводит здесь больше времени, чем в желудке.
+u Їжа проводить тут більше часу, ніж у шлунку.
 e Food spends more time here than in the stomach.
 d Das Essen bleibt hier länger als im Magen.
 # cecum
 all
-r У лошади слепая кишка длиной около метра и вмещает больше 30 литров.
+u У коня сліпа кишка завдовжки близько метра й вміщує понад 30 літрів.
 e A horse's caecum is about a metre long and holds more than 30 litres.
 d Der Blinddarm des Pferdes ist etwa einen Meter lang und fasst über 30 Liter.
-r Рекорд у коалы: слепая кишка у неё длиной до двух метров, чтобы переваривать эвкалипт.
+u Рекорд у коали: сліпа кишка в неї завдовжки до двох метрів, щоб перетравлювати евкаліпт.
 e The koala holds the record. Its caecum is up to two metres long, to digest eucalyptus.
 d Den Rekord hält der Koala: Sein Blinddarm ist bis zu zwei Meter lang, um Eukalyptus zu verdauen.
-r Кишка называется слепой, потому что с одного конца она закрыта, как тупик.
+u Кишка називається сліпою, бо з одного кінця вона закрита, як глухий кут.
 e Its Latin name means "blind", because one end is closed like a dead end.
 d Er heißt Blinddarm, weil ein Ende zu ist wie eine Sackgasse.
 # kidneys
 human
-r За день почки пропускают через себя около 180 литров жидкости. Наружу выходит всего полтора.
+u За день нирки пропускають через себе близько 180 літрів рідини. Назовні виходить лише півтора.
 e Every day your kidneys filter about 180 litres of fluid. Only one and a half leave the body.
 d Deine Nieren filtern jeden Tag etwa 180 Liter Flüssigkeit. Nur anderthalb verlassen den Körper.
-r Человек может жить с одной почкой. Поэтому вторую можно подарить тому, кто болеет.
+u Людина може жити з однією ниркою. Тому другу можна подарувати тому, хто хворіє.
 e A person can live with one kidney, so the other can be given to someone who is ill.
 d Ein Mensch kann mit einer Niere leben. Deshalb kann man die andere einem Kranken schenken.
 cat
-r Мышь почти на 70 процентов состоит из воды. Поэтому кошка, которая ест мышей, почти не пьёт.
+u Миша майже на 70 відсотків складається з води. Тому кішка, яка їсть мишей, майже не п’є.
 e A mouse is almost 70 percent water, so a cat that eats mice hardly drinks.
 d Eine Maus besteht zu fast 70 Prozent aus Wasser. Deshalb trinkt eine Mäusejägerin kaum.
 dog
-r У собаки правая почка лежит ближе к голове, чем левая. У человека правая, наоборот, ниже.
+u У собаки права нирка лежить ближче до голови, ніж ліва. У людини права, навпаки, нижче.
 e In a dog the right kidney sits further forward than the left. In humans the right one is lower.
 d Beim Hund liegt die rechte Niere weiter vorn als die linke. Beim Menschen sitzt die rechte tiefer.
 horse
-r Правая почка у лошади похожа на сердечко, а левая на фасолину.
+u Права нирка в коня схожа на сердечко, а ліва на квасолину.
 e A horse's right kidney looks like a heart and the left one like a bean.
 d Die rechte Niere des Pferdes sieht aus wie ein Herz, die linke wie eine Bohne.
 cow
-r Каждая почка коровы собрана примерно из двадцати долек.
+u Кожна нирка корови зібрана приблизно з двадцяти часточок.
 e Each of a cow's kidneys is made of about twenty little lobes.
 d Jede Niere der Kuh besteht aus etwa zwanzig Läppchen.
 all
-r Почки прижаты к спине и прячутся под последними рёбрами.
+u Нирки притиснуті до спини й ховаються під останніми ребрами.
 e The kidneys lie against the back, tucked under the last ribs.
 d Die Nieren liegen am Rücken und verstecken sich unter den letzten Rippen.
 # urinary-bladder
 all
-r Кошка, корова и даже слон писают одинаково долго: примерно 21 секунду. Учёные получили за это шуточную премию.
+u Кішка, корова й навіть слон пісяють однаково довго: приблизно 21 секунду. Учені отримали за це жартівливу премію.
 e A cat, a cow and even an elephant pee for about the same time, some 21 seconds. The discovery won a joke Nobel Prize.
 d Katze, Kuh und sogar Elefant pinkeln etwa gleich lang: rund 21 Sekunden. Dafür gab es einen Spaß-Nobelpreis.
-r Когда он наполняется, он растягивается, как воздушный шарик.
+u Коли він наповнюється, він розтягується, як повітряна кулька.
 e As it fills up, it stretches like a balloon.
 d Wenn sie sich füllt, dehnt sie sich wie ein Luftballon.
 human
-r В туалет хочется, когда внутри набирается примерно стакан.
+u У туалет хочеться, коли всередині набирається приблизно склянка.
 e You start to feel the need to go when there is about a glassful inside.
 d Du merkst, dass du musst, wenn etwa ein Glas voll drin ist.
 dog
-r Собака не выливает всё сразу. Она оставляет по чуть-чуть, чтобы другие собаки прочитали её «письма».
+u Собака не виливає все одразу. Він залишає потрошку, щоб інші собаки прочитали його «листи».
 e A dog does not empty it all at once. It leaves a little here and there, so other dogs can read its messages.
 d Ein Hund leert sie nicht auf einmal. Er hinterlässt überall ein bisschen, damit andere Hunde seine „Briefe“ lesen.
 # thyroid
 all
-r Головастик превращается в лягушку благодаря гормону именно этой железы.
+u Пуголовок перетворюється на жабу завдяки гормону саме цієї залози.
 e Tadpoles turn into frogs thanks to the hormone from this very gland.
 d Kaulquappen werden durch das Hormon genau dieser Drüse zu Fröschen.
 human
-r По форме она похожа на бабочку.
+u За формою вона схожа на метелика.
 e It is shaped like a butterfly.
 d Sie sieht aus wie ein Schmetterling.
 cat
-r У пожилых кошек она иногда работает слишком быстро. Тогда кошка много ест, но худеет.
+u У літніх кішок вона іноді працює надто швидко. Тоді кішка багато їсть, але худне.
 e In old cats it sometimes works too fast. Then the cat eats a lot but gets thinner.
 d Bei alten Katzen arbeitet sie manchmal zu schnell. Dann frisst die Katze viel und wird trotzdem dünner.
 all
-r Для работы ей нужен йод. Он есть в морской рыбе и йодированной соли.
+u Для роботи їй потрібен йод. Він є в морській рибі та йодованій солі.
 e It needs iodine to work. You find it in sea fish and iodised salt.
 d Sie braucht Jod. Das steckt in Seefisch und in Jodsalz.
 # thymus
 all
-r Здесь строгие экзамены: их сдают всего несколько клеток из ста.
+u Тут суворі іспити: їх складають лише кілька клітин зі ста.
 e The exams here are strict. Only a few cells out of a hundred pass.
 d Hier gibt es strenge Prüfungen: Nur wenige von hundert Zellen bestehen sie.
-r Клетки, которые прошли эту школу, так и называются: Т-клетки. «Т» — от слова «тимус».
+u Клітини, які пройшли цю школу, так і називаються: Т-клітини. «Т» — від слова «тимус».
 e The cells that finish this school are called T cells. The T stands for thymus.
 d Die Zellen aus dieser Schule heißen T-Zellen. Das T steht für Thymus.
 # salivary
 dog
-r Учёный Павлов заметил, что собаки пускают слюну, едва услышат звук, после которого всегда дают еду.
+u Учений Павлов помітив, що собаки пускають слину, щойно почують звук, після якого завжди дають їжу.
 e The scientist Pavlov noticed that dogs drool as soon as they hear a sound that always comes before food.
 d Der Forscher Pawlow bemerkte: Hunden läuft schon der Speichel, wenn sie ein Geräusch hören, nach dem es immer Futter gibt.
 horse
-r Лошадь выделяет до 40 литров слюны в день, но только когда жуёт.
+u Кінь виділяє до 40 літрів слини на день, але лише коли жує.
 e A horse makes up to 40 litres of saliva a day, but only while it chews.
 d Ein Pferd bildet bis zu 40 Liter Speichel am Tag, aber nur beim Kauen.
 cow
-r Коровья слюна работает как сода: не даёт желудку стать слишком кислым.
+u Коров’яча слина працює як сода: не дає шлунку стати надто кислим.
 e Cow saliva works like baking soda. It stops the stomach from getting too sour.
 d Der Speichel der Kuh wirkt wie Natron: Er verhindert, dass der Pansen zu sauer wird.
 cat
-r Кошка умывается слюной. Когда слюна высыхает на шерсти, кошке становится прохладнее.
+u Кішка вмивається слиною. Коли слина висихає на шерсті, кішці стає прохолодніше.
 e A cat washes itself with saliva. As it dries on the fur, it cools the cat down.
 d Eine Katze wäscht sich mit Speichel. Trocknet er auf dem Fell, kühlt das die Katze.
 all
-r За день у человека получается около литра слюны.
+u За день у людини виходить близько літра слини.
 e A human makes about a litre of saliva a day.
 d Ein Mensch bildet etwa einen Liter Speichel am Tag.
-r Пожуй кусочек хлеба подольше. Он станет сладким: слюна уже начала его переваривать.
+u Пожуй шматочок хліба довше. Він стане солодким: слина вже почала його перетравлювати.
 e Chew a piece of bread for a long time. It turns sweet because saliva has already started to digest it.
 d Kau ein Stück Brot ganz lange. Es wird süß, weil der Speichel schon mit dem Verdauen beginnt.
 # tongue
 cat
-r Язык кошки покрыт сотнями крошечных крючков. Поэтому он шершавый, как тёрка, и расчёсывает шерсть.
+u Язик кішки вкритий сотнями крихітних гачків. Тому він шорсткий, як тертка, і розчісує шерсть.
 e A cat's tongue is covered with hundreds of tiny hooks. That makes it rough like a grater, and it combs the fur.
 d Auf der Katzenzunge sitzen Hunderte winzige Häkchen. Deshalb ist sie rau wie eine Reibe und kämmt das Fell.
-r Кошка не чувствует сладкого. Конфета для неё без вкуса.
+u Кішка не відчуває солодкого. Цукерка для неї без смаку.
 e Cats cannot taste sweet things. To them candy has no flavour.
 d Katzen schmecken nichts Süßes. Bonbons sind für sie langweilig.
 dog
-r Когда собака пьёт, она загибает язык назад и черпает воду, как ложкой.
+u Коли собака п’є, він загинає язик назад і черпає воду, як ложкою.
 e When a dog drinks, it curls its tongue backwards and scoops up water like a ladle.
 d Beim Trinken rollt der Hund die Zunge nach hinten und schöpft das Wasser wie mit einer Kelle.
 horse
-r Лошадь пьёт не языком, а губами: втягивает воду, как через трубочку.
+u Кінь п’є не язиком, а губами: втягує воду, як через соломинку.
 e A horse does not lap water. It sucks it in through its lips, as if through a straw.
 d Ein Pferd schlürft Wasser nicht mit der Zunge. Es saugt es mit den Lippen ein wie durch einen Strohhalm.
 cow
-r Корова обхватывает пучок травы языком и отрывает его. Язык у неё длинный и шершавый.
+u Корова обхоплює пучок трави язиком і відриває його. Язик у неї довгий і шорсткий.
 e A cow wraps its tongue around a tuft of grass and tears it off. The tongue is long and rough.
 d Die Kuh schlingt die Zunge um ein Grasbüschel und reißt es ab. Ihre Zunge ist lang und rau.
 human
-r Отпечаток языка у каждого человека свой, как отпечаток пальца.
+u Відбиток язика в кожної людини свій, як відбиток пальця.
 e Everyone's tongue print is different, just like a fingerprint.
 d Der Abdruck der Zunge ist bei jedem Menschen anders, wie ein Fingerabdruck.
 all
-r У жирафа язык длиной почти полметра и тёмного цвета. Так солнце его не обожжёт.
+u У жирафа язик завдовжки майже пів метра й темного кольору. Так сонце його не обпече.
 e A giraffe's tongue is almost half a metre long and dark. That may protect it from sunburn.
 d Die Zunge der Giraffe ist fast einen halben Meter lang und dunkel. Das schützt sie wohl vor Sonnenbrand.
 # @chew
 all
-r Для своего размера жевательная мышца — самая сильная в теле человека.
+u Для свого розміру жувальний м’яз — найсильніший у тілі людини.
 e For its size, the chewing muscle is the strongest in the human body.
 d Für ihre Größe ist die Kaumuskulatur die stärkste im menschlichen Körper.
-r Приложи пальцы к вискам и пожуй. Чувствуешь, как там двигается? Это тоже жевательная мышца.
+u Приклади пальці до скронь і пожуй. Відчуваєш, як там рухається? Це теж жувальний м’яз.
 e Put your fingers on your temples and chew. Feel something moving? That is a chewing muscle too.
 d Leg die Finger an die Schläfen und kau. Spürst du, wie sich etwas bewegt? Auch das ist ein Kaumuskel.
 # @neck
 all
-r Когда ты просто сидишь прямо, мышцы шеи не дают голове упасть. Они работают весь день.
+u Коли ти просто сидиш прямо, м’язи шиї не дають голові впасти. Вони працюють увесь день.
 e Even when you just sit up, your neck muscles keep your head from dropping. They work all day.
 d Selbst wenn du nur gerade sitzt, halten die Halsmuskeln deinen Kopf. Sie arbeiten den ganzen Tag.
-r Лошадь на шагу кивает головой. Так она помогает себе идти.
+u Кінь, ідучи кроком, киває головою. Так він допомагає собі йти.
 e A horse nods its head as it walks. That helps it move along.
 d Ein Pferd nickt beim Gehen mit dem Kopf. Das hilft ihm beim Laufen.
 # trapezius
 all
-r Она похожа на воздушного змея с четырьмя углами. Отсюда и название: трапеция.
+u Він схожий на повітряного змія з чотирма кутами. Звідси й назва: трапеція.
 e It looks like a kite with four corners. That is where the name comes from: a trapeze.
 d Er sieht aus wie ein Drachen mit vier Ecken. Daher kommt der Name: Trapez.
-r Когда ты пожимаешь плечами, работает именно она.
+u Коли ти знизуєш плечима, працює саме він.
 e This is the muscle you use when you shrug your shoulders.
 d Mit diesem Muskel zuckst du mit den Schultern.
 # @pull
 all
-r Это самая широкая мышца спины. Обезьяны с её помощью подтягиваются на ветках.
+u Це найширший м’яз спини. Мавпи з його допомогою підтягуються на гілках.
 e This is the widest muscle of the back. Monkeys use it to pull themselves up on branches.
 d Das ist der breiteste Rückenmuskel. Affen ziehen sich damit an Ästen hoch.
-r Пловцы гребут именно этой мышцей. Поэтому спина у них широкая.
+u Плавці гребуть саме цим м’язом. Тому спина в них широка.
 e Swimmers pull themselves through the water with this muscle. That is why their backs are broad.
 d Schwimmer ziehen sich mit diesem Muskel durchs Wasser. Deshalb haben sie einen breiten Rücken.
 # @arm
 all
-r Когда кошка спрыгивает со шкафа, эти мышцы работают как амортизаторы.
+u Коли кішка зістрибує із шафи, ці м’язи працюють як амортизатори.
 e When a cat jumps down from a cupboard, these muscles work as shock absorbers.
 d Springt eine Katze vom Schrank, wirken diese Muskeln wie Stoßdämpfer.
-r Подними руку и положи ладонь на плечо. Чувствуешь, как мышца стала твёрдой?
+u Підніми руку й поклади долоню на плече. Відчуваєш, як м’яз став твердим?
 e Lift one arm and put your other hand on its shoulder. Can you feel the muscle go hard?
 d Heb einen Arm und leg die andere Hand auf die Schulter. Spürst du, wie der Muskel hart wird?
 # deltoid
 all
-r Она треугольная, как греческая буква дельта: Δ. Поэтому её так и назвали.
+u Він трикутний, як грецька літера дельта: Δ. Тому його так і назвали.
 e It is a triangle, like the Greek letter delta: Δ. That is how it got its name.
 d Er ist dreieckig wie der griechische Buchstabe Delta: Δ. Daher hat er seinen Namen.
-r Прививку часто делают именно сюда.
+u Щеплення часто роблять саме сюди.
 e This is the spot where you often get a vaccination.
 d Genau hier bekommt man oft eine Impfung.
 # @arm1
 all
-r Бицепс умеет не только сгибать руку. Он ещё поворачивает ладонь вверх, как отвёртку.
+u Біцепс уміє не лише згинати руку. Він ще повертає долоню вгору, як викрутку.
 e The biceps does more than bend your arm. It also turns your palm up, like a screwdriver.
 d Der Bizeps beugt nicht nur den Arm. Er dreht auch die Handfläche nach oben, wie einen Schraubenzieher.
-r Слово «бицепс» значит «двуглавый»: вверху мышца раздваивается.
+u Слово «біцепс» означає «двоголовий»: угорі м’яз роздвоюється.
 e "Biceps" means "two-headed". At the top the muscle splits in two.
 d „Bizeps“ heißt „zweiköpfig“: Oben teilt sich der Muskel in zwei.
-r У лошади бицепс не раздваивается, а внутри у него сухожилие, которое помогает стоять без усилий.
+u У коня біцепс не роздвоюється, а всередині в нього сухожилля, яке допомагає стояти без зусиль.
 e A horse's biceps has only one head, and a tendon inside it helps the horse stand without effort.
 d Beim Pferd hat der Bizeps nur einen Kopf. Eine Sehne darin hilft ihm, ohne Mühe zu stehen.
 # @arm2
 all
-r Самая толстая часть твоей руки выше локтя — это трицепс, а вовсе не бицепс.
+u Найтовща частина твоєї руки вище ліктя — це трицепс, а зовсім не біцепс.
 e The thickest part of your upper arm is the triceps, not the biceps.
 d Der dickste Teil deines Oberarms ist der Trizeps und nicht der Bizeps.
-r «Трицепс» значит «трёхглавый». А у собаки у него целых четыре головки.
+u «Трицепс» означає «триголовий». А в собаки в нього аж чотири головки.
 e "Triceps" means "three-headed". In a dog it even has four heads.
 d „Trizeps“ heißt „dreiköpfig“. Beim Hund hat er sogar vier Köpfe.
 # @chest
 all
-r У птиц это мышцы полёта. У голубя они весят почти треть всего тела.
+u У птахів це м’язи польоту. У голуба вони важать майже третину всього тіла.
 e In birds these are the flight muscles. In a pigeon they make up almost a third of the body.
 d Bei Vögeln sind das die Flugmuskeln. Bei der Taube machen sie fast ein Drittel des Körpers aus.
-r Прижми ладони друг к другу изо всех сил. Чувствуешь, как напряглась грудь?
+u Притисни долоні одну до одної щосили. Відчуваєш, як напружилися груди?
 e Press your palms together as hard as you can. Can you feel your chest tighten?
 d Drück die Handflächen ganz fest aneinander. Spürst du, wie sich die Brust anspannt?
 # @abs
 all
-r Когда долго смеёшься, живот болит из-за этих мышц. Смех для них как зарядка.
+u Коли довго смієшся, живіт болить через ці м’язи. Сміх для них як зарядка.
 e If you laugh for a long time, it is these muscles that ache. Laughing is exercise for them.
 d Wenn du lange lachst, tun dir diese Muskeln weh. Lachen ist für sie wie Sport.
-r У животных они держат тяжёлый живот снизу, как широкий пояс.
+u У тварин вони тримають важкий живіт знизу, як широкий пояс.
 e In animals they hold up the heavy belly from below, like a wide belt.
 d Bei Tieren halten sie den schweren Bauch von unten wie ein breiter Gürtel.
 # rectus-abdominis
 all
-r «Кубики» на животе есть у всех, просто обычно они спрятаны под кожей и жирком.
+u «Кубики» на животі є в усіх, просто зазвичай вони сховані під шкірою та жирком.
 e Everyone has a six-pack. It is usually just hidden under skin and a little fat.
 d Einen Waschbrettbauch hat jeder, nur liegt er meist unter Haut und etwas Fett versteckt.
-r Мышцу делят на кубики тонкие сухожилия, как верёвочки на колбаске.
+u М’яз ділять на кубики тонкі сухожилля, як мотузочки на ковбасці.
 e Thin tendons divide the muscle into blocks, like string around a sausage.
 d Dünne Sehnen teilen den Muskel in Päckchen, wie Schnüre eine Wurst.
 # @glut
 human
-r Большая ягодичная мышца — самая большая в твоём теле. Она держит тебя прямо.
+u Великий сідничний м’яз — найбільший у твоєму тілі. Він тримає тебе прямо.
 e The gluteus maximus is the biggest muscle in your body. It holds you upright.
 d Der große Gesäßmuskel ist der größte Muskel deines Körpers. Er hält dich aufrecht.
-r Встань со стула и положи руки на попу. Чувствуешь, как мышцы напряглись?
+u Устань зі стільця й поклади руки на сідниці. Відчуваєш, як м’язи напружилися?
 e Get up from a chair with your hands on your bottom. Can you feel the muscles tighten?
 d Steh vom Stuhl auf und leg die Hände auf den Po. Spürst du, wie sich die Muskeln anspannen?
 cat
-r Перед прыжком кошка виляет задом. Зачем, точно не знают: может быть, проверяет опору и греет мышцы.
+u Перед стрибком кішка виляє задом. Навіщо, точно не знають: можливо, перевіряє опору й гріє м’язи.
 e Before it pounces, a cat wiggles its bottom. Nobody is sure why. Maybe it tests its grip and warms up.
 d Vor dem Sprung wackelt die Katze mit dem Po. Warum, weiß keiner genau. Vielleicht prüft sie ihren Halt.
 all
-r Когда зверь прыгает или срывается с места, главный толчок дают именно эти мышцы.
+u Коли звір стрибає або зривається з місця, головний поштовх дають саме ці м’язи.
 e When an animal jumps or bursts into a run, the big push comes from these muscles.
 d Springt ein Tier oder rennt es los, kommt der große Schub aus diesen Muskeln.
-r У животных на четырёх лапах самая большая здесь средняя мышца, а у человека — внешняя.
+u У тварин на чотирьох лапах найбільший тут середній м’яз, а в людини — зовнішній.
 e In four-legged animals the middle muscle here is the biggest. In humans it is the outer one.
 d Bei Vierbeinern ist hier der mittlere Muskel der größte, beim Menschen der äußere.
 # @ham
 all
-r Согни ногу и потрогай под коленкой: два тугих шнура — это сухожилия таких мышц.
+u Зігни ногу й помацай під коліном: два тугі шнури — це сухожилля таких м’язів.
 e Bend your leg and feel behind the knee. The two tight cords are tendons of muscles like this.
 d Beug dein Bein und fühl in der Kniekehle: Die zwei straffen Stränge sind Sehnen solcher Muskeln.
-r Бегуны-спринтеры чаще всего тянут именно эту мышцу.
+u Бігуни-спринтери найчастіше тягнуть саме цей м’яз.
 e This is the muscle that sprinters pull most often.
 d Genau diesen Muskel zerren sich Sprinter am häufigsten.
 # @quad
 all
-r Когда спускаешься с горы, эта мышца работает как тормоз. Поэтому потом дрожат ноги.
+u Коли спускаєшся з гори, цей м’яз працює як гальмо. Тому потім тремтять ноги.
 e When you walk downhill, this muscle works as a brake. That is why your legs feel shaky afterwards.
 d Beim Bergabgehen arbeitet dieser Muskel als Bremse. Deshalb zittern dir danach die Beine.
-r Врач стучит молоточком под коленом, и нога подпрыгивает сама. Это сработала эта мышца.
+u Лікар стукає молоточком під коліном, і нога підстрибує сама. Це спрацював цей м’яз.
 e When a doctor taps below your knee, your leg kicks by itself. That is this muscle at work.
 d Klopft die Ärztin unter dein Knie, zuckt das Bein von allein. Das macht dieser Muskel.
 # sartorius
 all
-r Это самая длинная мышца человека: от таза до внутренней стороны колена.
+u Це найдовший м’яз людини: від таза до внутрішнього боку коліна.
 e This is the longest muscle in the human body, running from the hip to the inside of the knee.
 d Das ist der längste Muskel des Menschen: vom Becken bis zur Innenseite des Knies.
-r Её назвали в честь портных: они раньше шили, сидя по-турецки, а ноги скрещивает как раз она.
+u Його назвали на честь кравців: вони колись шили, сидячи по-турецьки, а ноги схрещує якраз він.
 e It is named after tailors, who used to sew sitting cross-legged. This muscle helps you sit like that.
 d Er heißt nach den Schneidern: Sie nähten früher im Schneidersitz, und dabei hilft dieser Muskel.
 # @thigh
 all
-r Всадник держится в седле в основном этими мышцами.
+u Вершник тримається в сідлі переважно цими м’язами.
 e These are the muscles a rider uses to hold on to a horse.
 d Mit diesen Muskeln hält sich ein Reiter im Sattel.
-r Постой на одной ноге. Эти мышцы всё время чуть-чуть двигаются, чтобы ты не упал.
+u Постій на одній нозі. Ці м’язи весь час ледь-ледь рухаються, щоб ти не впав.
 e Stand on one leg. These muscles keep making tiny moves so that you do not fall.
 d Stell dich auf ein Bein. Diese Muskeln bewegen sich ständig ein bisschen, damit du nicht umfällst.
 # @calf
 all
-r Икры называют вторым сердцем: при каждом шаге они выталкивают кровь вверх.
+u Литки називають другим серцем: при кожному кроці вони виштовхують кров угору.
 e Calves are called a second heart. With every step they push blood back up.
 d Die Waden nennt man das zweite Herz: Bei jedem Schritt drücken sie das Blut nach oben.
-r У кошки такая же мышца сгибает ногу в пружину, и она прыгает выше стола.
+u У кішки такий самий м’яз згинає ногу в пружину, і вона стрибає вище за стіл.
 e In a cat this same muscle loads the leg like a spring, and it leaps higher than a table.
 d Bei der Katze spannt derselbe Muskel das Bein wie eine Feder, und sie springt höher als ein Tisch.
 # soleus
 all
-r Она плоская, как рыба. Её и назвали в честь рыбы: по-русски камбала, по-латыни морской язык.
+u Він плаский, як риба. Його й назвали на честь риби: українською камбала, латиною морський язик.
 e It is flat like a fish and was named after one: the sole.
 d Er ist flach wie ein Fisch. Man nannte ihn nach der Scholle, auf Latein nach der Seezunge.
-r Эта мышца почти не устаёт. Она держит тебя, пока ты стоишь.
+u Цей м’яз майже не втомлюється. Він тримає тебе, поки ти стоїш.
 e This muscle hardly ever gets tired. It holds you up while you stand.
 d Dieser Muskel wird kaum müde. Er hält dich, solange du stehst.
 # @shin
 all
-r Если долго и быстро идти, спереди голени начинает жечь. Это устала она.
+u Якщо довго й швидко йти, спереду гомілки починає пекти. Це втомився він.
 e If you walk fast for a long time, the front of your shin starts to burn. That is this muscle getting tired.
 d Gehst du lange und schnell, brennt es vorn am Schienbein. Dann ist dieser Muskel müde.
-r Походи на пятках. Стопу вверх сейчас тянут именно эти мышцы.
+u Походи на п’ятах. Стопу вгору зараз тягнуть саме ці м’язи.
 e Try walking on your heels. These are the muscles pulling your feet up.
 d Geh mal auf den Fersen. Jetzt ziehen genau diese Muskeln deine Füße hoch.
 # @step
 all
-r У лошади эта мышца длиной почти метр: от головы до самого плеча.
+u У коня цей м’яз завдовжки майже метр: від голови до самого плеча.
 e In a horse this muscle is almost a metre long and runs from the head to the shoulder.
 d Beim Pferd ist dieser Muskel fast einen Meter lang und reicht vom Kopf bis zur Schulter.
-r Когда нога стоит на земле, та же мышца наклоняет голову вбок.
+u Коли нога стоїть на землі, той самий м’яз нахиляє голову вбік.
 e When the leg is on the ground, the same muscle bends the head to the side.
 d Steht das Bein am Boden, neigt derselbe Muskel den Kopf zur Seite.
 # @sling
 all
-r Благодаря этим мышцам лошадь может наклоняться в повороте, как мотоцикл.
+u Завдяки цим м’язам кінь може нахилятися на повороті, як мотоцикл.
 e Thanks to these muscles a horse can lean into a bend like a motorbike.
 d Dank dieser Muskeln kann sich ein Pferd in die Kurve legen wie ein Motorrad.
-r По краю она похожа на пилу. Поэтому её и назвали зубчатой.
+u По краю він схожий на пилку. Тому його й назвали зубчастим.
 e Its edge looks like a saw. That is why its name means "toothed".
 d Sein Rand sieht aus wie eine Säge. Deshalb heißt er Sägemuskel.
 # serratus-anterior
 all
-r Её называют мышцей боксёра: она резко выбрасывает руку вперёд.
+u Його називають м’язом боксера: він різко викидає руку вперед.
 e It is called the boxer's muscle because it throws the arm forward.
 d Man nennt ihn Boxermuskel, denn er schnellt den Arm nach vorn.
-r По краю она похожа на пилу. Поэтому её и назвали зубчатой.
+u По краю він схожий на пилку. Тому його й назвали зубчастим.
 e Its edge looks like a saw. That is why its name means "toothed".
 d Sein Rand sieht aus wie eine Säge. Deshalb heißt er Sägemuskel.
 # @back
 all
-r У лошади прямо на этих мышцах лежит седло.
+u У коня просто на цих м’язах лежить сідло.
 e On a horse the saddle sits right on these muscles.
 d Beim Pferd liegt der Sattel genau auf diesen Muskeln.
-r Кошка выгибает спину дугой, чтобы казаться больше. Держат эту дугу мышцы спины и живота.
+u Кішка вигинає спину дугою, щоб здаватися більшою. Тримають цю дугу м’язи спини й живота.
 e A cat arches its back to look bigger. The muscles of the back and belly hold that arch.
 d Eine Katze macht einen Buckel, um größer zu wirken. Rücken- und Bauchmuskeln halten ihn.
 # @breath
 all
-r Эти мышцы работают больше двадцати тысяч раз в день, и тебе не нужно об этом думать.
+u Ці м’язи працюють понад двадцять тисяч разів на день, і тобі не треба про це думати.
 e These muscles work more than twenty thousand times a day without you thinking about it.
 d Diese Muskeln arbeiten mehr als zwanzigtausendmal am Tag, ganz ohne dass du daran denkst.
-r Положи руки на бока и глубоко вдохни. Рёбра расходятся в стороны, как ручка ведра.
+u Поклади руки на боки й глибоко вдихни. Ребра розходяться в боки, як ручка відра.
 e Put your hands on your sides and breathe in deeply. Your ribs swing out like the handle of a bucket.
 d Leg die Hände an die Seiten und atme tief ein. Die Rippen schwingen nach außen wie ein Eimerhenkel.
 # diaphragm
 all
-r Икота — это когда диафрагма вдруг дёргается сама.
+u Гикавка — це коли діафрагма раптом смикається сама.
 e Hiccups happen when the diaphragm suddenly jerks on its own.
 d Schluckauf bekommst du, wenn das Zwerchfell plötzlich von allein zuckt.
-r Такая диафрагма есть только у млекопитающих. Птицы и ящерицы дышат без неё.
+u Така діафрагма є лише в ссавців. Птахи та ящірки дихають без неї.
 e Only mammals have a diaphragm like this. Birds and lizards breathe without one.
 d So ein Zwerchfell haben nur Säugetiere. Vögel und Eidechsen atmen ohne.
-r Лошади и собаки тоже икают.
+u Коні й собаки теж гикають.
 e Horses and dogs get hiccups too.
 d Auch Pferde und Hunde bekommen Schluckauf.
 # @tendon
 all
-r Сухожилия сделаны из коллагена. Из него же получается желатин для желе.
+u Сухожилля зроблені з колагену. З нього ж виходить желатин для желе.
 e Tendons are made of collagen. Gelatine for jelly is made from it too.
 d Sehnen bestehen aus Kollagen. Daraus macht man auch Gelatine für Wackelpudding.
-r Кенгуру скачет на своих сухожилиях, как на пружинах, и почти не устаёт.
+u Кенгуру скаче на своїх сухожиллях, як на пружинах, і майже не втомлюється.
 e A kangaroo hops on its tendons as if on springs and hardly gets tired.
 d Ein Känguru hüpft auf seinen Sehnen wie auf Federn und wird kaum müde.
 # calcaneal-tendon
 all
-r Это самое толстое сухожилие. На бегу оно выдерживает груз в несколько раз тяжелее всего тела.
+u Це найтовще сухожилля. На бігу воно витримує вантаж у кілька разів важчий за все тіло.
 e This is the thickest tendon. When you run, it carries several times the weight of your whole body.
 d Das ist die dickste Sehne. Beim Rennen hält sie ein Vielfaches des Körpergewichts aus.
-r Его назвали в честь героя Ахилла: по легенде, ранить его можно было только в пятку.
+u Його назвали на честь героя Ахілла: за легендою, поранити його можна було лише в п’яту.
 e It is named after the hero Achilles. In the legend his heel was the only place he could be hurt.
 d Sie heißt nach dem Helden Achilles. Der Sage nach war er nur an der Ferse verwundbar.
 # @fore
 human
-r Соедини большой палец с мизинцем и согни кисть. У многих выступит сухожилие, но у каждого седьмого его нет совсем.
+u З’єднай великий палець із мізинцем і зігни кисть. У багатьох виступить сухожилля, але в кожного сьомого його немає зовсім.
 e Touch your thumb to your little finger and bend your wrist. Many people see a tendon pop up, but about one in seven has none.
 d Berühr mit dem Daumen den kleinen Finger und beug die Hand. Bei vielen tritt eine Sehne hervor, aber jedem Siebten fehlt sie.
-r Пошевели пальцами и посмотри на предплечье. Мышцы двигаются там, а не в пальцах.
+u Поворуши пальцями й подивися на передпліччя. М’язи рухаються там, а не в пальцях.
 e Wiggle your fingers and watch your forearm. The muscles move there, not in the fingers.
 d Wackel mit den Fingern und schau auf den Unterarm. Die Muskeln bewegen sich dort und nicht in den Fingern.
 cat
-r Такой мышцей кошка выпускает когти. В покое их прячет упругая связка.
+u Таким м’язом кішка випускає кігті. У спокої їх ховає пружна зв’язка.
 e A cat uses a muscle like this to push out its claws. At rest, a stretchy ligament keeps them hidden.
 d Mit so einem Muskel fährt die Katze ihre Krallen aus. In Ruhe hält ein elastisches Band sie versteckt.
 all
-r Мышцы сидят высоко, а к пальцам идут длинные тонкие сухожилия. Поэтому лапы и ноги внизу лёгкие.
+u М’язи сидять високо, а до пальців ідуть довгі тонкі сухожилля. Тому лапи й ноги внизу легкі.
 e The muscles sit high up, and long thin tendons run down to the toes. That keeps the lower leg light.
 d Die Muskeln sitzen weit oben, lange dünne Sehnen führen zu den Zehen. So bleibt das Bein unten leicht.
-r Лёгкую ногу проще быстро переставлять. Поэтому у бегунов она внизу такая тонкая.
+u Легку ногу простіше швидко переставляти. Тому в бігунів вона внизу така тонка.
 e A light leg is easier to swing fast. That is why running animals have such slim lower legs.
 d Ein leichtes Bein lässt sich schneller schwingen. Deshalb sind schnelle Tiere unten so schlank.
 # @spring
 all
-r На галопе такая связка растягивается, а потом возвращает силу, как резинка.
+u На галопі така зв’язка розтягується, а потім повертає силу, як гумка.
 e At a gallop this ligament stretches and then gives the energy back, like a rubber band.
 d Im Galopp dehnt sich dieses Band und gibt die Kraft dann zurück, wie ein Gummiband.
-r Она не даёт ноге у копыта прогнуться слишком сильно.
+u Вона не дає нозі біля копита прогнутися надто сильно.
 e It stops the leg above the hoof from sinking too far.
 d Es verhindert, dass das Bein über dem Huf zu tief durchsinkt.
 # @any
 all
-r В теле человека больше шестисот мышц. Чтобы сделать один шаг, работают десятки.
+u У тілі людини понад шістсот м’язів. Щоб зробити один крок, працюють десятки.
 e The human body has more than six hundred muscles. Dozens of them work for a single step.
 d Der Mensch hat über sechshundert Muskeln. Schon für einen Schritt arbeiten Dutzende.
-r Когда тебе холодно, мышцы начинают дрожать. Так они греют тело.
+u Коли тобі холодно, м’язи починають тремтіти. Так вони гріють тіло.
 e When you are cold, your muscles start to shiver. That is how they warm you up.
 d Wenn dir kalt ist, fangen die Muskeln an zu zittern. So wärmen sie den Körper.
-r Мышцы — это примерно треть веса человека, а у борзой больше половины.
+u М’язи — це приблизно третина ваги людини, а в хорта більше половини.
 e Muscles make up about a third of a human's weight and more than half of a greyhound's.
 d Muskeln machen etwa ein Drittel des Gewichts eines Menschen aus, beim Windhund mehr als die Hälfte.

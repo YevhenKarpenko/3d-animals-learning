@@ -1,464 +1,464 @@
 # eye
 cat
-r Кошке хватает примерно в шесть раз меньше света, чем человеку. Ночью она видит то, что для тебя сплошная темнота.
+u Кішці вистачає приблизно в шість разів менше світла, ніж людині. Уночі вона бачить те, що для тебе суцільна темрява.
 e A cat needs about six times less light than you do. At night it sees things where you see only darkness.
 d Eine Katze braucht etwa sechsmal weniger Licht als du. Nachts sieht sie noch etwas, wo du nur Dunkelheit siehst.
-r У кошки есть третье веко. Оно закрывает глаз сбоку, как шторка.
+u У кішки є третя повіка. Вона закриває око збоку, як шторка.
 e A cat has a third eyelid. It slides across the eye from the side like a curtain.
 d Eine Katze hat ein drittes Augenlid. Es schiebt sich von der Seite wie ein Vorhang über das Auge.
-r Все котята рождаются с закрытыми глазами. Открываются они через одну-две недели, и сначала всегда голубые.
+u Усі кошенята народжуються із заплющеними очима. Розплющуються вони за один-два тижні, і спочатку завжди блакитні.
 e Kittens are born with their eyes shut. They open after a week or two, and at first they are always blue.
 d Kätzchen kommen mit geschlossenen Augen zur Welt. Nach ein bis zwei Wochen gehen sie auf und sind zuerst immer blau.
 dog
-r У собаки есть мышца, которая поднимает бровь. У волков её почти нет. С ней и получаются «щенячьи глазки».
+u У собаки є м’яз, який піднімає брову. У вовків його майже немає. Саме з ним і виходять «щенячі очі».
 e Dogs have a muscle that lifts the eyebrow. Wolves hardly have it. That is how puppy eyes work.
 d Hunde haben einen Muskel, der die Augenbraue hebt. Wölfe haben ihn kaum. So entsteht der berühmte Hundeblick.
-r Когда собака и хозяин смотрят друг другу в глаза, у обоих прибавляется окситоцин, гормон привязанности.
+u Коли собака й господар дивляться одне одному в очі, в обох додається окситоцину, гормону прихильності.
 e When a dog and its owner look into each other's eyes, both get more oxytocin, the bonding hormone.
 d Wenn sich Hund und Mensch in die Augen schauen, steigt bei beiden das Bindungshormon Oxytocin.
 horse
-r Глаза у лошади одни из самых больших среди всех зверей на суше.
+u Очі в коня одні з найбільших серед усіх звірів на суходолі.
 e Horses have some of the biggest eyes of all land mammals.
 d Pferde haben mit die größten Augen aller Landsäugetiere.
-r Каждый глаз видит свою картинку. Поэтому лошадь одновременно замечает и траву слева, и тебя справа.
+u Кожне око бачить свою картинку. Тому кінь одночасно помічає і траву ліворуч, і тебе праворуч.
 e Each eye sees its own picture. A horse can watch the grass on its left and you on its right at the same time.
 d Jedes Auge sieht sein eigenes Bild. So sieht das Pferd links das Gras und rechts gleichzeitig dich.
-r Красный и зелёный лошадь почти не различает. Зато жёлтый и синий видит хорошо.
+u Червоний і зелений кінь майже не розрізняє. Зате жовтий і синій бачить добре.
 e A horse can hardly tell red from green, but it sees yellow and blue well.
 d Rot und Grün kann ein Pferd kaum unterscheiden. Gelb und Blau sieht es dagegen gut.
 cow
-r Красный цвет коровы и быки почти не различают. Быка на арене злит не красный плащ, а то, что им машут.
+u Червоний колір корови й бики майже не розрізняють. Бика на арені злить не червоний плащ, а те, що ним махають.
 e Cows and bulls can hardly see red. In the arena it is not the red cape that angers the bull, but the waving.
 d Kühe und Stiere sehen Rot kaum. In der Arena reizt den Stier nicht die rote Farbe, sondern das Wedeln mit dem Tuch.
-r Корова плохо видит глубину, поэтому пугается теней и луж на дороге: вдруг это яма?
+u Корова погано бачить глибину, тому лякається тіней і калюж на дорозі: а раптом це яма?
 e A cow judges depth poorly, so shadows and puddles on a path can scare it. It might be a hole!
 d Eine Kuh kann Tiefe schlecht einschätzen. Deshalb erschrecken sie Schatten und Pfützen: Es könnte ja ein Loch sein.
 human
-r Мы моргаем примерно 15 раз в минуту. За день выходит больше десяти тысяч раз.
+u Ми кліпаємо приблизно 15 разів на хвилину. За день виходить понад десять тисяч разів.
 e We blink about 15 times a minute. That makes more than ten thousand blinks a day.
 d Wir blinzeln etwa 15-mal pro Minute. Am Tag sind das mehr als zehntausendmal.
-r Глаз видит мир вверх ногами! А мозг быстро переворачивает картинку как надо.
+u Око бачить світ догори дриґом! А мозок швидко перевертає картинку як треба.
 e Your eye catches the world upside down. Your brain quickly turns the picture the right way up.
 d Dein Auge sieht die Welt auf dem Kopf. Das Gehirn dreht das Bild blitzschnell richtig herum.
-r Рисунок радужки у каждого свой, даже у близнецов. По нему человека узнают так же точно, как по отпечатку пальца.
+u Малюнок райдужки в кожного свій, навіть у близнюків. За ним людину впізнають так само точно, як за відбитком пальця.
 e Everyone's iris has its own pattern, even in twins. It identifies a person as well as a fingerprint does.
 d Das Muster der Iris ist bei jedem anders, sogar bei Zwillingen. Man erkennt Menschen daran so sicher wie am Fingerabdruck.
 # ear
 cat
-r Каждым ухом управляют около тридцати мышц. Поэтому уши крутятся, как маленькие антенны.
+u Кожним вухом керують близько тридцяти м’язів. Тому вуха крутяться, як маленькі антени.
 e About thirty muscles steer each ear. That is why cat ears turn like little antennas.
 d Etwa dreißig Muskeln steuern jedes Ohr. Deshalb drehen sich Katzenohren wie kleine Antennen.
-r Видишь кармашек на краю уха? Его называют карманом Генри, и никто точно не знает, зачем он нужен.
+u Бачиш кишеньку на краю вуха? Її називають кишенею Генрі, і ніхто точно не знає, навіщо вона потрібна.
 e See the little pocket on the edge of the ear? It is called Henry's pocket, and nobody knows for sure what it is for.
 d Siehst du die kleine Tasche am Ohrrand? Sie heißt Henrys Tasche, und niemand weiß genau, wozu sie gut ist.
-r Кошка слышит писк мышей, который человеку совсем не слышен.
+u Кішка чує писк мишей, якого людина зовсім не чує.
 e Cats hear mice squeaking at pitches that no human can hear.
 d Katzen hören das Fiepen von Mäusen, das für Menschen völlig unhörbar ist.
 dog
-r Щенки рождаются глухими. Уши у них открываются примерно через две недели.
+u Цуценята народжуються глухими. Вуха в них відкриваються приблизно за два тижні.
 e Puppies are born deaf. Their ears open after about two weeks.
 d Welpen kommen taub zur Welt. Ihre Ohren öffnen sich nach etwa zwei Wochen.
-r Собаки, которые знают игрушки по именам, часто наклоняют голову, когда слышат знакомое слово.
+u Собаки, які знають іграшки за іменами, часто нахиляють голову, коли чують знайоме слово.
 e Dogs that know their toys by name often tilt their heads when they hear a familiar word.
 d Hunde, die ihre Spielzeuge beim Namen kennen, legen oft den Kopf schief, wenn sie ein bekanntes Wort hören.
 horse
-r Лошади следят за ушами друг друга. Куда смотрят уши подруги, там что-то интересное.
+u Коні стежать за вухами одне одного. Куди дивляться вуха товариша, там щось цікаве.
 e Horses watch each other's ears. Wherever a friend's ears point, something interesting is there.
 d Pferde beobachten die Ohren der anderen. Wohin die Ohren der Freundin zeigen, dort ist etwas Spannendes.
-r Уши поворачиваются почти на пол-оборота, причём каждое само по себе.
+u Вуха повертаються майже на пів оберту, причому кожне саме по собі.
 e The ears can swivel almost half a turn, each one on its own.
 d Die Ohren lassen sich fast um eine halbe Drehung bewegen, jedes für sich allein.
 cow
-r Жёлтая бирка в ухе у коровы работает как паспорт: на ней личный номер.
+u Жовта бирка у вусі корови працює як паспорт: на ній особистий номер.
 e The yellow tag in a cow's ear is its passport. It carries the cow's own number.
 d Die gelbe Marke im Ohr ist der Ausweis der Kuh. Darauf steht ihre eigene Nummer.
-r Когда корову гладят, уши у неё расслабленно опускаются. По ним видно, что ей хорошо.
+u Коли корову гладять, вуха в неї розслаблено опускаються. За ними видно, що їй добре.
 e When a cow is stroked, its ears droop and relax. That is how you can tell it feels good.
 d Wird eine Kuh gestreichelt, hängen ihre Ohren entspannt herunter. Daran erkennt man, dass es ihr gut geht.
 human
-r Самая маленькая косточка тела прячется в ухе. Стремечко меньше рисового зёрнышка.
+u Найменша кісточка тіла ховається у вусі. Стремінце менше за рисове зернятко.
 e The smallest bone in your body hides in your ear. The stirrup is smaller than a grain of rice.
 d Der kleinste Knochen deines Körpers steckt im Ohr. Der Steigbügel ist kleiner als ein Reiskorn.
-r Внутри уха живёт ещё и чувство равновесия. Если долго кружиться, жидкость там крутится дальше, и кружится голова.
+u Усередині вуха живе ще й відчуття рівноваги. Якщо довго кружляти, рідина там крутиться далі, і паморочиться голова.
 e Your sense of balance lives inside the ear too. Spin around and the fluid in there keeps turning, so you feel dizzy.
 d Auch dein Gleichgewicht sitzt im Ohr. Drehst du dich lange, dreht sich die Flüssigkeit darin weiter, und dir wird schwindelig.
-r Уши понемногу увеличиваются всю жизнь, примерно на миллиметр за пять лет.
+u Вуха потроху збільшуються все життя, приблизно на міліметр за п’ять років.
 e Ears get a little bigger all your life, about a millimetre every five years.
 d Ohren werden ein Leben lang etwas größer, ungefähr einen Millimeter in fünf Jahren.
 # nose
 cat
-r Котёнок находит маму по запаху, когда глаза у него ещё закрыты.
+u Кошеня знаходить маму за запахом, коли очі в нього ще заплющені.
 e A kitten finds its mother by smell while its eyes are still closed.
 d Ein Kätzchen findet seine Mutter am Geruch, solange seine Augen noch geschlossen sind.
-r Клеток для запахов у кошки в носу в десятки раз больше, чем у тебя.
+u Клітин для запахів у кішки в носі в десятки разів більше, ніж у тебе.
 e A cat's nose has dozens of times more smell cells than yours.
 d In der Katzennase sitzen Dutzende Male mehr Riechzellen als in deiner.
 dog
-r Собака может нюхать каждой ноздрёй отдельно. Так она понимает, с какой стороны запах.
+u Собака може нюхати кожною ніздрею окремо. Так він розуміє, з якого боку запах.
 e A dog can sniff with each nostril separately. That tells it which side a smell comes from.
 d Ein Hund kann mit jedem Nasenloch einzeln riechen. So merkt er, von welcher Seite ein Geruch kommt.
-r Выдыхает собака через щёлочки по бокам носа. Так старый воздух не мешает новым запахам.
+u Видихає собака через щілинки з боків носа. Так старе повітря не заважає новим запахам.
 e Dogs breathe out through the slits at the sides of the nose, so old air does not get in the way of new smells.
 d Ausgeatmet wird durch die Schlitze an der Seite der Nase. So stört die alte Luft die neuen Gerüche nicht.
-r Холодный мокрый нос чувствует даже слабое тепло, например от зверька неподалёку.
+u Холодний мокрий ніс відчуває навіть слабке тепло, наприклад від звірка неподалік.
 e A cold wet nose can even feel faint warmth, for example from a small animal nearby.
 d Die kalte, feuchte Nase spürt sogar schwache Wärme, zum Beispiel von einem kleinen Tier in der Nähe.
 horse
-r Лошади здороваются носами: осторожно дышат друг другу в ноздри.
+u Коні вітаються носами: обережно дихають одне одному в ніздрі.
 e Horses say hello with their noses. They gently breathe into each other's nostrils.
 d Pferde begrüßen sich mit der Nase: Sie atmen sich vorsichtig in die Nüstern.
-r Иногда лошадь задирает верхнюю губу, будто смеётся. На самом деле она изучает запах.
+u Іноді кінь задирає верхню губу, ніби сміється. Насправді він вивчає запах.
 e Sometimes a horse curls up its top lip as if it were laughing. In fact it is studying a smell.
 d Manchmal zieht ein Pferd die Oberlippe hoch, als würde es lachen. In Wirklichkeit prüft es einen Geruch.
 cow
-r Языком корова достаёт до самых ноздрей и чистит себе нос.
+u Язиком корова дістає аж до ніздрів і чистить собі ніс.
 e A cow can reach its own nostrils with its tongue and cleans its nose that way.
 d Eine Kuh kommt mit der Zunge bis in ihre Nasenlöcher und putzt sich so die Nase.
-r Отпечаток коровьего носа не повторяется, как отпечаток пальца у людей.
+u Відбиток коров’ячого носа не повторюється, як відбиток пальця в людей.
 e A cow's nose print is one of a kind, just like a human fingerprint.
 d Der Nasenabdruck einer Kuh ist einmalig, so wie bei uns der Fingerabdruck.
 human
-r Обычно хорошо дышит то одна ноздря, то другая. Каждые несколько часов они меняются.
+u Зазвичай добре дихає то одна ніздря, то інша. Кожні кілька годин вони міняються.
 e Usually one nostril breathes better than the other. Every few hours they swap.
 d Meist atmet ein Nasenloch besser als das andere. Alle paar Stunden wechseln sie sich ab.
-r Запахи сильнее всего будят воспоминания: дорога от носа к памяти в мозге очень короткая.
+u Запахи найсильніше будять спогади: дорога від носа до пам’яті в мозку дуже коротка.
 e Smells are great at waking up memories. The path from the nose to memory in the brain is very short.
 d Gerüche wecken besonders stark Erinnerungen. Der Weg von der Nase zum Gedächtnis ist im Gehirn sehr kurz.
 # whiskers
 cat
-r Усы растут не только у рта. Есть они над глазами и даже сзади на передних лапах.
+u Вуса ростуть не лише біля рота. Є вони над очима й навіть ззаду на передніх лапах.
 e Whiskers do not only grow by the mouth. There are some above the eyes and even on the back of the front legs.
 d Schnurrhaare wachsen nicht nur am Maul. Es gibt sie auch über den Augen und sogar hinten an den Vorderbeinen.
-r Обычно больших усов двадцать четыре: по двенадцать с каждой стороны, в четыре ряда.
+u Зазвичай великих вусів двадцять чотири: по дванадцять з кожного боку, у чотири ряди.
 e A cat usually has twenty-four big whiskers, twelve on each side in four rows.
 d Meist sind es vierundzwanzig große Schnurrhaare: zwölf auf jeder Seite, in vier Reihen.
-r Когда кошка хватает добычу, усы вытягиваются вперёд и ощупывают её, как пальцы.
+u Коли кішка хапає здобич, вуса витягуються вперед і обмацують її, як пальці.
 e When a cat grabs its prey, the whiskers stretch forward and feel it like fingers.
 d Packt die Katze ihre Beute, strecken sich die Schnurrhaare nach vorn und ertasten sie wie Finger.
 # mane
 horse
-r У дикой лошади Пржевальского грива короткая и стоит торчком, как щётка.
+u У дикого коня Пржевальського грива коротка й стирчить догори, як щітка.
 e Przewalski's wild horse has a short mane that stands up like a brush.
 d Beim wilden Przewalski-Pferd ist die Mähne kurz und steht ab wie eine Bürste.
-r Лошади-подруги чешут друг другу гриву зубами. От этого у них даже сердце стучит спокойнее.
+u Коні-друзі чухають одне одному гриву зубами. Від цього в них навіть серце стукає спокійніше.
 e Horse friends nibble each other's manes. It even makes their hearts beat more slowly.
 d Befreundete Pferde knabbern sich gegenseitig an der Mähne. Davon schlägt sogar ihr Herz ruhiger.
 # tail
 cat
-r Хвост трубой значит «привет, я тебе рада».
+u Хвіст трубою означає «привіт, я тобі рада».
 e A tail held straight up means "Hello, nice to see you".
 d Ein steil aufgerichteter Schwanz heißt: „Hallo, schön, dich zu sehen.“
-r У кошек с острова Мэн хвоста может не быть совсем.
+u У кішок з острова Мен хвоста може не бути зовсім.
 e Cats from the Isle of Man may have no tail at all.
 d Katzen von der Insel Man haben manchmal gar keinen Schwanz.
 dog
-r Когда собака рада хозяину, хвост чаще отклоняется вправо. Когда она насторожена, чаще влево.
+u Коли собака радіє господареві, хвіст частіше відхиляється праворуч. Коли він насторожений, частіше ліворуч.
 e When a dog is happy to see its owner, the tail wags more to the right. When it is wary, more to the left.
 d Freut sich ein Hund über seinen Menschen, wedelt er mehr nach rechts. Ist er misstrauisch, mehr nach links.
-r Новорождённые щенки хвостом не виляют. Они учатся этому через несколько недель.
+u Новонароджені цуценята хвостом не виляють. Вони вчаться цього за кілька тижнів.
 e Newborn puppies do not wag their tails. They learn it after a few weeks.
 d Neugeborene Welpen wedeln nicht. Das lernen sie erst nach ein paar Wochen.
 horse
-r Смычок скрипки натягивают волосом из конского хвоста. На один смычок нужно около 150 волос.
+u Смичок скрипки натягують волосом із кінського хвоста. На один смичок потрібно близько 150 волосин.
 e Violin bows are strung with hair from horse tails. One bow needs about 150 hairs.
 d Geigenbögen werden mit Haaren aus dem Pferdeschweif bespannt. Für einen Bogen braucht man etwa 150 Haare.
-r Две лошади часто стоят валетом и отгоняют мух друг от друга.
+u Двоє коней часто стоять валетом і відганяють мух одне від одного.
 e Two horses often stand head to tail and swat the flies off each other.
 d Zwei Pferde stehen oft Kopf an Schweif und verscheuchen sich gegenseitig die Fliegen.
 cow
-r Когда телёнок пьёт мамино молоко, хвостик у него быстро-быстро виляет.
+u Коли теля п’є мамине молоко, хвостик у нього швидко-швидко виляє.
 e When a calf drinks its mother's milk, its little tail wags like mad.
 d Trinkt ein Kalb bei der Mutter, wedelt sein Schwänzchen ganz schnell hin und her.
-r Кисточка достаёт почти до любого места на спине. Мухам от неё не спрятаться.
+u Китичка дістає майже до будь-якого місця на спині. Мухам від неї не сховатися.
 e The tuft reaches almost any spot on the back. Flies have nowhere to hide.
 d Die Quaste erreicht fast jede Stelle am Rücken. Fliegen können sich kaum verstecken.
 # forepaw
 cat
-r У кошек есть любимая лапа. Кошки чаще правши, а коты чаще левши.
+u У кішок є улюблена лапа. Кішки частіше праворукі, а коти частіше ліворукі.
 e Cats have a favourite paw. Females are more often right-pawed, males left-pawed.
 d Katzen haben eine Lieblingspfote. Weibchen nehmen öfter die rechte, Kater öfter die linke.
-r Впереди у кошки по пять пальцев, сзади по четыре. А рекордсмен по кличке Джейк имел сразу 28.
+u Спереду в кішки по п’ять пальців, ззаду по чотири. А рекордсмен на ім’я Джейк мав одразу 28.
 e A cat has five toes on each front paw and four on each back paw. The record holder, Jake, had 28 in all.
 d Vorn hat eine Katze je fünf Zehen, hinten je vier. Der Rekordkater Jake hatte insgesamt 28.
-r Потеет кошка почти только подушечками лап.
+u Пітніє кішка майже лише подушечками лап.
 e Cats sweat almost only through the pads of their paws.
 d Katzen schwitzen fast nur an den Pfotenballen.
 dog
-r Лапы собаки часто пахнут попкорном. Это запах обычных безобидных бактерий.
+u Лапи собаки часто пахнуть попкорном. Це запах звичайних нешкідливих бактерій.
 e Dog paws often smell like popcorn. The smell comes from ordinary harmless bacteria.
 d Hundepfoten riechen oft nach Popcorn. Das liegt an ganz normalen, harmlosen Bakterien.
-r Зимой лапы не мёрзнут: тёплая кровь по дороге вниз греет холодную, которая идёт обратно.
+u Узимку лапи не мерзнуть: тепла кров дорогою вниз гріє холодну, яка йде назад.
 e Paws do not freeze in winter. Warm blood on its way down heats the cold blood coming back up.
 d Im Winter frieren die Pfoten nicht: Warmes Blut auf dem Weg nach unten wärmt das kalte, das zurückkommt.
 horse
-r Далёкий предок лошади был ростом с лису и бегал на четырёх пальцах впереди и трёх сзади.
+u Далекий предок коня був на зріст як лисиця й бігав на чотирьох пальцях спереду та трьох ззаду.
 e The horse's distant ancestor was the size of a fox. It ran on four toes in front and three behind.
 d Der ferne Vorfahre des Pferdes war so groß wie ein Fuchs. Er lief vorn auf vier und hinten auf drei Zehen.
-r Подкову прибивают к краю копыта, где нет нервов. Это не больнее, чем стричь ногти.
+u Підкову прибивають до краю копита, де немає нервів. Це не болючіше, ніж стригти нігті.
 e A horseshoe is nailed to the edge of the hoof, where there are no nerves. It hurts no more than cutting your nails.
 d Das Hufeisen wird am Rand des Hufs festgenagelt, wo keine Nerven sind. Das tut so wenig weh wie Nägelschneiden.
 cow
-r Киты и дельфины — дальняя родня коровы. Их предки тоже ходили на таких копытах.
+u Кити й дельфіни — далека рідня корови. Їхні предки теж ходили на таких копитах.
 e Whales and dolphins are distant relatives of the cow. Their ancestors walked on hooves like these.
 d Wale und Delfine sind entfernte Verwandte der Kuh. Ihre Vorfahren liefen auf ähnlichen Hufen.
-r Коровам тоже делают педикюр. Специальный мастер подравнивает копыта один-два раза в год.
+u Коровам теж роблять педикюр. Спеціальний майстер підрівнює копита один-два рази на рік.
 e Cows get pedicures too. A hoof trimmer tidies up their hooves once or twice a year.
 d Auch Kühe bekommen Pediküre. Ein Klauenpfleger schneidet die Klauen ein- bis zweimal im Jahr.
 # hindpaw
 cat
-r Кошка с места запрыгивает на высоту до двух метров. Это примерно в шесть раз выше её самой.
+u Кішка з місця застрибує на висоту до двох метрів. Це приблизно в шість разів вище за неї саму.
 e From a standstill a cat can jump up to two metres high. That is about six times its own height.
 d Aus dem Stand springt eine Katze bis zu zwei Meter hoch. Das ist etwa sechsmal so hoch wie sie selbst.
-r Заднюю лапу кошка ставит точно в след передней. Так она идёт почти бесшумно.
+u Задню лапу кішка ставить точно в слід передньої. Так вона йде майже безшумно.
 e A cat puts its back paw exactly into the print of the front one. That makes it almost silent.
 d Die Hinterpfote setzt die Katze genau in den Abdruck der Vorderpfote. So geht sie fast lautlos.
 dog
-r Грейхаунд — самая быстрая собака. Он разгоняется почти до 70 километров в час.
+u Грейхаунд — найшвидший собака. Він розганяється майже до 70 кілометрів на годину.
 e The greyhound is the fastest dog. It reaches almost 70 kilometres an hour.
 d Der Greyhound ist der schnellste Hund. Er schafft fast 70 Kilometer pro Stunde.
-r После туалета собака скребёт землю лапами. Она не закапывает, а оставляет свой запах.
+u Після туалету собака шкребе землю лапами. Він не закопує, а залишає свій запах.
 e After doing its business, a dog scratches the ground. It is not burying anything, it is leaving its scent.
 d Nach dem Geschäft scharrt der Hund am Boden. Er vergräbt nichts, sondern hinterlässt seinen Duft.
 horse
-r К лошади нельзя подходить сзади. Она не видит тебя, может испугаться и лягнуть.
+u До коня не можна підходити ззаду. Він не бачить тебе, може злякатися й хвицнути.
 e Never walk up to a horse from behind. It cannot see you, may get scared and kick.
 d Geh nie von hinten an ein Pferd heran. Es sieht dich nicht, kann erschrecken und ausschlagen.
-r Рекорд скорости для скаковой лошади — почти 71 километр в час.
+u Рекорд швидкості для скакового коня — майже 71 кілометр на годину.
 e The speed record for a racehorse is almost 71 kilometres an hour.
 d Der Geschwindigkeitsrekord für Rennpferde liegt bei fast 71 Kilometern pro Stunde.
 cow
-r Корова умеет лягаться не только назад, но и вбок. Поэтому к ней лучше подходить спереди.
+u Корова вміє хвицатися не лише назад, а й убік. Тому до неї краще підходити спереду.
 e A cow can kick sideways, not just backwards. It is better to come up to it from the front.
 d Eine Kuh kann nicht nur nach hinten, sondern auch zur Seite treten. Geh lieber von vorn auf sie zu.
-r Весной, когда коров впервые выпускают на траву, они прыгают и скачут, как телята.
+u Навесні, коли корів уперше випускають на траву, вони стрибають і скачуть, як телята.
 e In spring, when cows are let out onto the grass for the first time, they jump and skip like calves.
 d Wenn Kühe im Frühling zum ersten Mal auf die Wiese dürfen, hüpfen sie wie Kälber.
 # body
 cat
-r На лбу у полосатых кошек есть буква «М». Присмотрись!
+u На лобі в смугастих кішок є літера «М». Придивися!
 e Tabby cats have a letter M on their forehead. Look closely!
 d Getigerte Katzen tragen ein „M“ auf der Stirn. Schau genau hin!
-r Рыжие коты почти всегда мальчики: примерно четыре из пяти.
+u Руді коти майже завжди хлопчики: приблизно чотири з п’яти.
 e Ginger cats are mostly boys, about four out of five.
 d Rote Katzen sind meistens Kater, etwa vier von fünf.
-r А трёхцветные кошки почти всегда девочки.
+u А триколірні кішки майже завжди дівчатка.
 e Tortoiseshell and calico cats are almost always girls.
 d Dreifarbige Katzen sind dagegen fast immer Weibchen.
 dog
-r Когда собака испугалась или сердится, шерсть на спине встаёт дыбом. Так она кажется больше.
+u Коли собака злякався чи сердиться, шерсть на спині стає дибки. Так він здається більшим.
 e When a dog is scared or angry, the hair on its back stands up. That makes it look bigger.
 d Hat ein Hund Angst oder ist er wütend, stellt sich das Fell am Rücken auf. So wirkt er größer.
-r Есть собаки почти совсем без шерсти, например ксолоитцкуинтли из Мексики.
+u Є собаки майже зовсім без шерсті, наприклад ксолоїтцкуїнтлі з Мексики.
 e Some dogs have almost no hair at all, like the Xoloitzcuintle from Mexico.
 d Es gibt Hunde fast ganz ohne Fell, zum Beispiel den Xoloitzcuintle aus Mexiko.
 horse
-r Белые лошади почти всегда рождаются тёмными и светлеют с каждым годом.
+u Білі коні майже завжди народжуються темними й світлішають з кожним роком.
 e White horses are almost always born dark and turn lighter every year.
 d Schimmel werden fast immer dunkel geboren und von Jahr zu Jahr heller.
-r Лошадь чувствует, как на неё села муха, и сгоняет её, дёрнув одной кожей.
+u Кінь відчуває, як на нього сіла муха, і зганяє її, смикнувши самою шкірою.
 e A horse feels a fly landing on it and shakes it off by twitching just its skin.
 d Ein Pferd spürt, wenn eine Fliege landet, und verjagt sie, indem es nur mit der Haut zuckt.
 cow
-r Японские учёные нарисовали коровам полоски, как у зебры. Мухи стали кусать их вдвое реже!
+u Японські вчені намалювали коровам смужки, як у зебри. Мухи стали кусати їх удвічі рідше!
 e Scientists in Japan painted zebra stripes on cows. Flies bit them only half as often!
 d Forscher in Japan malten Kühen Zebrastreifen auf. Danach wurden sie nur noch halb so oft von Fliegen gebissen!
-r У шотландских коров хайленд длинная рыжая чёлка до самого носа.
+u У шотландських корів гайленд довгий рудий чубчик аж до носа.
 e Highland cows from Scotland have a long ginger fringe that hangs down to the nose.
 d Schottische Hochlandrinder haben einen langen, roten Pony, der bis zur Nase reicht.
 human
-r Мурашки остались нам от мохнатых предков. У них шерсть вставала дыбом и грела.
+u Гусяча шкіра залишилася нам від волохатих предків. У них шерсть ставала дибки й гріла.
 e Goosebumps are left over from our furry ancestors. Their hair stood up and kept them warm.
 d Gänsehaut haben wir von unseren haarigen Vorfahren. Bei ihnen stellte sich das Fell auf und wärmte.
-r Если расстелить кожу взрослого, получится почти два квадратных метра, как дверь.
+u Якщо розстелити шкіру дорослого, вийде майже два квадратні метри, як двері.
 e Spread out flat, an adult's skin would cover almost two square metres, like a door.
 d Ausgebreitet wäre die Haut eines Erwachsenen fast zwei Quadratmeter groß, so wie eine Tür.
-r Верхний слой кожи полностью обновляется примерно за месяц.
+u Верхній шар шкіри повністю оновлюється приблизно за місяць.
 e The top layer of your skin is completely replaced in about a month.
 d Die oberste Hautschicht erneuert sich in etwa einem Monat vollständig.
 # head
 cat
-r Если кошка трётся о тебя щекой, она оставляет на тебе свой запах. Это значит «ты мой».
+u Якщо кішка треться об тебе щокою, вона залишає на тобі свій запах. Це означає «ти мій».
 e When a cat rubs its cheek on you, it leaves its scent. It means "you are mine".
 d Reibt eine Katze ihre Wange an dir, hinterlässt sie ihren Duft. Das heißt: „Du gehörst zu mir.“
-r Медленно моргни кошке. Если она моргнёт в ответ, она тебе доверяет.
+u Повільно кліпни кішці. Якщо вона кліпне у відповідь, вона тобі довіряє.
 e Blink slowly at a cat. If it blinks back, it trusts you.
 d Blinzle eine Katze langsam an. Blinzelt sie zurück, vertraut sie dir.
 dog
-r Ни у кого из зверей головы не бывают такими разными, как у собак: сравни мопса и борзую.
+u У жодних звірів голови не бувають такими різними, як у собак: порівняй мопса й хорта.
 e No other animal has such different heads as dogs. Just compare a pug and a greyhound.
 d Bei keinem anderen Tier sind die Köpfe so verschieden wie bei Hunden. Vergleich mal Mops und Windhund.
-r Собака зевает, когда зевает хозяин. Зевота заразна и для неё.
+u Собака позіхає, коли позіхає господар. Позіхання заразне й для нього.
 e Dogs yawn when their owners yawn. Yawning is catching for them too.
 d Hunde gähnen, wenn ihr Mensch gähnt. Gähnen steckt auch sie an.
 horse
-r Учёные насчитали у лошадей 17 разных движений лица. Это больше, чем у собаки.
+u Учені нарахували в коней 17 різних рухів обличчя. Це більше, ніж у собаки.
 e Scientists counted 17 different face movements in horses. That is more than in dogs.
 d Forscher zählten bei Pferden 17 verschiedene Gesichtsbewegungen. Das sind mehr als bei Hunden.
-r Губы у лошади ловкие, как пальцы. Она может выбрать из сена только вкусные травинки.
+u Губи в коня спритні, як пальці. Він може вибрати із сіна лише смачні травинки.
 e A horse's lips are as nimble as fingers. It can pick just the tasty stalks out of the hay.
 d Pferdelippen sind geschickt wie Finger. Sie suchen aus dem Heu nur die leckeren Halme heraus.
 cow
-r За день корова делает около сорока тысяч жевательных движений.
+u За день корова робить близько сорока тисяч жувальних рухів.
 e In one day a cow makes about forty thousand chewing movements.
 d An einem Tag macht eine Kuh etwa vierzigtausend Kaubewegungen.
-r Коровы любят, когда их чешут под подбородком и у основания рогов.
+u Корови люблять, коли їх чухають під підборіддям і біля основи рогів.
 e Cows love being scratched under the chin and at the base of the horns.
 d Kühe mögen es, unter dem Kinn und am Hornansatz gekrault zu werden.
 human
-r Голова взрослого весит около пяти килограммов, как шар для боулинга.
+u Голова дорослого важить близько п’яти кілограмів, як куля для боулінгу.
 e An adult's head weighs about five kilograms, like a bowling ball.
 d Der Kopf eines Erwachsenen wiegt etwa fünf Kilogramm, so viel wie eine Bowlingkugel.
-r У младенца голова занимает четверть роста, у взрослого примерно одну восьмую.
+u У немовляти голова займає чверть зросту, у дорослого приблизно одну восьму.
 e A baby's head is a quarter of its height. An adult's is only about an eighth.
 d Beim Baby macht der Kopf ein Viertel der Körpergröße aus, beim Erwachsenen nur etwa ein Achtel.
 # neck
 horse
-r Тяжёлую голову лошади держит упругая связка вдоль шеи. Поэтому шея почти не устаёт.
+u Важку голову коня тримає пружна зв’язка вздовж шиї. Тому шия майже не втомлюється.
 e A stretchy ligament along the neck holds up the horse's heavy head, so the neck hardly gets tired.
 d Ein elastisches Band am Nacken trägt den schweren Pferdekopf. Deshalb wird der Hals kaum müde.
 human
-r Когда сильно наклоняешься к телефону, шее так тяжело, будто на ней сидит ребёнок: до 27 килограммов.
+u Коли сильно нахиляєшся до телефона, шиї так важко, ніби на ній сидить дитина: до 27 кілограмів.
 e Bend your head far over a phone and your neck feels up to 27 kilograms, as if a child were sitting on it.
 d Beugst du den Kopf tief übers Handy, trägt dein Nacken bis zu 27 Kilogramm, als säße ein Kind darauf.
 all
-r У жирафа в шее тоже семь позвонков. Просто каждый длиной больше двадцати пяти сантиметров.
+u У жирафа в шиї теж сім хребців. Просто кожен завдовжки понад двадцять п’ять сантиметрів.
 e A giraffe's neck also has seven vertebrae. Each one is just more than twenty-five centimetres long.
 d Auch die Giraffe hat sieben Halswirbel. Jeder davon ist nur über fünfundzwanzig Zentimeter lang.
-r А вот у совы их четырнадцать. Поэтому она может повернуть голову почти за спину.
+u А ось у сови їх чотирнадцять. Тому вона може повернути голову майже за спину.
 e An owl has fourteen of them. That is why it can turn its head almost all the way round.
 d Eine Eule hat dagegen vierzehn. Deshalb kann sie den Kopf fast ganz nach hinten drehen.
 # foreleg
 all
-r Крыло птицы, ласт кита и нога лошади собраны из одних и тех же костей.
+u Крило птаха, ласт кита й нога коня зібрані з тих самих кісток.
 e A bird's wing, a whale's flipper and a horse's leg are built from the same bones.
 d Vogelflügel, Walflosse und Pferdebein bestehen aus denselben Knochen.
-r Передние ноги держат больше веса, чем задние: у собаки и лошади примерно шестьдесят процентов.
+u Передні ноги тримають більше ваги, ніж задні: у собаки й коня приблизно шістдесят відсотків.
 e The front legs carry more weight than the back ones, about sixty percent in dogs and horses.
 d Die Vorderbeine tragen mehr Gewicht als die Hinterbeine, bei Hund und Pferd etwa sechzig Prozent.
 # hindleg
 all
-r Задние ноги толкают тело вперёд, а передние рулят и тормозят.
+u Задні ноги штовхають тіло вперед, а передні кермують і гальмують.
 e The back legs push the body forward, while the front legs steer and brake.
 d Die Hinterbeine schieben den Körper vorwärts, die Vorderbeine lenken und bremsen.
-r Встань на носочки и чуть согни колени. Примерно так всю жизнь ходят кошка и собака.
+u Стань навшпиньки й трохи зігни коліна. Приблизно так усе життя ходять кішка й собака.
 e Stand on tiptoe and bend your knees a little. That is how cats and dogs walk all their lives.
 d Stell dich auf die Zehenspitzen und beuge leicht die Knie. So laufen Katze und Hund ihr Leben lang.
 # hand
 human
-r В самих пальцах почти нет мышц. Их тянут мышцы из предплечья, как ниточки марионетку.
+u У самих пальцях майже немає м’язів. Їх тягнуть м’язи з передпліччя, як ниточки маріонетку.
 e There are hardly any muscles in the fingers themselves. Muscles in the forearm pull them like puppet strings.
 d In den Fingern selbst sitzen fast keine Muskeln. Muskeln im Unterarm ziehen an ihnen wie an Marionettenfäden.
-r Ногти на руках растут примерно вдвое быстрее, чем на ногах.
+u Нігті на руках ростуть приблизно вдвічі швидше, ніж на ногах.
 e Fingernails grow about twice as fast as toenails.
 d Fingernägel wachsen etwa doppelt so schnell wie Fußnägel.
-r В двух кистях 54 кости. Это больше четверти всего скелета.
+u У двох кистях 54 кістки. Це більше за чверть усього скелета.
 e Your two hands have 54 bones. That is more than a quarter of the whole skeleton.
 d Beide Hände zusammen haben 54 Knochen. Das ist mehr als ein Viertel des ganzen Skeletts.
 # arm
 human
-r Раскинь руки в стороны. Расстояние между кончиками пальцев почти равно твоему росту.
+u Розкинь руки в боки. Відстань між кінчиками пальців майже дорівнює твоєму зросту.
 e Stretch out your arms. The distance between your fingertips is almost the same as your height.
 d Breite die Arme aus. Der Abstand zwischen deinen Fingerspitzen ist fast so groß wie du selbst.
-r Девять человек из десяти пишут правой рукой. Левшей примерно десятая часть.
+u Дев’ять людей з десяти пишуть правою рукою. Шульг приблизно десята частина.
 e Nine people out of ten are right-handed. About one in ten is left-handed.
 d Neun von zehn Menschen sind Rechtshänder. Etwa jeder zehnte ist Linkshänder.
 # leg
 human
-r За жизнь человек проходит столько шагов, что мог бы раза три обойти вокруг Земли.
+u За життя людина проходить стільки кроків, що могла б разів зо три обійти навколо Землі.
 e In a lifetime a person walks far enough to go around the Earth about three times.
 d In seinem Leben läuft ein Mensch so weit, dass er etwa dreimal um die Erde käme.
-r Человек — один из лучших бегунов на длинные дистанции. В жару он может обогнать даже лошадь.
+u Людина — одна з найкращих бігунів на довгі дистанції. У спеку вона може обігнати навіть коня.
 e Humans are among the best long-distance runners. In the heat they can even beat a horse.
 d Der Mensch gehört zu den besten Langstreckenläufern. Bei Hitze kann er sogar ein Pferd schlagen.
 # foot
 human
-r На двух стопах около 250 тысяч потовых желёз. Вот почему пахнут носки!
+u На двох стопах близько 250 тисяч потових залоз. Ось чому пахнуть шкарпетки!
 e Your two feet have about 250,000 sweat glands. That is why socks smell!
 d An beiden Füßen sitzen rund 250.000 Schweißdrüsen. Deshalb riechen Socken!
-r Отпечатки пальцев на ногах такие же неповторимые, как и на руках.
+u Відбитки пальців на ногах такі самі неповторні, як і на руках.
 e Toe prints are just as unique as fingerprints.
 d Zehenabdrücke sind genauso einmalig wie Fingerabdrücke.
 # hair
 human
-r Каждый день выпадает от 50 до 100 волос. Это нормально: на их месте растут новые.
+u Щодня випадає від 50 до 100 волосин. Це нормально: на їхньому місці ростуть нові.
 e You lose between 50 and 100 hairs every day. That is normal, because new ones grow in their place.
 d Jeden Tag fallen 50 bis 100 Haare aus. Das ist normal, denn an ihrer Stelle wachsen neue.
-r Один волос выдерживает груз около ста граммов, как плитка шоколада.
+u Одна волосина витримує вантаж близько ста грамів, як плитка шоколаду.
 e A single hair can hold about a hundred grams, the weight of a chocolate bar.
 d Ein einziges Haar trägt etwa hundert Gramm, so viel wie eine Tafel Schokolade.
 # brow
 human
-r Знакомого легче узнать без глаз, чем без бровей. Учёные проверили это на фотографиях.
+u Знайомого легше впізнати без очей, ніж без брів. Учені перевірили це на фотографіях.
 e It is easier to recognise someone without eyes than without eyebrows. Scientists tested it with photos.
 d Einen Bekannten erkennt man ohne Augen leichter als ohne Augenbrauen. Forscher haben das mit Fotos getestet.
-r Бровь растёт всего несколько месяцев. Поэтому она не становится длинной, как волосы на голове.
+u Брова росте лише кілька місяців. Тому вона не стає довгою, як волосся на голові.
 e An eyebrow hair grows for only a few months. That is why it never gets as long as the hair on your head.
 d Ein Augenbrauenhaar wächst nur wenige Monate. Deshalb wird es nie so lang wie das Haar auf dem Kopf.
 # belly
 human
-r В пупках шестидесяти человек учёные нашли больше двух тысяч видов бактерий.
+u У пупках шістдесяти людей учені знайшли понад дві тисячі видів бактерій.
 e In the belly buttons of sixty people scientists found more than two thousand kinds of bacteria.
 d In den Bauchnabeln von sechzig Menschen fanden Forscher mehr als zweitausend Arten von Bakterien.
-r Живот урчит не только от голода. Это кишки перемешивают еду и воздух.
+u Живіт бурчить не лише від голоду. Це кишки перемішують їжу й повітря.
 e Your tummy does not rumble only when you are hungry. It is your bowels mixing food and air.
 d Der Bauch knurrt nicht nur vor Hunger. Der Darm mischt dann Essen und Luft.
 # shorts
 human
-r Люди начали носить одежду примерно 170 тысяч лет назад. Это выяснили по вшам, которые живут в одежде.
+u Люди почали носити одяг приблизно 170 тисяч років тому. Це з’ясували за вошами, які живуть в одязі.
 e People began wearing clothes about 170,000 years ago. Scientists worked that out from lice that live in clothing.
 d Menschen tragen seit etwa 170.000 Jahren Kleidung. Das verrieten den Forschern Läuse, die in Kleidern leben.
-r Самым старым штанам, которые нашли учёные, около трёх тысяч лет. Их носили всадники.
+u Найстарішим штанам, які знайшли вчені, близько трьох тисяч років. Їх носили вершники.
 e The oldest trousers ever found are about three thousand years old. They belonged to horse riders.
 d Die ältesten Hosen, die man gefunden hat, sind etwa dreitausend Jahre alt. Getragen wurden sie von Reitern.
 # claws
 cat
-r Кошка точит когти, чтобы снять старый чехол. Под ним уже ждёт новый, острый.
+u Кішка точить кігті, щоб зняти старий чохол. Під ним уже чекає новий, гострий.
 e A cat scratches to peel off the old outer layer of its claws. A new sharp one is waiting underneath.
 d Eine Katze kratzt, um die alte Krallenhülle abzustreifen. Darunter wartet schon eine neue, scharfe.
-r Гепард — особенная кошка: его когти почти всегда снаружи. На бегу они работают как шипы.
+u Гепард — особлива кішка: його кігті майже завжди зовні. На бігу вони працюють як шипи.
 e The cheetah is unusual among cats: its claws stay out almost all the time and work like running spikes.
 d Der Gepard ist unter den Katzen besonders: Seine Krallen bleiben fast immer draußen und wirken wie Spikes.
 dog
-r Внутри когтя есть живая часть с кровью и нервами. Поэтому стригут только самый кончик.
+u Усередині кігтя є жива частина з кров’ю й нервами. Тому стрижуть лише самий кінчик.
 e Inside the claw there is a living part with blood and nerves. That is why only the very tip is trimmed.
 d In der Kralle steckt ein lebender Teil mit Blut und Nerven. Deshalb schneidet man nur die Spitze.
-r Выше остальных растёт пятый, «прибылой» коготь. Им собака придерживает косточку.
+u Вище за інші росте п’ятий, «прибулий» кіготь. Ним собака притримує кісточку.
 e The fifth claw, the dewclaw, sits higher than the rest. Dogs use it to hold a bone steady.
 d Die fünfte Kralle sitzt höher als die anderen. Mit ihr hält der Hund einen Knochen fest.
 # hooves
 horse
-r Копыто отрастает примерно на сантиметр в месяц. За год оно обновляется почти целиком.
+u Копито відростає приблизно на сантиметр за місяць. За рік воно оновлюється майже повністю.
 e A hoof grows about a centimetre a month. In a year it is almost completely new.
 d Ein Huf wächst etwa einen Zentimeter im Monat. In einem Jahr ist er fast ganz erneuert.
-r Снизу у копыта есть мягкая «стрелка». Она пружинит и при каждом шаге помогает качать кровь.
+u Знизу в копита є м’яка «стрілка». Вона пружинить і при кожному кроці допомагає качати кров.
 e Underneath the hoof is a soft pad called the frog. It cushions each step and helps pump blood.
 d Unten am Huf sitzt der weiche „Strahl“. Er federt jeden Schritt ab und hilft, Blut zu pumpen.
 cow
-r Такие же двойные копытца есть у свиньи, козы, оленя и даже у жирафа.
+u Такі самі подвійні копитця є у свині, кози, оленя й навіть у жирафа.
 e Pigs, goats, deer and even giraffes have split hooves like these.
 d Solche geteilten Hufe haben auch Schwein, Ziege, Hirsch und sogar die Giraffe.
-r На пастбище корова проходит несколько километров в день.
+u На пасовищі корова проходить кілька кілометрів на день.
 e Out in the pasture a cow walks several kilometres a day.
 d Auf der Weide läuft eine Kuh mehrere Kilometer am Tag.
 # horns
 cow
-r На рогах появляются кольца. Обычно новое кольцо прибавляется с каждым телёнком.
+u На рогах з’являються кільця. Зазвичай нове кільце додається з кожним телям.
 e Rings appear on the horns. Usually a new ring is added with every calf.
 d An den Hörnern bilden sich Ringe. Meist kommt mit jedem Kalb ein neuer dazu.
-r Рога тёплые на ощупь: внутри течёт кровь.
+u Роги теплі на дотик: усередині тече кров.
 e Horns feel warm to the touch because blood flows inside them.
 d Hörner fühlen sich warm an, denn in ihnen fließt Blut.
-r У техасских лонгхорнов размах рогов бывает больше трёх метров.
+u У техаських лонгхорнів розмах рогів буває понад три метри.
 e Texas longhorns can have horns more than three metres from tip to tip.
 d Bei Texas-Longhorns können die Hörner von Spitze zu Spitze über drei Meter messen.
 # udder
 cow
-r Чтобы получился один литр молока, через вымя должно пройти около пятисот литров крови.
+u Щоб вийшов один літр молока, через вим’я має пройти близько п’ятисот літрів крові.
 e To make one litre of milk, about five hundred litres of blood must flow through the udder.
 d Für einen Liter Milch müssen etwa fünfhundert Liter Blut durch das Euter fließen.
-r Хорошая молочная корова даёт около тридцати литров в день. Это 150 стаканов!
+u Добра молочна корова дає близько тридцяти літрів на день. Це 150 склянок!
 e A good dairy cow gives about thirty litres a day. That is 150 glasses!
 d Eine gute Milchkuh gibt etwa dreißig Liter am Tag. Das sind 150 Gläser!
-r Молоко у коровы появляется только после рождения телёнка.
+u Молоко в корови з’являється лише після народження теляти.
 e A cow has milk only after it has had a calf.
 d Eine Kuh gibt erst Milch, wenn sie ein Kalb bekommen hat.

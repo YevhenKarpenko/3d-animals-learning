@@ -1,5 +1,5 @@
 // Structure and numbers of the site. All words live in js/text/<language>.js; use() puts the chosen language in.
-export const ORDER = ['cat', 'dog', 'horse', 'cow', 'human'], LANGS = { ru: 'Русский', de: 'Deutsch', en: 'English' };
+export const ORDER = ['cat', 'dog', 'horse', 'cow', 'human'], LANGS = { de: 'Deutsch', en: 'English', uk: 'Українська' };
 export let T = null, FACTS = {};
 export const SP = { cat: { lat: 'Felis catus' }, dog: { lat: 'Canis familiaris' }, horse: { lat: 'Equus caballus' }, cow: { lat: 'Bos taurus' }, human: { lat: 'Homo sapiens' } };
 export function use(text, facts) { T = text; FACTS = facts; for (const s of ORDER) SP[s].n = T.sp[s].n; for (const t of TOPICS) { const x = T.topics[t.id]; t.n = x.n; t.tx = x.tx; t.note = x.note; t.rows = t.nums.map((r, i) => [x.rows[i], ...r]); t.lab = t.at?.map((k, i) => [k, x.lab[i]]); } }
