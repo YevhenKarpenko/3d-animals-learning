@@ -4,6 +4,7 @@
   "installCommand": "",
   "buildCommand": "",
   "outputDirectory": "site",
+  "regions": ["fra1"],
   "headers": [
     {
       "source": "/admin/:path*",
