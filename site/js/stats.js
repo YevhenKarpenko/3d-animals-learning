@@ -10,7 +10,9 @@ function flush() { if (!secs && !Object.keys(box).length) return; post({ ...box,
 export function note(kind, what) { if (kind === 'x') box.x = (box.x || 0) + 1; else { const k = kind + what; if (kind !== 'p' && kind !== 'g') { if (been.has(k)) return; been.add(k); } const l = box[kind] ||= []; if (l.length < 30) l.push(what); } if (kind === 'e') flush(); }
 // The first animal can be seen: how long did that take?
 export function loaded() { if (ready) return; ready = true; if (!document.hidden) box.z = Math.round(performance.now() / 100) / 10; }
+let begun = false;
 export function begin(lang) {
+  if (begun) return; begun = true;
   let from = ''; try { const h = new URL(document.referrer).hostname; if (h !== here) from = h; } catch { /* typed in or opened from an app */ }
   post({ begin: true, l: lang, f: from.toLowerCase(), k: new URLSearchParams(location.search).get('von') || '' });
   const touch = (e) => { busy = 0; if (e.pointerType === 'touch' && !been.has('touch')) { been.add('touch'); box.y = 1; } };
