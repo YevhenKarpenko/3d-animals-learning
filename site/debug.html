@@ -1,5 +1,5 @@
 <!DOCTYPE html><meta charset="utf-8"><meta name="viewport" content="width=device-width"><style>html,body{margin:0;height:100%}canvas{width:100%;height:100%;display:block}</style><canvas id="c"></canvas>
-<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.min.js"}}</script>
+<script type="importmap">{"imports":{"three":"./local/three.module.min.js"}}</script>
 <script type="module">
 import { Stage } from './js/stage.js'; const q = new URLSearchParams(location.search), st = new Stage(document.getElementById('c'), { debug: true, mobile: q.has('m') ? true : false }); window.st = st; st.fixed = true; st.shells = +(q.get('sh') || 30);
 const sp = (q.get('sp') || 'cat').split(','); const A = []; for (const s of sp) A.push(await st.load(s)); st.set(A); window.A = A; if (A.length > 1) st.views.forEach((v, i) => { v.rect = { x: i / A.length, y: 0, w: 1 / A.length, h: 1 }; }); const p = +(q.get('p') || 0); A.forEach(a => { a.p = a.pG = p; }); st.views.forEach(v => { v.az = +(q.get('az') || -.75); v.el = +(q.get('el') || .14); v.spin = false; });

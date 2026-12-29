@@ -6,6 +6,7 @@ import { ORDER, SP, LANGS, T, PINS, TOUR, LINKS, RECORDINGS, info, factsOf } fro
 import { speakIn, remember, CODES } from './lang.js';
 import { $, el, icon, pic, LayerBar, Pins, voice, audio, wide, calm } from './ui.js';
 import { compareMode, soundMode, playMode } from './modes.js';
+import { begin, loaded, note } from './stats.js';
 
 const V3 = (a) => new THREE.Vector3(...a), wait = (t) => new Promise(r => setTimeout(r, t));
 const NEAR = { cat: [-.60, .15], dog: [-.60, .13], horse: [-.58, .08], cow: [-.62, .12], human: [-.35, .05] }, FAR = { cat: [-.80, .15], dog: [-.78, .13], horse: [-.78, .09], cow: [-.85, .12], human: [-.35, .05] }, SIDE = { cat: [-1.22, .10], dog: [-1.22, .10], horse: [-1.25, .08], cow: [-1.28, .10], human: [-.22, .04] };
@@ -25,8 +26,8 @@ const uncover = () => cur.classList.remove('on', 'grow');
 let stage; const pins = A.pins = new Pins($('#pins'), $('#lines'));
 A.show = async (list, from) => { const token = ++A.token; pins.set([]); const part = {}; const miss = list.filter(s => !stage.actors[s]); const covered = cover(list, from);
   try { await Promise.all([covered, ...list.map(s => stage.load(s, (p) => { part[s] = p; progress(miss.reduce((a, q) => a + (part[q] || 0), 0) / (miss.length || 1) * .92); }))]); }
-  catch (e) { console.error(e); if (token !== A.token) return false; await covered; cur.classList.remove('quick'); curText.textContent = T.ui.loadFail; curBar.hidden = true; curAgain.hidden = false; return new Promise(r => { curAgain.onclick = () => r(A.show(list, from)); }); }
-  if (token !== A.token) return false; progress(1); A.actors = list.map(s => stage.actors[s]); A.views = stage.set(A.actors); stage.linked = list.length > 1; for (const a of A.actors) calmDown(a);
+  catch (e) { console.error(e); if (token !== A.token) return false; note('e', 'load'); await covered; cur.classList.remove('quick'); curText.textContent = T.ui.loadFail; curBar.hidden = true; curAgain.hidden = false; return new Promise(r => { curAgain.onclick = () => r(A.show(list, from)); }); }
+  if (token !== A.token) return false; progress(1); A.actors = list.map(s => stage.actors[s]); A.views = stage.set(A.actors); for (const s of list) note('a', s); stage.linked = list.length > 1; for (const a of A.actors) calmDown(a);
   A.recent = [...new Set([...list, ...A.recent])].slice(0, stage.mobile ? 2 : 5); stage.keep(A.recent); return true; };
 const calmDown = (a) => { a.exG = a.ex = 0; a.heartGain = 1; a.lookAt = null; a.isoMuscle = false; a.isolate(null, true); a.paint(null); a.select(null); a.dirty = true; };
 A.reveal = async () => { A.measure(); await wait(60); requestAnimationFrame(() => requestAnimationFrame(uncover)); };
@@ -69,7 +70,7 @@ A.surprise = () => { const a = A.actors[0], pool = new Map(), add = (k, y, n) =>
   PINS[A.sp].forEach((l, n) => l.forEach(q => add(Array.isArray(q) ? q[0] : q, ['skin', 'muscles', 'organs', 'bones'][n], n))); for (const p of a.m.parts) if (p.b && ['organs', 'bones'].includes(p.y) && !['discs', 'hyoid', 'arteries', 'veins'].includes(p.k)) add(p.k, p.y, YS[p.y]);
   let l = [...pool].filter(([id]) => !shown.includes(A.sp + id)); if (!l.length) { shown = []; l = [...pool]; } const other = l.filter(([, o]) => o.n !== Math.round(A.layer)); if (other.length && Math.random() < .7) l = other; const [id, { p, n }] = l[Math.floor(Math.random() * l.length)]; shown.push(A.sp + id); if (a.exG) A.apart(false); if (Math.round(A.layer) !== n) A.setLayer(n); A.openPart(p, true); };
 
-A.openPart = (p, fromName) => { const i = info(A.sp, p); if (!i?.k) return; const v = A.views[0], a = v.actor, hum = a.look.human, skin = p.y === 'skin'; if (a.exG && skin) return; A.part = p; voice.stop(); pins.want = false; v.zG = 1;
+A.openPart = (p, fromName) => { const i = info(A.sp, p); if (!i?.k) return; if (!A.keepFact) note('p', `${A.sp}.${p.k}`); const v = A.views[0], a = v.actor, hum = a.look.human, skin = p.y === 'skin'; if (a.exG && skin) return; A.part = p; voice.stop(); pins.want = false; v.zG = 1;
   if (skin) { a.select(null); const has = a.m.parts.some(q => q.k === p.k && q.b); if (has && ['horns', 'udder'].includes(p.k)) A.focus(v, { key: p.k, fill: .45 }); else A.focus(v, { key: p.k, at: (hum ? MMARK : MARK)[p.k] || (a.m.marks[p.k] ? p.k : 'neck') }); if (fromName && !hum && TURN[p.k]) v.turn(TURN[p.k], .12); } else { A.pick(a, [p.k]); if (!a.exG) A.focus(v, { key: p.k, fill: p.y === 'muscles' ? .55 : .5 }); }
   const U = T.ui, box = factBox(p), vs = A.sp === 'human' ? 'cat' : 'human', say = el('button', { class: 'pill soft', 'data-voice': true, hidden: !voice.ok, onclick: () => A.speak(`${i.n}. ${i.k} ${A.fact ? U.fact + ': ' + A.fact : ''}`, say) }, icon('sound'), U.listen);
   A.sheet(el('div', { class: 's-h' }, el('h2', {}, i.n), el('p', { class: 'lat', lang: 'la' }, i.lat || ''), el('button', { class: 'x', 'aria-label': U.close, onclick: A.close }, icon('close'))), el('p', { class: 'k' }, i.k), box, i.a && el('p', { class: 'a' }, el('b', {}, U.adults), i.a), el('div', { class: 'btns' }, say, el('button', { class: 'pill sun', onclick: A.surprise }, icon('bulb'), U.surprise), i.t && el('button', { class: 'pill dark', onclick: () => A.go('compare', { topic: i.t, pair: [A.sp, vs] }) }, icon('compare'), U.vs[vs]))); };
@@ -82,7 +83,7 @@ const look = { async enter(o = {}) { if (!await A.single(o.sp || A.sp, o.from)) 
 
 // ----- guided tour -----
 const tour = A.tour = { on: false, i: 0,
-  start() { A.close(); if (A.actors[0].exG) A.apart(false); this.on = true; this.go(0); },
+  start() { note('x'); A.close(); if (A.actors[0].exG) A.apart(false); this.on = true; this.go(0); },
   stop(quiet) { this.on = false; voice.stop(); const v = A.views[0]; if (!v) return; A.pick(v.actor, null); A.sheet(); if (!quiet) { A.setLayer(0); v.reset(); v.turn(...start(A.sp)); names(); } },
   go(i) { const all = TOUR[A.sp], s = all[i], text = T.tour[A.sp][i], U = T.ui; if (!s) return this.stop(); this.i = i; const v = A.views[0], a = v.actor, keys = s.keys || (s.key ? [s.key] : null); A.layer = s.p; a.pG = s.p; v.zG = 1; v.turn(s.az, s.el ?? .10); const onSkin = s.p === 0;
     if (s.at) A.focus(v, { key: s.key, at: s.at, s: s.s * 1.25 }); else if (keys) { A.focus(v, { keys, fill: keys.length > 1 ? .7 : .46 }); } else v.frame(null); a.select(keys && !onSkin ? (p) => keys.includes(p.k) : null);
@@ -92,11 +93,11 @@ const tour = A.tour = { on: false, i: 0,
 
 // ----- sections -----
 const MODES = { look, compare: compareMode(A), sounds: soundMode(A), play: playMode(A) };
-A.go = async (m, o = {}) => { const old = A.mode; old?.leave?.(); voice.stop(); pins.set([]); pins.want = false; A.m = m; A.mode = MODES[m]; document.body.dataset.mode = m; A.el.whos.textContent = ''; for (const b of $('#tabs').children) b.setAttribute('aria-current', b.dataset.m === m); A.sheet(); await A.mode.enter(o); };
+A.go = async (m, o = {}) => { const old = A.mode; old?.leave?.(); voice.stop(); pins.set([]); pins.want = false; A.m = m; A.mode = MODES[m]; note('m', m); document.body.dataset.mode = m; A.el.whos.textContent = ''; for (const b of $('#tabs').children) b.setAttribute('aria-current', b.dataset.m === m); A.sheet(); await A.mode.enter(o); };
 // Goes back into the section that is open, with fresh models. Used after the 3D had to be started again.
 A.again = () => A.go(A.m, A.m === 'compare' ? { pair: A.pair } : { sp: A.sp });
 
-function about() { const d = $('#info'), U = T.ui; if (d.lang !== T.code) { d.lang = T.code; const link = ([t, u]) => el('a', { href: u, target: '_blank', rel: 'noopener noreferrer' }, t[0] === '=' ? t.slice(1) : T.links[t]), list = { ...LINKS, sounds: RECORDINGS.map(([id, who, lic, u]) => [`=${id === 'heart' ? U.heart : T.sounds[id]}: ${who}, ${lic}`, u]) }; d.replaceChildren(el('div', { class: 's-h' }, el('h2', { id: 'info-h' }, U.aboutH), el('button', { class: 'x', 'aria-label': U.close, onclick: () => d.close() }, icon('close'))), el('p', {}, U.aboutP), el('h3', {}, U.simpleH), el('ul', {}, T.honest.map(t => el('li', {}, t))), el('h3', {}, U.termsH), el('p', {}, U.termsP), ...Object.entries(T.credits).flatMap(([k, [h, t]]) => [el('h3', {}, h), el('p', {}, t), el('p', {}, (list[k] || []).map(link))])); d.scrollTop = 0; } d.showModal(); }
+function about() { const d = $('#info'), U = T.ui; if (d.lang !== T.code) { d.lang = T.code; const link = ([t, u]) => el('a', { href: u, target: '_blank', rel: 'noopener noreferrer' }, t[0] === '=' ? t.slice(1) : T.links[t]), list = { ...LINKS, sounds: RECORDINGS.map(([id, who, lic, u]) => [`=${id === 'heart' ? U.heart : T.sounds[id]}: ${who}, ${lic}`, u]) }; d.replaceChildren(el('div', { class: 's-h' }, el('h2', { id: 'info-h' }, U.aboutH), el('button', { class: 'x', 'aria-label': U.close, onclick: () => d.close() }, icon('close'))), el('p', {}, U.aboutP), el('h3', {}, U.simpleH), el('ul', {}, T.honest.map(t => el('li', {}, t))), el('h3', {}, U.statsH), el('p', {}, U.statsP), el('h3', {}, U.termsH), el('p', {}, U.termsP), ...Object.entries(T.credits).flatMap(([k, [h, t]]) => [el('h3', {}, h), el('p', {}, t), el('p', {}, (list[k] || []).map(link))])); d.scrollTop = 0; } d.showModal(); }
 
 // ----- languages -----
 let menu; const shut = () => { menu?.remove(); menu = null; for (const b of document.querySelectorAll('.lang')) b.setAttribute('aria-expanded', false); };
@@ -117,26 +118,26 @@ let losses = [], waiting = 0, rebuilding = false;
 function open3d(canvas, low) { stage = A.stage = new Stage(canvas, { calm: calm.matches, low }); stage.on.tap = (h) => A.mode?.tap?.(h); stage.on.frame = frame; canvas.addEventListener('keydown', keys);
   canvas.addEventListener('webglcontextlost', (e) => { e.preventDefault(); if (canvas === stage.canvas && !document.hidden) lost(); });
   canvas.addEventListener('webglcontextrestored', () => { if (canvas !== stage.canvas || rebuilding) return; clearTimeout(waiting); waiting = 0; try { stage.restore(); if (A.views.length) uncover(); } catch (e) { console.warn(e); rebuild(); } }); }
-function lost() { if (waiting || rebuilding) return; losses = [...losses.filter(t => performance.now() - t < 60000), performance.now()]; if (losses.length > 4) return fail(T.ui.lostFail, () => location.reload()); fail(T.ui.lost); waiting = setTimeout(rebuild, 1800); }
+function lost() { if (waiting || rebuilding) return; note('e', 'lost'); losses = [...losses.filter(t => performance.now() - t < 60000), performance.now()]; if (losses.length > 4) return fail(T.ui.lostFail, () => location.reload()); fail(T.ui.lost); waiting = setTimeout(rebuild, 1800); }
 async function rebuild() { clearTimeout(waiting); waiting = 0; if (rebuilding) return; rebuilding = true; try { const old = stage, c = old.canvas.cloneNode(false); old.stop(); try { old.renderer.dispose(); } catch { /* it is gone anyway */ } old.canvas.replaceWith(c); A.views = []; A.actors = []; A.recent = []; open3d(c, true); stage.start(); rebuilding = false; await A.again(); } catch (e) { console.error(e); rebuilding = false; fail(T.ui.lostFail, () => location.reload()); } }
 A.rebuild = rebuild;
 
 (async () => {
   const [, h, l] = location.hash.match(/^#([a-z]+)(?:-([a-z]{2}))?$/) || [], first = ORDER.includes(h) ? h : 'cat', code = [l, document.documentElement.lang].find(c => CODES.includes(c)) || 'en'; A.sp = first; cur.style.setProperty('--c', LOOK[first].bg);
   try { await speakIn(code); } catch (e) { console.error(e); return fail(window.LATER, () => location.reload()); }
-  voice.code = code; const langB = (cls) => el('button', { class: cls + ' lang', 'aria-expanded': 'false', onclick: (e) => languages(e.currentTarget) }), infoB = (cls) => el('button', { class: cls + ' about', onclick: about }, icon('info'));
+  begin(code); voice.code = code; const langB = (cls) => el('button', { class: cls + ' lang', 'aria-expanded': 'false', onclick: (e) => languages(e.currentTarget) }), infoB = (cls) => el('button', { class: cls + ' about', onclick: about }, icon('info'));
   $('#species').append(...ORDER.map(s => el('button', { class: 'sp', 'data-sp': s, style: `--c:${LOOK[s].bg}`, onclick: (e) => { if (s === A.sp && A.actors[0]?.sp === s) { if (A.m === 'look' && !tour.on) { A.close(); A.views[0].reset(); A.views[0].turn(...start(s)); } return; } A.sp = s; A.go(A.m === 'compare' ? 'look' : A.m, { sp: s, from: e.currentTarget }); } }, pic('face', s), el('span', {}, SP[s].n))));
   $('#extra').append(langB('round'), infoB('round'));
   $('#tabs').append(...['look', 'compare', 'sounds', 'play'].map(m => el('button', { class: 'tab', 'data-m': m, onclick: () => { if (A.m !== m || m === 'play') A.go(m); } }, el('span', { class: 'w' }, icon(m === 'sounds' ? 'sound' : m)), el('span', {}, ''))), langB('tab only-wide'), infoB('tab only-wide'));
   A.bar = new LayerBar(A.el.layers, T.layers, { pick: (n) => A.setLayer(n), scan: (v) => { if (A.part) A.close(); pins.want = false; A.layer = v; for (const a of A.actors) a.p = a.pG = v; } }); labels();
-  try { open3d($('#stage')); } catch (e) { console.error(e); return fail(T.ui.no3d); }
+  try { open3d($('#stage')); } catch (e) { console.error(e); note('e', 'no3d'); return fail(T.ui.no3d); }
   voice.init(() => { for (const b of document.querySelectorAll('#sheet [data-voice]')) b.hidden = !voice.ok; if (A.m === 'sounds' && A.sp === 'human' && A.ready) A.mode.relabel(); });
   addEventListener('pointerdown', (e) => { if (menu && !menu.contains(e.target) && !e.target.closest?.('.lang')) shut(); }, true); $('#info').addEventListener('click', (e) => { if (e.target === $('#info')) $('#info').close(); });
   addEventListener('keydown', (e) => { if (e.key !== 'Escape') return; if (menu) return shut(); if (A.m === 'look' && !$('#info').open) tour.on ? tour.stop() : A.close(); });
   wide.addEventListener?.('change', () => { shut(); A.chrome(); A.mode?.resize?.(); }); calm.addEventListener?.('change', () => { stage.calm = calm.matches; });
   document.fonts?.addEventListener?.('loadingdone', () => { pins.measure(); A.mode?.fonts?.(); A.measure(); });
   const back = () => { if (document.hidden) return voice.stop(); if (stage.renderer.getContext().isContextLost()) lost(); }; document.addEventListener('visibilitychange', back); addEventListener('pageshow', back);
-  A.box = { bottom: innerHeight - 200, head: 120, right: innerWidth }; stage.start(); await A.go('look', { sp: first }); A.ready = true;
+  A.box = { bottom: innerHeight - 200, head: 120, right: innerWidth }; stage.start(); await A.go('look', { sp: first }); A.ready = true; loaded();
   // On a computer the other animals are fetched while nobody waits for them.
   if (!stage.mobile && !navigator.connection?.saveData) { await wait(2500); for (const s of ORDER) if (!stage.actors[s]) try { await ahead(s); } catch { break; } }
 })();
