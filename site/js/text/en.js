@@ -1,9 +1,11 @@
 // All English words of the site. k = simple text for a child, a = a note for grown-ups.
-const low = (s) => /^(Achilles|IT band)/.test(s) ? s : s[0].toLowerCase() + s.slice(1), and = (l) => l.join(' and ');
+import more from './more-en.js';
+import { merge } from './merge.js';
+const low = (s) => /^(Achilles|IT band|T\. rex)/.test(s) ? s : s[0].toLowerCase() + s.slice(1), and = (l) => l.join(' and ');
 const sp = {
   cat: { n: "Cat", the: "the cat", is: "It's a cat." }, dog: { n: "Dog", the: "the dog", is: "It's a dog." }, horse: { n: "Horse", the: "the horse", is: "It's a horse." }, cow: { n: "Cow", the: "the cow", is: "It's a cow." }, human: { n: "Human", the: "the human", is: "It's a human." },
 };
-export default {
+const words = {
   code: 'en', loc: 'en-GB', sp, low,
   units: { g: 'g', kg: 'kg', kmh: 'km/h', m: 'm', deg: '°', upTo: 'up to ' },
   ui: {
@@ -155,3 +157,5 @@ export default {
   },
   links: { coat: "Coat", skeleton: "Skeleton", muscles: "Muscles", skull: "Skull", body: "Body", belly: "Abdomen", brain: "Brain", bones: "Bones", forepaw: "Front paw", hindleg: "Back leg", legMuscles: "Its muscles", hyoid: "Hyoid bone", sternum: "Breastbone", heart: "Heart", gut: "Large intestine", stomach: "Stomach", carpus: "Wrist", metacarpus: "Cannon bone", article: "Article about BodyParts3D", terms: "CC BY-SA 4.0 terms", pulse: "Pulse", teeth: "Teeth", hearing: "Hearing", brainWeight: "Brain weight", speed: "Horse speed", bajau: "Spleen of the Bajau", pee: "21 seconds", wombat: "Wombats", horseFaces: "Horses and photos", heartBone: "Bone in the heart", neurons: "Nerve cells of dogs", methane: "Methane from cows" },
 };
+// The newer bodies: tools/text/new-*.mjs
+export default merge(words, more);

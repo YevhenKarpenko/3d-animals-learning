@@ -7,7 +7,7 @@ import { ALL, PARTS, codeIn, count, fresh, mine, others, pack, partsOf, same, sa
 import { qr } from './qr.js';
 
 const RANKS = [0, 2, 5, 9, 14];
-const ICON = { ten: 'look', tours: 'go', topics: 'compare', voices: 'sound', hearts: 'heart', langs: 'globe', game: 'play', tickle: 'paw', night: 'moon', bone: 'bone', ruffle: 'wind', rattle: 'skull' };
+const ICON = { ten: 'look', tours: 'go', topics: 'compare', voices: 'sound', hearts: 'heart', langs: 'globe', game: 'play', tickle: 'paw', night: 'moon', bone: 'bone', ruffle: 'wind', rattle: 'skull', sock: 'sock' };
 
 // Safari, and every browser on an iPhone or iPad, may clear a site that was not opened for a week.
 const FORGETS = /AppleWebKit/.test(navigator.userAgent) && !/Chrome|Chromium|Android/.test(navigator.userAgent);

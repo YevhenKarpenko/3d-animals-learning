@@ -26,3 +26,9 @@ hra-pancreas https://cdn.humanatlas.io/digital-objects/ref-organ/pancreas-male/v
 hra-spleen https://cdn.humanatlas.io/digital-objects/ref-organ/spleen-male/v1.3/assets/3d-vh-m-spleen.glb
 hra-brain https://cdn.humanatlas.io/digital-objects/ref-organ/brain-male/v1.4/assets/3d-allen-m-brain.glb
 hra-skin https://cdn.humanatlas.io/digital-objects/ref-organ/skin-male/v1.4/assets/3d-vh-m-skin.glb
+frog-penwell https://huggingface.co/datasets/allenai/objaverse/resolve/main/glbs/000-138/bb554ccf931041629f710d4fed6edcce.glb
+frog-bones https://huggingface.co/datasets/allenai/objaverse/resolve/main/glbs/000-003/22c768627a8543a386980094a63ec0e6.glb
+goldfish-sekinger https://huggingface.co/datasets/allenai/objaverse/resolve/main/glbs/000-103/071e439aee854058946e537949bf665e.glb
+trex-bones https://huggingface.co/datasets/allenai/objaverse/resolve/main/glbs/000-033/77e21c4e5d65468bbe11780ae0557b95.glb
+trex-ktk https://huggingface.co/datasets/allenai/objaverse/resolve/main/glbs/000-063/548d4b5f286f45c3a0b5dcc8d0b469f8.glb
+penguin-porsiel https://huggingface.co/datasets/allenai/objaverse/resolve/main/glbs/000-037/310f1d21cf534fd0bcf073aa9b08a740.glb

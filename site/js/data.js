@@ -1,15 +1,15 @@
 // Structure and numbers of the site. All words live in js/text/<language>.js; use() puts the chosen language in.
-export const ORDER = ['cat', 'dog', 'horse', 'cow', 'human'], LANGS = { de: 'Deutsch', en: 'English', uk: 'Українська' };
+export const ORDER = ['cat', 'dog', 'horse', 'cow', 'human', 'frog', 'fish', 'trex', 'penguin', 'yeti'], LANGS = { de: 'Deutsch', en: 'English', uk: 'Українська' };
 export let T = null, FACTS = {};
-export const SP = { cat: { lat: 'Felis catus' }, dog: { lat: 'Canis familiaris' }, horse: { lat: 'Equus caballus' }, cow: { lat: 'Bos taurus' }, human: { lat: 'Homo sapiens' } };
+export const SP = { cat: { lat: 'Felis catus' }, dog: { lat: 'Canis familiaris' }, horse: { lat: 'Equus caballus' }, cow: { lat: 'Bos taurus' }, human: { lat: 'Homo sapiens' }, frog: { lat: 'Ranoidea caerulea' }, fish: { lat: 'Carassius auratus' }, trex: { lat: 'Tyrannosaurus rex' }, penguin: { lat: 'Aptenodytes forsteri' }, yeti: { lat: 'Nemo nivalis (ha ha)' } };
 export function use(text, facts) { T = text; FACTS = facts; for (const s of ORDER) SP[s].n = T.sp[s].n; for (const t of TOPICS) { const x = T.topics[t.id]; t.n = x.n; t.tx = x.tx; t.note = x.note; t.rows = t.nums.map((r, i) => [x.rows[i], ...r]); t.lab = t.at?.map((k, i) => [k, x.lab[i]]); } }
-export const num = (v) => v.toLocaleString(T.loc), amount = (v, u) => u === 'g' && v >= 1000 ? `${num(v / 1000)} ${T.units.kg}` : num(v) + (u === 'deg' ? '°' : u ? ' ' + T.units[u] : '');
+export const num = (v) => v.toLocaleString(T.loc), amount = (v, u) => v == null ? '?' : typeof v === 'string' ? v + (u ? ' ' + T.units[u] : '') : u === 'g' && v >= 1000 ? `${num(v / 1000)} ${T.units.kg}` : num(v) + (u === 'deg' ? '°' : u ? ' ' + T.units[u] : '');
 
 // ---------------- parts of the body: Latin name, topic to compare, other Latin names ----------------
 const P = {
   eye: ['Oculus', 'skull'], ear: ['Auris', ''], nose: ['Nasus', ''], whiskers: ['Vibrissae', ''], mane: ['Juba', ''],
-  tail: ['Cauda', 'spine'], forepaw: ['Manus', 'arm'], hindpaw: ['Pes', 'leg'], body: ['Pili', '', {human: 'Cutis'}], head: ['Caput', 'skull'],
-  neck: ['Collum', 'spine'], foreleg: ['Membrum thoracicum', 'arm'], hindleg: ['Membrum pelvinum', 'leg'], hand: ['Manus', 'arm'], arm: ['Brachium', 'arm'],
+  tail: ['Cauda', 'spine', { fish: 'Pinna caudalis' }], forepaw: ['Manus', 'arm'], hindpaw: ['Pes', 'leg'], body: ['Pili', '', { human: 'Cutis', frog: 'Cutis', trex: 'Cutis', fish: 'Squamae', penguin: 'Plumae' }], head: ['Caput', 'skull'],
+  neck: ['Collum', 'spine'], foreleg: ['Membrum thoracicum', 'arm'], hindleg: ['Membrum pelvinum', 'leg'], hand: ['Manus', 'arm'], arm: ['Brachium', 'arm', { penguin: 'Ala' }],
   leg: ['Crus', 'leg'], foot: ['Pes', 'leg'], hair: ['Capilli', ''], brow: ['Supercilium', ''], belly: ['Abdomen', 'belly'],
   shorts: ['', ''], claws: ['Unguiculae', 'arm'], hooves: ['Ungula', 'arm'], horns: ['Cornua', ''], udder: ['Uber', ''],
   skull: ['Cranium', 'skull'], mandible: ['Mandibula', 'skull'], teeth: ['Dentes', 'skull'], hyoid: ['Os hyoideum', ''], cervical: ['Vertebrae cervicales', 'spine'],
@@ -23,6 +23,11 @@ const P = {
   omasum: ['Omasum', 'belly'], abomasum: ['Abomasum', 'belly'], liver: ['Hepar', 'belly'], gallbladder: ['Vesica biliaris', ''], pancreas: ['Pancreas', ''],
   spleen: ['Lien', ''], 'small-intestine': ['Intestinum tenue', 'belly'], 'large-intestine': ['Intestinum crassum', 'belly'], cecum: ['Caecum', 'belly'], kidneys: ['Renes', ''],
   'urinary-bladder': ['Vesica urinaria', ''], thyroid: ['Glandula thyroidea', ''], thymus: ['Thymus', ''], salivary: ['Glandula salivaria', ''], tongue: ['Lingua', ''],
+  beak: ['Rostrum', 'skull'], fins: ['Pinnae', 'arm'], fangs: ['Dentes glaciales', 'skull'], 'ice-horns': ['Cornua glacialia', ''],
+  coracoid: ['Os coracoideum', 'arm'], urostyle: ['Urostylus', 'spine'], cleithrum: ['Cleithrum', 'arm'], 'fin-rays': ['Lepidotrichia', 'arm'], 'gill-arches': ['Arcus branchiales', 'ribs'], operculum: ['Operculum', 'skull'],
+  pharyngeal: ['Os pharyngeum', 'skull'], furcula: ['Furcula', 'arm'], keel: ['Carina sterni', 'ribs'], 'air-sacs': ['Sacci pneumatici', 'ribs'], gizzard: ['Ventriculus', 'belly'], cloaca: ['Cloaca', 'belly'],
+  'fat-bodies': ['Corpora adiposa', ''], 'swim-bladder': ['Vesica natatoria', ''], gills: ['Branchiae', 'ribs'], 'salt-gland': ['Glandula nasalis', ''],
+  'cocoa-bladder': ['Vesica cacaotica', ''], 'cone-stomach': ['Gaster gelatus', 'belly'], 'giggle-gland': ['Glandula ridens', ''], 'hug-battery': ['Pila amplexus', 'heart'], 'lost-sock': ['Tibiale perditum', ''], 'scarf-gut': ['Intestinum lanatum', 'belly'], 'snow-pocket': ['Bursa nivis', ''],
 };
 // ---------------- muscles: which group each one belongs to ----------------
 const M = {
@@ -33,21 +38,23 @@ const M = {
   'calcaneal-tendon': 'tendon', 'tibialis-anterior': 'shin', 'tibialis-cranialis': 'shin', brachiocephalicus: 'step', sternocephalicus: 'neck', sternocleidomastoid: 'neck', 'serratus-ventralis': 'sling', 'serratus-anterior': 'arm',
   epaxial: 'back', infraspinatus: 'arm', supraspinatus: 'arm', 'teres-major': 'arm', 'teres-minor': 'arm', diaphragm: 'breath', intercostals: 'breath', 'tensor-fasciae-latae': 'thigh',
   'iliotibial-tract': 'tendon', brachioradialis: 'fore', omotransversarius: 'step', 'linea-alba': 'tendon', caudofemoralis: 'ham', 'interosseus-medius': 'spring', 'check-ligaments': 'spring',
+  'adductor-mandibulae': 'chew', 'depressor-mandibulae': 'chew', mylohyoideus: 'breath', 'dorsalis-scapulae': 'arm', 'triceps-femoris': 'quad', 'coccygeo-iliacus': 'back', hypaxial: 'back', 'fin-muscles': 'any', 'levator-operculi': 'breath',
+  'caudofemoralis-longus': 'ham', ischiocaudalis: 'back', 'longissimus-caudalis': 'back', 'levator-caudae': 'back', iliotibialis: 'quad', iliofibularis: 'ham', 'flexor-tibialis': 'ham', supracoracoideus: 'chest', complexus: 'neck',
 };
-const cap = (s) => s[0].toUpperCase() + s.slice(1), latin = (k) => cap(k.replace(/-(thoracic|pelvic|hand|foot)$/, '').replace(/-/g, ' '));
+const cap = (s) => s[0].toUpperCase() + s.slice(1), latin = (k) => k === 'fin-muscles' ? 'Musculi pinnarum' : cap(k.replace(/-(thoracic|pelvic|hand|foot)$/, '').replace(/-/g, ' '));
 // Muscles without an own name get the name of their region.
 const REST = [[/^extensor.*carpi/, 'extWrist', 'fore'], [/^extensor/, 'extToes', 'fore'], [/^flexor.*carpi/, 'flexWrist', 'fore'], [/^flexor.accessorius/, 'foot', 'fore'], [/^flexor/, 'flexToes', 'fore'], [/^adductor-(hallucis|pollicis)/, 'hand', 'fore'], [/^adductor|pectineus/, 'adductor', 'thigh'], [/fibularis|peroneus|tibialis|plantaris|popliteus/, 'shin', 'shin'], [/foot|hallucis|plantar/, 'foot', 'fore'], [/interosse|lumbrical|pollicis|digiti/, 'hand', 'fore'], [/scalenus|hyoid|splenius|capitis|cervicis|colli|digastric|platysma|levator/, 'neck', 'neck'], [/spinalis|iliocostalis|longissimus|serratus|rhomboid|sacrocaud/, 'back', 'back'], [/pronator|supinator|palmaris|anconeus|coraco|subscap|subclav/, 'arm', 'arm'], [/gluteus|gemell|obturator|piriform|quadratus|ilio|iliacus|psoas/, 'hip', 'glut']];
-function kind(k) { if (M[k]) return [T.muscles[k], M[k]]; if (k === 'adductor-hallucis') return [T.rest.foot, 'fore']; const r = REST.find(([re]) => re.test(k)); return r ? [T.rest[r[1]], r[2]] : [T.rest.any, 'any']; }
+function kind(k) { if (M[k]) return [T.muscles[k] || T.flesh[k]?.n || T.rest.any, M[k]]; if (k === 'adductor-hallucis') return [T.rest.foot, 'fore']; const r = REST.find(([re]) => re.test(k)); return r ? [T.rest[r[1]], r[2]] : [T.rest.any, 'any']; }
 export const groupOf = (k) => kind(k)[1];
 export function info(sp, part) {
-  if (part.y === 'muscles') { const [n, g] = kind(part.k); return { n, lat: latin(part.k), ...T.groups[g], key: part.k }; }
+  if (part.y === 'muscles') { const [n, g] = kind(part.k); const f = T.flesh[part.k]; return { n: f?.n || n, lat: latin(part.k), ...(f?.all || f?.[sp]?.k ? {} : T.groups[g]), ...f?.all, ...f?.[sp], key: part.k }; }
   const p = P[part.k], w = T.parts[part.k]; if (!p || !w) return null; const s = { ...(w.all || {}), ...(w[sp] || {}) };
   return { n: s.n || w.n, lat: p[2]?.[sp] || p[0], k: s.k || '', a: s.a, t: p[1], key: part.k };
 }
-// Interesting facts for a part: first the ones about this very animal, then the general ones.
+// Interesting facts for a part: first the ones about this very animal, then the general ones. The yeti's bones are borrowed from the human.
 export function factsOf(sp, part) {
   const lists = part.y === 'muscles' ? [FACTS[part.k], FACTS['@' + groupOf(part.k)]] : [FACTS[part.k]], own = [], all = [];
-  for (const l of lists) for (const [who, t] of l || []) if (who === 'all') all.push(t); else if (who.split(',').includes(sp)) own.push(t);
+  for (const l of lists) for (const [who, t] of l || []) if (who === 'all') all.push(t); else if (who.split(',').some(w => w === sp || (w === 'human' && sp === 'yeti' && part.y !== 'skin' && part.k !== 'heart'))) own.push(t);
   return [...new Set([...own, ...all])];
 }
 
@@ -58,29 +65,34 @@ export const PINS = {
   horse: [[['eye', 'eye'], ['ear', 'ear'], ['nose', 'nose'], ['mane', 'neck'], ['tail', 'tail'], ['forepaw', 'forepaw']], ['masseter', 'brachiocephalicus', 'latissimus-dorsi', 'triceps-brachii', 'biceps-femoris', 'gastrocnemius'], ['brain', 'heart', 'lungs', 'liver', 'cecum', 'large-intestine', 'spleen'], ['skull', 'thoracic', 'ribs', 'carpus', 'metacarpus', 'tarsus', 'phalanges-pelvic']],
   cow: [[['eye', 'eye'], ['nose', 'nose'], ['horns', null], ['body', 'back'], ['udder', null], ['forepaw', 'forepaw']], ['masseter', 'brachiocephalicus', 'latissimus-dorsi', 'triceps-brachii', 'biceps-femoris'], ['brain', 'heart', 'lungs', 'rumen', 'reticulum', 'omasum', 'abomasum', 'small-intestine'], ['skull', 'horns', 'ribs', 'carpus', 'metacarpus', 'tarsus', 'os-coxae']],
   human: [[['eye', 'eye'], ['ear', 'ear'], ['hair', 'hair'], ['arm', 'arm'], ['hand', 'hand'], ['belly', 'belly'], ['foot', 'foot']], ['deltoid', 'pectoralis-major', 'biceps-brachii', 'external-oblique', 'vastus-lateralis', 'tibialis-anterior'], ['brain', 'heart', 'lungs', 'liver', 'stomach', 'small-intestine', 'arteries'], ['skull', 'clavicle', 'ribs', 'humerus', 'os-coxae', 'femur', 'patella', 'phalanges-thoracic']],
+  frog: [[['eye', 'eye'], ['ear', 'ear'], ['nose', 'nose'], ['body', 'back'], ['forepaw', 'forepaw'], ['hindleg', 'hindleg'], ['hindpaw', 'hindpaw']], ['depressor-mandibulae', 'latissimus-dorsi', 'longissimus-dorsi', 'triceps-femoris', 'gastrocnemius', 'triceps-brachii'], ['brain', 'tongue', 'heart', 'lungs', 'liver', 'stomach', 'fat-bodies', 'cloaca'], ['skull', 'thoracic', 'urostyle', 'os-coxae', 'femur', 'tarsus', 'phalanges-thoracic']],
+  fish: [[['eye', 'eye'], ['nose', 'nose'], ['operculum', 'operculum'], ['body', 'scales'], ['fins', 'fin-back'], ['tail', 'fin-tail']], ['adductor-mandibulae', 'levator-operculi', 'epaxial', 'hypaxial', 'fin-muscles'], ['brain', 'gills', 'heart', 'swim-bladder', 'liver', 'small-intestine', 'kidneys'], ['skull', 'operculum', 'pharyngeal', 'cleithrum', 'ribs', 'caudal', 'fin-rays']],
+  trex: [[['eye', 'eye'], ['nose', 'nose'], ['teeth', 'teeth'], ['body', 'back'], ['arm', 'arm'], ['tail', 'tail'], ['hindpaw', 'hindpaw']], ['adductor-mandibulae', 'longissimus-capitis', 'epaxial', 'caudofemoralis-longus', 'iliotibialis', 'gastrocnemius'], ['brain', 'heart', 'lungs', 'air-sacs', 'liver', 'gizzard', 'small-intestine'], ['skull', 'teeth', 'cervical', 'humerus', 'ribs', 'os-coxae', 'femur', 'caudal']],
+  penguin: [[['eye', 'eye'], ['beak', 'nose'], ['body', 'belly'], ['arm', 'arm'], ['tail', 'tail'], ['foot', 'foot']], ['adductor-mandibulae', 'complexus', 'pectorales', 'latissimus-dorsi', 'iliotibialis', 'gastrocnemius'], ['brain', 'salt-gland', 'heart', 'lungs', 'air-sacs', 'liver', 'gizzard', 'small-intestine'], ['skull', 'cervical', 'keel', 'humerus', 'ribs', 'femur', 'patella', 'metatarsus']],
+  yeti: [[['eye', 'eye'], ['ice-horns', 'horn'], ['fangs', 'fangs'], ['body', 'fur'], ['arm', 'arm'], ['hand', 'hand'], ['foot', 'foot']], ['deltoid', 'pectoralis-major', 'biceps-brachii', 'external-oblique', 'vastus-lateralis', 'tibialis-anterior'], ['brain', 'heart', 'hug-battery', 'giggle-gland', 'cone-stomach', 'scarf-gut', 'cocoa-bladder', 'snow-pocket'], ['skull', 'ice-horns', 'ribs', 'humerus', 'os-coxae', 'femur', 'phalanges-thoracic']],
 };
 
 // ---------------- comparison ----------------
 const LIMB = ['#ff6a55', '#ffb21c', '#35c98a', '#2f9bff', '#ff62a5'];
 const armC = { humerus: 0, radius: 1, ulna: 1, carpus: 2, metacarpus: 3, 'phalanges-thoracic': 4 }, legC = { femur: 0, patella: 0, tibia: 1, fibula: 1, tarsus: 2, metatarsus: 3, 'phalanges-pelvic': 4 }, spC = { cervical: 0, thoracic: 1, lumbar: 2, sacrum: 3, caudal: 4 };
 export const TOPICS = [
-  { id: 'body', az: { q: -1.15, h: -0.25 }, el: 0.1, nums: [['', { cat: 240, dog: 320, horse: 205, cow: 207, human: 206 }, '≈'], ['kmh', { cat: 48, dog: 48, horse: 70, cow: 40, human: 44 }, 'upTo']] },
-  { id: 'skull', keys: ['skull', 'mandible', 'teeth', 'horns'], az: { q: -1.05, h: -1.05 }, el: 0.1, nums: [['', { cat: 30, dog: 42, horse: 40, cow: 32, human: 32 }], ['deg', { cat: 200, dog: 240, horse: 350, cow: 330, human: 180 }, '≈']] },
-  { id: 'arm', keys: Object.keys(armC), side: 'L', paint: (p) => LIMB[armC[p.k]], az: { q: -1.35, h: -0.35 }, el: 0.04, at: ['humerus', 'radius', 'carpus', 'metacarpus', 'phalanges-thoracic'], nums: [['', { cat: 5, dog: 5, horse: 1, cow: 2, human: 5 }]] },
-  { id: 'leg', keys: Object.keys(legC), side: 'L', paint: (p) => LIMB[legC[p.k]], az: { q: -1.4, h: -1.2 }, el: 0.04, at: ['femur', 'tibia', 'tarsus', 'metatarsus', 'phalanges-pelvic'], nums: [['', { cat: 4, dog: 4, horse: 1, cow: 2, human: 5 }]] },
-  { id: 'spine', keys: Object.keys(spC), paint: (p) => LIMB[spC[p.k]], az: { q: -1.4, h: -1.2 }, el: 0.08, at: ['cervical', 'thoracic', 'lumbar', 'sacrum', 'caudal'], nums: [['', { cat: 7, dog: 7, horse: 7, cow: 7, human: 7 }], ['', { cat: 21, dog: 20, horse: 18, cow: 19, human: 4 }, '≈']] },
-  { id: 'ribs', keys: ['ribs', 'sternum', 'thoracic', 'lungs'], az: { q: -1, h: -0.5 }, el: 0.1, nums: [['', { cat: 13, dog: 13, horse: 18, cow: 13, human: 12 }]] },
-  { id: 'heart', keys: ['heart', 'vessels'], az: { q: -1, h: -0.35 }, el: 0.12, beat: true, nums: [['', { cat: 130, dog: 95, horse: 34, cow: 66, human: 70 }, '≈'], ['g', { cat: 20, dog: 250, horse: 4500, cow: 2500, human: 300 }, '≈']] },
-  { id: 'brain', keys: ['brain'], az: { q: -1.2, h: -1.2 }, el: 0.3, nums: [['g', { cat: 30, dog: 72, horse: 600, cow: 420, human: 1350 }, '≈']] },
-  { id: 'belly', keys: ['stomach', 'rumen', 'reticulum', 'omasum', 'abomasum', 'small-intestine', 'large-intestine', 'cecum', 'esophagus'], az: { q: -1.2, h: -0.2 }, el: 0.06, nums: [['m', { cat: 1.5, dog: 4, horse: 22, cow: 40, human: 6 }, '≈'], ['', { cat: 1, dog: 1, horse: 1, cow: 4, human: 1 }]] },
+  { id: 'body', az: { q: -1.15, h: -0.25 }, el: 0.1, nums: [['', { cat: 240, dog: 320, horse: 205, cow: 207, human: 206, trex: 380 }, '≈'], ['kmh', { cat: 48, dog: 48, horse: 70, cow: 40, human: 44, trex: 27, penguin: 9 }, 'upTo']] },
+  { id: 'skull', keys: ['skull', 'mandible', 'teeth', 'horns', 'operculum', 'pharyngeal', 'ice-horns'], az: { q: -1.05, h: -1.05 }, el: 0.1, nums: [['', { cat: 30, dog: 42, horse: 40, cow: 32, human: 32, fish: 8, trex: 60, penguin: 0, yeti: 32 }], ['deg', { cat: 200, dog: 240, horse: 350, cow: 330, human: 180 }, '≈']] },
+  { id: 'arm', keys: Object.keys(armC), side: 'L', paint: (p) => LIMB[armC[p.k]], az: { q: -1.35, h: -0.35 }, el: 0.04, at: ['humerus', 'radius', 'carpus', 'metacarpus', 'phalanges-thoracic'], nums: [['', { cat: 5, dog: 5, horse: 1, cow: 2, human: 5, frog: 4, fish: 0, trex: 2, penguin: 2, yeti: 5 }]] },
+  { id: 'leg', keys: Object.keys(legC), side: 'L', paint: (p) => LIMB[legC[p.k]], az: { q: -1.4, h: -1.2 }, el: 0.04, at: ['femur', 'tibia', 'tarsus', 'metatarsus', 'phalanges-pelvic'], nums: [['', { cat: 4, dog: 4, horse: 1, cow: 2, human: 5, frog: 5, fish: 0, trex: 3, penguin: 3, yeti: 5 }]] },
+  { id: 'spine', keys: Object.keys(spC), paint: (p) => LIMB[spC[p.k]], az: { q: -1.4, h: -1.2 }, el: 0.08, at: ['cervical', 'thoracic', 'lumbar', 'sacrum', 'caudal'], nums: [['', { cat: 7, dog: 7, horse: 7, cow: 7, human: 7, frog: 1, fish: 0, trex: 10, penguin: 13, yeti: 7 }], ['', { cat: 21, dog: 20, horse: 18, cow: 19, human: 4, frog: 0, trex: 40, yeti: 4 }, '≈']] },
+  { id: 'ribs', keys: ['ribs', 'sternum', 'keel', 'thoracic', 'lungs', 'gills', 'gill-arches', 'air-sacs'], az: { q: -1, h: -0.5 }, el: 0.1, nums: [['', { cat: 13, dog: 13, horse: 18, cow: 13, human: 12, frog: 0, yeti: 12 }]] },
+  { id: 'heart', keys: ['heart', 'vessels'], az: { q: -1, h: -0.35 }, el: 0.12, beat: true, nums: [['', { cat: 130, dog: 95, horse: 34, cow: 66, human: 70, frog: 60, fish: 80, penguin: 73 }, '≈'], ['g', { cat: 20, dog: 250, horse: 4500, cow: 2500, human: 300, frog: '<1', fish: '<1' }, '≈']] },
+  { id: 'brain', keys: ['brain'], az: { q: -1.2, h: -1.2 }, el: 0.3, nums: [['g', { cat: 30, dog: 72, horse: 600, cow: 420, human: 1350, frog: '<1', fish: '<1', penguin: 48 }, '≈']] },
+  { id: 'belly', keys: ['stomach', 'rumen', 'reticulum', 'omasum', 'abomasum', 'small-intestine', 'large-intestine', 'cecum', 'esophagus', 'gizzard', 'cloaca', 'cone-stomach', 'scarf-gut'], az: { q: -1.2, h: -0.2 }, el: 0.06, nums: [['m', { cat: 1.5, dog: 4, horse: 22, cow: 40, human: 6 }, '≈'], ['', { cat: 1, dog: 1, horse: 1, cow: 4, human: 1, frog: 1, fish: 0, trex: 2, penguin: 2, yeti: 1 }]] },
 ];
 
 // ---------------- sounds ----------------
-export const SOUNDS = { cat: ['meow', 'purr'], dog: ['bark', 'howl'], horse: ['neigh', 'snort'], cow: ['moo', 'moo2'], human: ['speak'] };
-export const HEAR = { cat: [45, 64000], dog: [67, 45000], horse: [55, 33500], cow: [23, 35000], human: [20, 20000] };
-export const BPM = { cat: 130, dog: 95, horse: 34, cow: 66, human: 70 };
+export const SOUNDS = { cat: ['meow', 'purr'], dog: ['bark', 'howl'], horse: ['neigh', 'snort'], cow: ['moo', 'moo2'], human: ['speak'], frog: ['croak'], fish: ['bubbles'], trex: ['rumble'], penguin: ['trumpet'], yeti: ['giggle'] };
+export const HEAR = { cat: [45, 64000], dog: [67, 45000], horse: [55, 33500], cow: [23, 35000], human: [20, 20000], fish: [50, 4000], penguin: [100, 15000] };
+export const BPM = { cat: 130, dog: 95, horse: 34, cow: 66, human: 70, frog: 60, fish: 80, penguin: 73 };
 // How much bigger a grown animal is than its model. The cow skeleton belongs to a young heifer.
-export const REAL = { cat: 1, dog: 1.2, horse: 1, cow: 1.5, human: 1 };
+export const REAL = { cat: 1, dog: 1.2, horse: 1, cow: 1.5, human: 1, frog: 1, fish: 1, trex: 1, penguin: 1, yeti: 1 };
 
 // ---------------- guided tour: the words are in T.tour ----------------
 export const TOUR = {
@@ -89,13 +101,18 @@ export const TOUR = {
   horse: [{ p: 0, az: -0.75 }, { p: 0, at: 'eye', s: 0.55, az: -1, key: 'eye' }, { p: 1, az: -1.15 }, { p: 2, az: -1.3, key: 'heart' }, { p: 2, az: -1.3, key: 'cecum' }, { p: 3, az: -1.35, key: 'carpus' }, { p: 3, az: -1.2, key: 'phalanges-thoracic' }],
   cow: [{ p: 0, az: -0.75 }, { p: 0, at: 'nose', s: 0.4, az: -0.6, key: 'nose' }, { p: 1, az: -1.15 }, { p: 2, az: -1.35, key: 'rumen' }, { p: 2, az: -1.35, keys: ['rumen', 'reticulum', 'omasum', 'abomasum'] }, { p: 3, az: -1, key: 'skull' }, { p: 3, az: -1.2, key: 'phalanges-thoracic' }],
   human: [{ p: 0, az: -0.3 }, { p: 0, at: 'hand', s: 0.3, az: -0.5, key: 'hand' }, { p: 1, az: -0.25 }, { p: 2, az: -0.2, key: 'heart' }, { p: 2, az: -0.8, key: 'brain' }, { p: 3, az: -0.35 }, { p: 3, az: -1.35, keys: ['cervical', 'thoracic', 'lumbar', 'sacrum'] }],
+  frog: [{ p: 0, az: -0.75 }, { p: 0, at: 'eye', s: 0.03, az: -0.7, key: 'eye' }, { p: 1, az: -1.7, key: 'triceps-femoris' }, { p: 2, az: -0.9, key: 'heart' }, { p: 2, az: -1.3, key: 'fat-bodies' }, { p: 3, az: -1.35, key: 'thoracic' }, { p: 3, az: -1.5, key: 'tarsus' }],
+  fish: [{ p: 0, az: -0.9 }, { p: 0, at: 'eye', s: 0.04, az: -1.1, key: 'eye' }, { p: 1, az: -1.3 }, { p: 2, az: -1.2, key: 'gills' }, { p: 2, az: -1.35, key: 'swim-bladder' }, { p: 3, az: -1.4, key: 'fin-rays' }, { p: 3, az: -1.1, key: 'pharyngeal' }],
+  trex: [{ p: 0, az: -0.8 }, { p: 0, at: 'teeth', s: 1.5, az: -0.8, key: 'teeth' }, { p: 1, az: -1.15 }, { p: 1, az: -1.7, key: 'caudofemoralis-longus' }, { p: 2, az: -1.3, key: 'heart' }, { p: 3, az: -1, key: 'humerus' }, { p: 3, az: -1.6, key: 'caudal' }],
+  penguin: [{ p: 0, az: -0.5 }, { p: 0, at: 'foot', s: 0.35, az: -0.5, key: 'foot' }, { p: 1, az: -0.45, key: 'pectorales' }, { p: 2, az: -0.9, key: 'heart' }, { p: 2, az: -0.8, key: 'salt-gland' }, { p: 3, az: -1.35, key: 'cervical' }, { p: 3, az: -0.9, key: 'patella' }],
+  yeti: [{ p: 0, az: -0.3 }, { p: 0, at: 'horn', s: 0.6, az: -0.4, key: 'ice-horns' }, { p: 1, az: -0.25 }, { p: 2, az: -0.3, key: 'cone-stomach' }, { p: 2, az: -0.3, key: 'hug-battery' }, { p: 2, az: -0.5, key: 'lost-sock' }, { p: 3, az: -0.35 }],
 };
 
 // The right answers for T.quiz.
-export const QUIZ = ['cat', 'horse', 'cow', 'horse', 'dog', 'horse', 'human', 'cat', 'human'];
+export const QUIZ = ['cat', 'horse', 'cow', 'horse', 'trex', 'horse', 'human', 'cat', 'human', 'fish', 'frog', 'penguin', 'yeti'];
 
 // ---------------- credits ----------------
-export const RECORDINGS = [['meow', 'Kinoton', 'CC0', 'https://freesound.org/people/Kinoton/sounds/584895'], ['purr', 'blukotek', 'CC0', 'https://freesound.org/people/blukotek/sounds/326296'], ['bark', 'felix.blume', 'CC0', 'https://freesound.org/people/felix.blume/sounds/199261'], ['howl', 'Latranz', 'CC0', 'https://freesound.org/people/Latranz/sounds/518566'], ['neigh', 'foxen10', 'CC0', 'https://freesound.org/people/foxen10/sounds/149024'], ['snort', 'ERH', 'CC BY 4.0', 'https://freesound.org/people/ERH/sounds/32043'], ['moo', 'JarredGibb', 'CC0', 'https://freesound.org/people/JarredGibb/sounds/233134'], ['moo2', 'JarredGibb', 'CC0', 'https://freesound.org/people/JarredGibb/sounds/233129'], ['heart', 'Benboncan', 'CC BY 4.0', 'https://freesound.org/people/Benboncan/sounds/108207']];
+export const RECORDINGS = [['meow', 'Kinoton', 'CC0', 'https://freesound.org/people/Kinoton/sounds/584895'], ['purr', 'blukotek', 'CC0', 'https://freesound.org/people/blukotek/sounds/326296'], ['bark', 'felix.blume', 'CC0', 'https://freesound.org/people/felix.blume/sounds/199261'], ['howl', 'Latranz', 'CC0', 'https://freesound.org/people/Latranz/sounds/518566'], ['neigh', 'foxen10', 'CC0', 'https://freesound.org/people/foxen10/sounds/149024'], ['snort', 'ERH', 'CC BY 4.0', 'https://freesound.org/people/ERH/sounds/32043'], ['moo', 'JarredGibb', 'CC0', 'https://freesound.org/people/JarredGibb/sounds/233134'], ['moo2', 'JarredGibb', 'CC0', 'https://freesound.org/people/JarredGibb/sounds/233129'], ['heart', 'Benboncan', 'CC BY 4.0', 'https://freesound.org/people/Benboncan/sounds/108207'], ['croak', 'MichaeltheFox8621', 'CC BY-SA 4.0', 'https://commons.wikimedia.org/wiki/File:Single_Frog_Croak.oga']];
 export const LINKS = {
   human: [['=BodyParts3D', 'https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html'], ['article', 'https://doi.org/10.1093/nar/gkn613'], ['=Human Atlas', 'https://github.com/ashemag/human-atlas'], ['brain', 'https://sketchfab.com/3d-models/0aa0e33c5c854d1bab7bac9e1c7acaec'], ['gut', 'https://sketchfab.com/3d-models/8a1ca8e3ca224cdeb9264674416bde38'], ['heart', 'https://sketchfab.com/3d-models/3342c8c438904ee2b3b6b68fedf30531'], ['=Human Reference Atlas', 'https://humanatlas.io']],
   all: [['=Vet Atlas', 'https://github.com/ketbome/vet-atlas'], ['terms', 'https://creativecommons.org/licenses/by-sa/4.0/']],
@@ -103,8 +120,13 @@ export const LINKS = {
   dog: [['bones', 'https://sketchfab.com/3d-models/3d-dog-bone-project-partial-dog-skeleton-65a6c5db1c4c477aba475af5d86d59a5'], ['forepaw', 'https://zenodo.org/records/21487908'], ['hindleg', 'https://figshare.com/articles/dataset/greyhound_pelvic_limb_CT_scan/7240520'], ['legMuscles', 'https://doi.org/10.6084/m9.figshare.7240529.v2'], ['hyoid', 'https://sketchfab.com/VASAnatomy'], ['sternum', 'https://sketchfab.com/vetanatMunich'], ['body', 'https://sketchfab.com/3d-models/canine-model-5e9bd77e509c4b58aebab6385feae68c'], ['belly', 'https://sketchfab.com/3d-models/3d-canine-anatomy-normal-abdomen-962de878d2e94b75b10075931f0edaa3'], ['heart', 'https://sketchfab.com/3d-models/normal-canine-heart-anatomy-5b4dec17040248948059e998b46f0b86'], ['brain', 'https://doi.org/10.7298/4t8z-aw34'], ['coat', 'https://sketchfab.com/3d-models/2f9986e6ba4345fdabf71ed43c1086dd']],
   horse: [['skeleton', 'https://sketchfab.com/3d-models/horse-skeleton-eaca504567604e879b8ab2cf2763025e'], ['skull', 'https://sketchfab.com/3d-models/horse-equus-ferus-caballus-ea9a974658fc4cab9860b75024f51791'], ['body', 'https://sketchfab.com/3d-models/equine-model-06efca4a943b48fdaa99973c674c8aa3'], ['heart', 'https://sketchfab.com/3d-models/heart-horse-plastinated-fce338c614f44b5aae3ddd38226b97b7'], ['gut', 'https://sketchfab.com/3d-models/equine-colon-b89f51941d4e4b67a73639f3c810ad96'], ['stomach', 'https://sketchfab.com/3d-models/horse-stomach-4-f0be7126022941999d4232e27bcbf477'], ['coat', 'https://sketchfab.com/3d-models/9589c8dad61841e4ab409695288a9518']],
   cow: [['skeleton', 'https://sketchfab.com/3d-models/skelet-jonge-koe-skeleton-young-cow-800-1000-f35da42a9d0243d483b437646985f757'], ['carpus', 'https://sketchfab.com/wesUdigital'], ['metacarpus', 'https://sketchfab.com/3d-models/metacarpo-de-vacabuey-virtarmed-3ca7725a74d349d5bdc585c5fdf6075e'], ['body', 'https://sketchfab.com/3d-models/cow-1e35eed0788649228388b39b8ea2da13'], ['stomach', 'https://sketchfab.com/3d-models/bovine-rumen-ec58bb93101448349c4551c89a41429c'], ['heart', 'https://sketchfab.com/3d-models/whole-cow-heart-fixed-c49f873ba4be4193b880bdf624957dc4'], ['coat', 'https://sketchfab.com/3d-models/dfa314a5b6bb4ec6b3fdbdc2ab59cbad']],
+  frog: [['body', 'https://sketchfab.com/3d-models/bb554ccf931041629f710d4fed6edcce'], ['skeleton', 'https://sketchfab.com/3d-models/22c768627a8543a386980094a63ec0e6']],
+  fish: [['body', 'https://sketchfab.com/3d-models/071e439aee854058946e537949bf665e']],
+  trex: [['skeleton', 'https://sketchfab.com/3d-models/77e21c4e5d65468bbe11780ae0557b95'], ['body', 'https://sketchfab.com/3d-models/548d4b5f286f45c3a0b5dcc8d0b469f8']],
+  penguin: [['body', 'https://sketchfab.com/3d-models/310f1d21cf534fd0bcf073aa9b08a740']],
+  yeti: [['=BodyParts3D', 'https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html']],
   earth: [['=NASA GIBS', 'https://earthdata.nasa.gov/gibs']],
   numbers: [['pulse', 'https://www.msdvetmanual.com/multimedia/table/resting-heart-rates'], ['teeth', 'https://www.msdvetmanual.com/multimedia/table/dental-formulas-of-various-animal-species'], ['hearing', 'https://www.lsu.edu/deafness/HearingRange.html'], ['brainWeight', 'https://staff.washington.edu/chudler/brainsize.html'], ['speed', 'https://guinnessworldrecords.com/world-records/fastest-speed-for-a-race-horse']],
-  facts: [['heartBone', 'https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9826330/'], ['bajau', 'https://www.npr.org/sections/goatsandsoda/2018/04/24/604059598/the-secret-to-deep-diving-may-lie-in-the-spleen'], ['pee', 'https://www.arxiv.org/abs/1310.3737v3'], ['wombat', 'https://www.rsc.org/news-events/articles/2021/jan/wombat-poo/'], ['horseFaces', 'https://www.nature.com/articles/s41598-020-62940-w'], ['neurons', 'https://pmc.ncbi.nlm.nih.gov/articles/PMC5733047'], ['methane', 'https://pubmed.ncbi.nlm.nih.gov/8567486/']],
+  facts: [['heartBone', 'https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9826330/'], ['bajau', 'https://www.npr.org/sections/goatsandsoda/2018/04/24/604059598/the-secret-to-deep-diving-may-lie-in-the-spleen'], ['pee', 'https://www.arxiv.org/abs/1310.3737v3'], ['wombat', 'https://www.rsc.org/news-events/articles/2021/jan/wombat-poo/'], ['horseFaces', 'https://www.nature.com/articles/s41598-020-62940-w'], ['neurons', 'https://pmc.ncbi.nlm.nih.gov/articles/PMC5733047'], ['methane', 'https://pubmed.ncbi.nlm.nih.gov/8567486/'], ['dive', 'https://guinnessworldrecords.com/world-records/deepest-dive-by-a-bird'], ['twoVoices', 'https://hal.archives-ouvertes.fr/hal-02555352'], ['trexTeeth', 'https://www.nationalgeographic.com/animals/facts/tyrannosaurus-rex'], ['frogBones', 'https://www.scientificamerican.com/blog/tetrapod-zoology/the-remarkably-weird-skeletons-of-frogs/']],
   code: [['=three.js', 'https://threejs.org'], ['=meshoptimizer', 'https://github.com/zeux/meshoptimizer']],
 };

@@ -1,6 +1,7 @@
 // Cleans a recording before it is played: one channel, no rumble, soft edges, even loudness.
 // hp: cut below this many hertz. drive: adds overtones, so that a low heartbeat can be heard from a phone. rms: loudness we aim for.
-export const CLIPS = { meow: { hp: 180 }, purr: { hp: 28, drive: 1.2, fade: .5, rms: .2 }, bark: { hp: 120 }, howl: { hp: 150, fade: .12 }, neigh: { hp: 150, fade: .12 }, snort: { hp: 90, fade: .14 }, moo: { hp: 60, fade: .12 }, moo2: { hp: 60, fade: .12 }, lub: { file: 'beat', from: .09, to: .40, hp: 40, drive: 2.6, fade: .12, rms: .3 }, dub: { file: 'beat', from: .42, to: .80, hp: 40, drive: 2.2, fade: .12, rms: .24 } };
+export const CLIPS = { meow: { hp: 180 }, purr: { hp: 28, drive: 1.2, fade: .5, rms: .2 }, bark: { hp: 120 }, howl: { hp: 150, fade: .12 }, neigh: { hp: 150, fade: .12 }, snort: { hp: 90, fade: .14 }, moo: { hp: 60, fade: .12 }, moo2: { hp: 60, fade: .12 }, lub: { file: 'beat', from: .09, to: .40, hp: 40, drive: 2.6, fade: .12, rms: .3 }, dub: { file: 'beat', from: .42, to: .80, hp: 40, drive: 2.2, fade: .12, rms: .24 },
+  croak: { ext: 'wav', hp: 120, fade: .1 }, bubbles: { ext: 'wav', hp: 150, fade: .1, rms: .13 }, rumble: { ext: 'wav', hp: 34, drive: 1.6, fade: .3, rms: .22 }, trumpet: { ext: 'wav', hp: 200, fade: .08, rms: .14 }, giggle: { ext: 'wav', hp: 110, fade: .12 } };
 export function shape(chan, sr, { from = 0, to = 1e9, hp = 60, drive = 0, fade = .06, rms = .17 } = {}) {
   const L = chan[0].length, a = Math.min(L, Math.floor(from * sr)), z = Math.min(L, Math.ceil(to * sr)); let x = new Float32Array(z - a), top = 0;
   for (const c of chan) for (let i = a; i < z; i++) x[i - a] += c[i] / chan.length;

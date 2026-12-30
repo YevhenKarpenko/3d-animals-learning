@@ -1,8 +1,10 @@
 // All German words of the site. k = simple text for a child, a = a note for grown-ups.
+import more from './more-de.js';
+import { merge } from './merge.js';
 const sp = {
   cat: { n: "Katze", is: "Das ist eine Katze.", bei: "bei der Katze", von: "der Katze" }, dog: { n: "Hund", is: "Das ist ein Hund.", bei: "beim Hund", von: "des Hundes" }, horse: { n: "Pferd", is: "Das ist ein Pferd.", bei: "beim Pferd", von: "des Pferdes" }, cow: { n: "Kuh", is: "Das ist eine Kuh.", bei: "bei der Kuh", von: "der Kuh" }, human: { n: "Mensch", is: "Das ist ein Mensch.", bei: "beim Menschen", von: "des Menschen" },
 };
-export default {
+const words = {
   code: 'de', loc: 'de-DE', sp, low: (s) => s,
   units: { g: 'g', kg: 'kg', kmh: 'km/h', m: 'm', deg: '°', upTo: 'bis ' },
   ui: {
@@ -154,3 +156,5 @@ export default {
   },
   links: { coat: "Fellfarbe", skeleton: "Skelett", muscles: "Muskeln", skull: "Schädel", body: "Körper", belly: "Bauch", brain: "Gehirn", bones: "Knochen", forepaw: "Vorderpfote", hindleg: "Hinterbein", legMuscles: "Seine Muskeln", hyoid: "Zungenbein", sternum: "Brustbein", heart: "Herz", gut: "Dickdarm", stomach: "Magen", carpus: "Handgelenk", metacarpus: "Mittelhand", article: "Artikel über BodyParts3D", terms: "Bedingungen CC BY-SA 4.0", pulse: "Puls", teeth: "Zähne", hearing: "Gehör", brainWeight: "Gehirngewicht", speed: "Tempo des Pferdes", bajau: "Milz der Bajau", pee: "21 Sekunden", wombat: "Wombats", horseFaces: "Pferde und Fotos", heartBone: "Knochen im Herzen", neurons: "Nervenzellen beim Hund", methane: "Methan von Kühen" },
 };
+// The newer bodies: tools/text/new-*.mjs
+export default merge(words, more);

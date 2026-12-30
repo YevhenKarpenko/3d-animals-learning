@@ -1,0 +1,747 @@
+# mandible
+all
+u У ссавців нижня щелепа з кожного боку — це одна кістка. У риб, жаб, птахів і динозаврів вона складена з кількох.
+e In mammals each side of the lower jaw is a single bone. In fish, frogs, birds and dinosaurs it is made of several.
+d Bei Säugetieren ist jede Hälfte des Unterkiefers ein einziger Knochen. Bei Fischen, Fröschen, Vögeln und Dinosauriern sind es mehrere.
+# metatarsus
+all
+u У птахів і тиранозавра ця кістка стоїть майже вертикально. Її часто плутають із гомілкою.
+e In birds and T. rex this bone stands almost upright. People often take it for the shin.
+d Bei Vögeln und beim T. rex steht dieser Knochen fast senkrecht. Viele halten ihn für das Schienbein.
+# radius
+all
+u Променева кістка є в жаби, у пінгвіна й у тебе. Вона дісталася від спільного далекого предка.
+e Frogs, penguins and you all have a radius. It comes from the same distant ancestor.
+d Frosch, Pinguin und du habt alle eine Speiche. Sie stammt vom selben fernen Vorfahren.
+# scapula
+all
+u Покрути рукою, поки хтось тримає долоню на твоїй спині. Там відчутно, як рухається лопатка.
+e Swing your arm while a friend lays a hand on your back. They will feel your shoulder blade slide.
+d Kreise mit dem Arm, während jemand die Hand auf deinen Rücken legt. Dann spürt man dein Schulterblatt gleiten.
+# thoracic
+all
+u Хребет складається з багатьох хребців, тому він міцний і гнучкий водночас, як ланцюжок.
+e A backbone is made of many pieces. That makes it strong and bendy at once, like a chain.
+d Die Wirbelsäule besteht aus vielen Teilen. Darum ist sie fest und biegsam zugleich, wie eine Kette.
+# caudal
+all
+u Хвостові хребці що далі, то менші. Останні бувають завбільшки з намистинку.
+e Tail vertebrae get smaller and smaller. The last ones can be as tiny as beads.
+d Die Schwanzwirbel werden immer kleiner. Die letzten sind manchmal winzig wie Perlen.
+# ribs
+all
+u Ребра є в риб, динозаврів, птахів і людей. Жабам вони майже не потрібні.
+e Fish, dinosaurs, birds and humans all have ribs. Frogs manage almost without them.
+d Fische, Dinosaurier, Vögel und Menschen haben Rippen. Frösche kommen fast ohne aus.
+# small-intestine
+all
+u Кишка довга, тому складена петлями. Інакше вона не помістилася б у животі.
+e The gut is so long that it has to lie in loops. Otherwise it would not fit into the belly.
+d Der Darm ist so lang, dass er in Schlingen liegt. Sonst würde er nicht in den Bauch passen.
+# kidneys
+all
+u Уся кров проходить крізь нирки багато разів на день.
+e All the blood runs through the kidneys many times a day.
+d Das ganze Blut fließt viele Male am Tag durch die Nieren.
+# lungs
+all
+u Риби обходяться без легень. Але дводишні риби мають і зябра, і легені!
+e Most fish live without lungs. But lungfish have both gills and lungs!
+d Die meisten Fische kommen ohne Lunge aus. Lungenfische haben aber Kiemen und eine Lunge!
+# stomach
+all
+u Кислота в шлунку така сильна, що вбиває більшість мікробів у їжі.
+e The acid in the stomach is so strong that it kills most germs in the food.
+d Die Säure im Magen ist so stark, dass sie die meisten Keime im Futter tötet.
+# tongue
+all
+u Язик буває липким, як у жаби, колючим, як у пінгвіна, або балакучим, як у тебе.
+e A tongue can be sticky like a frog's, spiny like a penguin's or chatty like yours.
+d Eine Zunge kann klebrig sein wie beim Frosch, stachelig wie beim Pinguin oder gesprächig wie deine.
+# sternum
+frog
+u У багатьох видів жаб спереду на грудях лише хрящ, він м’якший за кістку.
+e In many frogs the front of the chest is mostly cartilage, which is softer than bone.
+d Bei vielen Fröschen besteht das Brustbein vor allem aus Knorpel. Der ist weicher als Knochen.
+# tarsus
+frog
+u У польоті жаба витягує ноги назад у пряму лінію, від стегна до кінчиків пальців.
+e In mid-jump a frog stretches its legs out in one straight line, from thigh to toes.
+d Im Sprung streckt der Frosch die Beine zu einer geraden Linie, vom Schenkel bis zu den Zehen.
+# carpus
+frog
+u У жаб кілька кісточок зап’ястка часто зростаються між собою.
+e In frogs some of the wrist bones have often grown together.
+d Bei Fröschen sind einige Handwurzelknochen oft miteinander verwachsen.
+u Приземляючись, жаба спершу торкається землі передніми лапками.
+e When a frog lands, its front feet touch the ground first.
+d Beim Landen berührt der Frosch den Boden zuerst mit den Vorderfüßen.
+# clavicle
+frog
+u У тиранозавра й птахів ключиці зрослися у вилочку, а в жаби вони окремі.
+e In T. rex and birds the collarbones have grown into a wishbone. In frogs they stay apart.
+d Bei T. rex und Vögeln sind die Schlüsselbeine zum Gabelbein verwachsen. Beim Frosch bleiben sie getrennt.
+u Кішка має крихітну ключицю, а кінь жодної. У жаби вона тримає удар об землю.
+e A cat has a tiny collarbone and a horse has none. In a frog it takes the bump of landing.
+d Die Katze hat ein winziges Schlüsselbein, das Pferd gar keins. Beim Frosch fängt es den Stoß der Landung ab.
+# coracoid
+frog,penguin
+u Назва походить від слова «ворон»: у людини цей відросток нагадує його дзьоб.
+e The name comes from the Greek word for raven. In humans the little bump looks like its beak.
+d Der Name kommt vom Raben: Beim Menschen sieht der kleine Fortsatz wie ein Rabenschnabel aus.
+u У ссавців, як-от кішка, коракоїд давно приріс до лопатки.
+e In mammals such as cats the coracoid has long been part of the shoulder blade.
+d Bei Säugetieren wie der Katze ist das Rabenbein längst ein Teil des Schulterblatts.
+# metacarpus
+frog
+u У самців багатьох жаб на пальцях є шорсткі подушечки, щоб триматися за самицю.
+e Male frogs of many kinds have rough pads on their fingers for holding on to a female.
+d Bei vielen Froscharten haben die Männchen raue Polster an den Fingern, um sich am Weibchen festzuhalten.
+frog,penguin
+u Ця частина є в долоні людини, у крилі пінгвіна й у лапці жаби.
+e This part is found in your palm, in a penguin's flipper and in a frog's foot.
+d Dieses Teil steckt in deiner Handfläche, im Flügel des Pinguins und im Fuß des Froschs.
+penguin
+u Зростання кісток робить крило жорстким: у воді воно не гнеться.
+e Because the bones have fused, the flipper stays stiff in the water.
+d Weil die Knochen verwachsen sind, bleibt der Flügel im Wasser steif.
+# phalanges-thoracic
+frog
+u У квакш перед останньою кісточкою є додаткова хрящова вставка. Вона допомагає притискати липку подушечку.
+e Tree frogs have an extra piece of cartilage before the last finger bone. It helps to press the sticky pad flat.
+d Laubfrösche haben vor dem letzten Fingerknochen ein Extrastück Knorpel. Damit drücken sie das Haftpolster flach an.
+u У пуголовка спершу виростають задні лапки, а передні з’являються пізніше.
+e A tadpole gets its back legs first. The front legs come later.
+d Bei der Kaulquappe erscheinen zuerst die Hinterbeine und erst später die Vorderbeine.
+trex
+u Іноді знаходять крихітний залишок третього пальця, захований у долоні.
+e Sometimes a tiny leftover of a third finger is found, hidden in the hand.
+d Manchmal findet man einen winzigen Rest eines dritten Fingers, versteckt in der Hand.
+u Давні предки тиранозавра мали по три пальці на руці.
+e Earlier relatives of T. rex had three fingers on each hand.
+d Frühere Verwandte des T. rex hatten drei Finger an jeder Hand.
+penguin
+u Предки пінгвінів уміли літати в небі. Це було понад 60 мільйонів років тому.
+e The ancestors of penguins could fly in the air. That was more than 60 million years ago.
+d Die Vorfahren der Pinguine konnten am Himmel fliegen. Das ist über 60 Millionen Jahre her.
+u Великого пальця, яким ти тримаєш олівець, у крилі пінгвіна вже не видно.
+e The thumb you hold a pencil with can no longer be seen in a penguin's flipper.
+d Den Daumen, mit dem du einen Stift hältst, sieht man im Pinguinflügel nicht mehr.
+# phalanges-pelvic
+frog
+u Між пальцями натягнута шкіра. Що більше жаба плаває, то більші зазвичай перетинки.
+e Skin is stretched between the toes. Frogs that swim a lot usually have more webbing.
+d Zwischen den Zehen spannt sich Haut. Frösche, die viel schwimmen, haben meist größere Schwimmhäute.
+u У квакш липкі подушечки є і на задніх лапках.
+e Tree frogs have sticky pads on their back feet too.
+d Laubfrösche haben auch an den Hinterfüßen Haftpolster.
+trex
+u Є ще й четвертий палець, маленький. Він висів позаду й майже не торкався землі.
+e There is a fourth toe as well, a small one. It hung at the back and hardly touched the ground.
+d Es gibt noch eine kleine vierte Zehe. Sie hing hinten und berührte kaum den Boden.
+u Так само, на трьох пальцях, стоїть курка. Птахи — нащадки динозаврів!
+e A chicken stands on three toes in just the same way. Birds are descended from dinosaurs!
+d Genau so steht ein Huhn auf drei Zehen. Vögel stammen von Dinosauriern ab!
+penguin
+u Коли холодно, імператорський пінгвін відхиляється на п’яти й хвіст, щоб пальці не торкалися льоду.
+e In the cold an emperor penguin leans back on its heels and tail to keep its toes off the ice.
+d Bei Kälte lehnt sich der Kaiserpinguin auf Fersen und Schwanz zurück, damit die Zehen das Eis nicht berühren.
+u У воді ступні працюють як кермо, а гребуть крила.
+e In water the feet steer, while the flippers do the rowing.
+d Im Wasser steuern die Füße, und die Flügel rudern.
+# skull
+frog
+u Верхні зуби жаби такі дрібні, що їх легше намацати, ніж побачити.
+e A frog's upper teeth are so small that they are easier to feel than to see.
+d Die oberen Zähne sind so klein, dass man sie eher fühlt als sieht.
+u Під величезними очницями немає кісткового дна. Тому очі можуть опускатися в рот.
+e There is no bony floor under the huge eye sockets. That is why the eyes can sink into the mouth.
+d Unter den riesigen Augenhöhlen fehlt der knöcherne Boden. Darum können die Augen ins Maul sinken.
+fish
+u Рот золотої рибки може висуватися вперед, наче трубка.
+e A goldfish can push its mouth forward like a tube.
+d Ein Goldfisch kann sein Maul vorstülpen wie ein Rohr.
+u У черепі всіх риб можна знайти камінці для рівноваги й слуху. За ними навіть рахують вік.
+e Inside a fish's skull are little ear stones for balance and hearing. Their rings show how old the fish is.
+d Im Fischschädel liegen kleine Ohrsteine für Gleichgewicht und Gehör. An ihren Ringen erkennt man das Alter.
+trex
+u Найповніший великий скелет звуть Сью. Його знайшла Сью Гендріксон у 1990 році.
+e One of the most complete skeletons is called Sue. Sue Hendrickson found it in 1990.
+d Eines der vollständigsten Skelette heißt Sue. Sue Hendrickson hat es 1990 gefunden.
+u Очниця тиранозавра схожа на замкову щілину.
+e The eye socket of T. rex is shaped like a keyhole.
+d Die Augenhöhle des T. rex sieht aus wie ein Schlüsselloch.
+penguin
+u Над очима в черепі є заглибини. Там лежать залози, які прибирають сіль.
+e Above the eyes there are hollows in the skull. The salt glands lie in them.
+d Über den Augen hat der Schädel Mulden. Darin liegen die Salzdrüsen.
+u Кістки пінгвіна важчі, ніж у птахів, що літають. Так легше пірнати.
+e A penguin's bones are heavier than those of flying birds. That makes diving easier.
+d Pinguinknochen sind schwerer als die von fliegenden Vögeln. So taucht es sich leichter.
+# urostyle
+frog
+u У пуголовка є хвіст. Коли він стає жабою, хвіст зникає, а матеріал із нього йде на ріст.
+e A tadpole has a tail. When it turns into a frog, the tail disappears and its material is used for growing.
+d Eine Kaulquappe hat einen Schwanz. Wird sie zum Frosch, verschwindet er, und sein Material hilft beim Wachsen.
+u Такої кістки немає більше ні в кого з цих десяти. Вона буває лише в жаб і ропух.
+e None of the other nine has a bone like this. Only frogs and toads do.
+d Keiner der anderen neun hat so einen Knochen. Es gibt ihn nur bei Fröschen und Kröten.
+# cloaca
+frog,penguin
+u Слово латинське й означає «стічний канал».
+e The word is Latin and means a drain.
+d Das Wort ist lateinisch und bedeutet Abflusskanal.
+u Клоака є в жаб, ящірок, крокодилів і всіх птахів.
+e Frogs, lizards, crocodiles and all birds have a cloaca.
+d Frösche, Eidechsen, Krokodile und alle Vögel haben eine Kloake.
+# brain
+frog
+u Очі жаби самі помічають рухому цятку й одразу повідомляють мозку: «Муха!»
+e A frog's eyes pick out a moving dot by themselves and tell the brain at once: a fly!
+d Froschaugen erkennen einen bewegten Punkt selbst und melden dem Gehirn sofort: Fliege!
+u Нерухому муху жаба може просто не помітити.
+e A frog may simply not notice a fly that sits still.
+d Eine Fliege, die still sitzt, bemerkt der Frosch oft gar nicht.
+fish
+u Золоту рибку можна навчити натискати на важіль, щоб отримати їжу.
+e You can teach a goldfish to push a lever for food.
+d Man kann einem Goldfisch beibringen, für Futter einen Hebel zu drücken.
+u У дослідах золоті рибки навчилися кермувати акваріумом на колесах!
+e In an experiment goldfish learned to drive a fish tank on wheels!
+d In einem Versuch lernten Goldfische, ein Aquarium auf Rädern zu lenken!
+trex
+u Частина мозку, що відповідає за запахи, була в нього дуже велика.
+e The part of its brain that dealt with smells was very big.
+d Der Teil des Gehirns, der für Gerüche zuständig war, war sehr groß.
+u Учені просвічують череп на томографі й бачать, де лежав мозок.
+e Scientists scan the skull like in a hospital and see where the brain used to be.
+d Forscher durchleuchten den Schädel wie im Krankenhaus und sehen, wo das Gehirn lag.
+penguin
+u Пінгвін упізнає голос своєї пари серед тисяч інших.
+e A penguin knows the voice of its partner among thousands of others.
+d Ein Pinguin erkennt die Stimme seines Partners unter Tausenden.
+u Антарктичні пінгвіни дрімають тисячі разів на день, лише по кілька секунд.
+e Chinstrap penguins nap thousands of times a day, only a few seconds each time.
+d Zügelpinguine schlafen Tausende Male am Tag ein, jeweils nur für ein paar Sekunden.
+# fat-bodies
+frog
+u Восени, коли їжі багато, жирові тіла ростуть. За голодну пору вони майже зникають.
+e When there is plenty of food, the fat bodies grow. In hungry times they almost disappear.
+d Gibt es viel Futter, wachsen die Fettkörper. In Hungerzeiten verschwinden sie fast.
+u Жир звідси потрібен і для того, щоб утворилася ікра.
+e The fat is also needed for making eggs.
+d Das Fett wird auch gebraucht, damit Eier entstehen.
+# heart
+frog
+u Деякі жаби взимку замерзають, і серце зупиняється. Навесні вони відтають і стрибають далі!
+e Some frogs freeze in winter and their hearts stop. In spring they thaw and hop on!
+d Manche Frösche frieren im Winter ein, und das Herz bleibt stehen. Im Frühling tauen sie auf und hüpfen weiter!
+u У пуголовка серце двокамерне, як у риби. Третя камера виростає, коли з’являються легені.
+e A tadpole's heart works like a fish's. It changes when the lungs grow.
+d Das Herz der Kaulquappe arbeitet wie das eines Fischs. Mit der Lunge baut es sich um.
+fish
+u Кров риби проходить серце лише раз за коло: серце — зябра — тіло — серце.
+e A fish's blood passes the heart only once each round: heart, gills, body, heart.
+d Fischblut kommt pro Runde nur einmal durchs Herz: Herz, Kiemen, Körper, Herz.
+u Що тепліша вода, то швидше б’ється серце рибки.
+e The warmer the water, the faster a fish's heart beats.
+d Je wärmer das Wasser, desto schneller schlägt das Fischherz.
+trex
+u Найближчі живі родичі динозаврів — птахи й крокодили. В обох серце має чотири камери.
+e The closest living relatives of T. rex are birds and crocodiles. Both have hearts with four chambers.
+d Die nächsten lebenden Verwandten sind Vögel und Krokodile. Beide haben Herzen mit vier Kammern.
+u Удари, які ти чуєш тут, — це здогад. У великих звірів серце зазвичай б’ється повільно.
+e The beat you hear is a guess. Big animals usually have slow hearts.
+d Der Herzschlag hier ist geraten. Große Tiere haben meist langsame Herzen.
+penguin
+u Під час довгого пірнання вчені нарахували лише кілька ударів за хвилину.
+e On long dives scientists counted only a few beats a minute.
+d Bei langen Tauchgängen zählten Forscher nur wenige Schläge pro Minute.
+u Одразу після пірнання серце поспішає: понад 200 ударів за хвилину.
+e Right after a dive the heart is in a hurry, with more than 200 beats a minute.
+d Gleich nach dem Auftauchen rast das Herz mit über 200 Schlägen pro Minute.
+yeti
+u Лікарі кажуть, що таке тепле серце можливе лише у вигаданих звірів.
+e Doctors say that such a warm heart is only possible in made-up animals.
+d Ärzte sagen, ein so warmes Herz gibt es nur bei erfundenen Tieren.
+u Воно тане від слова «дякую».
+e It melts at the word “thanks”.
+d Es schmilzt beim Wort „Danke“.
+# head
+frog
+u Жаба ковтає із заплющеними очима не від задоволення: очі проштовхують їжу.
+e A frog does not close its eyes while eating because it tastes good. The eyes are pushing the food.
+d Der Frosch schließt beim Fressen die Augen nicht vor Genuss. Sie schieben das Futter.
+u У самців надувається горло. Воно працює, як колонка.
+e The males blow up their throats, which work like loudspeakers.
+d Die Männchen blasen die Kehle auf. Sie wirkt wie ein Lautsprecher.
+fish
+u У деяких порід золотих рибок на голові наріст, схожий на шапку з малини.
+e Some breeds of goldfish have a growth on the head that looks like a raspberry cap.
+d Manche Goldfischrassen haben einen Wulst auf dem Kopf, der wie eine Himbeermütze aussieht.
+u Золота рибка весь час відкриває рот, бо дихає, а не розмовляє.
+e A goldfish keeps opening its mouth because it is breathing, not talking.
+d Ein Goldfisch macht ständig das Maul auf, weil er atmet, nicht weil er redet.
+trex
+u Навіть голова молодого тиранозавра була довша за твою руку.
+e Even the head of a young T. rex was longer than your arm.
+d Schon der Kopf eines jungen T. rex war länger als dein Arm.
+u Чи мав тиранозавр губи, які ховали зуби? Учені про це досі сперечаються.
+e Did T. rex have lips that covered its teeth? Scientists are still arguing about it.
+d Hatte der T. rex Lippen, die seine Zähne verdeckten? Darüber streiten Forscher noch.
+penguin
+u Пташеня імператорського пінгвіна зовсім інше: сіре, пухнасте, з білими щоками.
+e An emperor chick looks quite different: grey and fluffy with white cheeks.
+d Ein Kaiserpinguin-Küken sieht ganz anders aus: grau, flauschig und mit weißen Backen.
+u Жовтогарячі плями на шиї пташеня отримує, коли виросте.
+e Only grown-up penguins get the golden patches on the neck.
+d Die goldenen Flecken am Hals bekommen erst erwachsene Pinguine.
+yeti
+u Слово «єті» прийшло з Гімалаїв.
+e The word “yeti” comes from the Himalayas.
+d Das Wort „Yeti“ kommt aus dem Himalaya.
+u Його ще звуть «снігова людина». Наш дуже привітний.
+e It is also called the Abominable Snowman. Ours is not abominable at all.
+d Man nennt ihn auch Schneemensch. Unserer ist aber sehr nett.
+# body
+frog
+u Жаба час від часу скидає шкіру. І з’їдає її!
+e From time to time a frog sheds its skin. And then it eats it!
+d Ab und zu häutet sich ein Frosch. Und dann frisst er die alte Haut auf!
+u Ця квакша може стати коричнюватою, а потім знову зеленою, залежно від світла й температури.
+e This tree frog can turn brownish and then green again, depending on light and temperature.
+d Dieser Laubfrosch kann bräunlich und wieder grün werden, je nach Licht und Temperatur.
+fish
+u Дикі предки золотих рибок були сіро-зеленими. У Китаї понад тисячу років тому почали розводити золотистих.
+e The wild ancestors were greyish green. People in China began to breed golden ones more than a thousand years ago.
+d Die wilden Vorfahren waren graugrün. In China züchtet man seit über tausend Jahren goldene.
+u Уздовж боку риб іде лінія чутливих цяток. Нею рибка відчуває рух води.
+e A line of tiny sensors runs along a fish's side. With it the fish feels the water move.
+d An der Seite eines Fischs läuft eine Linie aus Sinneszellen. Damit spürt er jede Bewegung im Wasser.
+trex
+u Тиранозавр ближчий у часі до тебе, ніж до стегозавра!
+e T. rex lived closer in time to you than to Stegosaurus!
+d Der T. rex lebte zeitlich näher an dir als am Stegosaurus!
+u Він важив приблизно вісім тонн, як вісім маленьких автівок.
+e It weighed around eight tonnes, as much as eight small cars.
+d Er wog etwa acht Tonnen, so viel wie acht kleine Autos.
+penguin
+u Раз на рік імператорський пінгвін міняє все пір’я одразу. Тоді він кілька тижнів не плаває й не їсть.
+e Once a year an emperor penguin changes all its feathers at once. For weeks it cannot swim or eat.
+d Einmal im Jahr wechselt der Kaiserpinguin alle Federn auf einmal. Dann kann er wochenlang nicht schwimmen und fressen.
+u Чорна спина й білий живіт ховають у воді: зверху видно темне, знизу світле.
+e A black back and a white belly hide it in water: dark from above, bright from below.
+d Schwarzer Rücken, weißer Bauch: Von oben ist er im dunklen Wasser schlecht zu sehen, von unten gegen das Licht.
+yeti
+u Під шерстю в єті теж шерсть. А під нею ще трохи шерсті.
+e Under the fur there is more fur. And under that, a bit more fur.
+d Unter dem Fell ist noch mehr Fell. Und darunter noch ein bisschen Fell.
+u Шампуню йому треба двадцять пляшок.
+e It needs twenty bottles of shampoo.
+d Er braucht zwanzig Flaschen Shampoo.
+# arm
+frog
+u Передні лапки ще й допомагають запхати велику здобич до рота.
+e The front legs also help to stuff big prey into the mouth.
+d Die Vorderbeine helfen auch, große Beute ins Maul zu stopfen.
+u Щоб видертися вгору, квакша обіймає гілку, як ти канат.
+e To climb, a tree frog hugs the branch the way you hug a rope.
+d Beim Klettern umarmt der Laubfrosch den Ast wie du ein Seil.
+trex
+u Почухати ніс такою рукою тиранозавр не міг.
+e T. rex could not scratch its nose with an arm like this.
+d An der Nase kratzen konnte sich der T. rex damit nicht.
+u За розрахунками, рука могла підняти понад сто кілограмів.
+e According to calculations one arm could lift more than a hundred kilograms.
+d Nach Berechnungen konnte ein Arm über hundert Kilogramm heben.
+penguin
+u Найшвидше пінгвіни пливуть, коли вистрибують із води на лід. Тіло тоді вкрите бульбашками, і вода ковзає.
+e Penguins are fastest just before they leap onto the ice. Tiny bubbles from the feathers help them glide.
+d Am schnellsten sind Pinguine kurz vor dem Sprung aufs Eis. Winzige Luftblasen aus den Federn helfen beim Gleiten.
+u Найглибше пірнання птаха, яке виміряли, — 564 метри. Рекорд належить імператорському пінгвіну.
+e The deepest dive ever measured for a bird is 564 metres. An emperor penguin did it.
+d Der tiefste gemessene Tauchgang eines Vogels ging 564 Meter hinab. Es war ein Kaiserpinguin.
+yeti
+u Його обійми стоять у книзі рекордів, яку він написав сам.
+e Its hugs are in the book of records. It wrote the book itself.
+d Seine Umarmungen stehen im Rekordbuch. Das hat er selbst geschrieben.
+u Сніжка єті летить до сусідньої гори.
+e A yeti's snowball flies to the next mountain.
+d Ein Yeti-Schneeball fliegt bis zum nächsten Berg.
+# forepaw
+frog
+u Подушечки самі очищаються на ходу, тому не втрачають липкості.
+e The pads clean themselves with every step, so they stay sticky.
+d Die Polster reinigen sich bei jedem Schritt selbst und bleiben klebrig.
+u Лапка тримає на мокрому листку й не приклеюється назавжди: жаба відліплює її з краю.
+e The foot holds on to a wet leaf but never gets stuck. The frog peels it off from the edge.
+d Der Fuß hält am nassen Blatt und klebt doch nicht fest. Der Frosch zieht ihn vom Rand her ab.
+# hindpaw
+frog
+u Літаючі жаби з тропіків розчепірюють перетинки й планерують із дерева на дерево.
+e Flying frogs in the tropics spread their webbed feet and glide from tree to tree.
+d Flugfrösche in den Tropen spreizen die Schwimmhäute und segeln von Baum zu Baum.
+u Плаваючи, жаба відштовхується обома ногами одночасно. Стиль «брас» дуже схожий.
+e A swimming frog kicks with both legs at once. Our breaststroke looks very much like it.
+d Beim Schwimmen stößt sich der Frosch mit beiden Beinen ab. Unser Brustschwimmen sieht genauso aus.
+trex
+u Ступня мала м’яку подушку, як у слона.
+e The foot probably had a soft cushion, as in an elephant.
+d Der Fuß hatte wohl ein weiches Polster wie beim Elefanten.
+u Крок тиранозавра міг бути завдовжки з автомобіль.
+e One stride of a T. rex could be as long as a car.
+d Ein Doppelschritt des T. rex konnte so lang sein wie ein Auto.
+# eye
+frog
+u Жаба бачить майже все навколо себе, не повертаючи голови.
+e A frog sees almost everything around it without turning its head.
+d Ein Frosch sieht fast alles ringsum, ohne den Kopf zu drehen.
+u Прозора третя повіка захищає око під водою, як окуляри для плавання.
+e A see-through third eyelid protects the eye under water like swimming goggles.
+d Ein durchsichtiges drittes Augenlid schützt das Auge unter Wasser wie eine Schwimmbrille.
+fish
+u Зіниця золотої рибки майже не змінюється. Від яскравого світла рибка просто відпливає.
+e A goldfish's pupil hardly changes. When it is too bright, the fish swims into the shade.
+d Die Pupille eines Goldfischs ändert sich kaum. Ist es zu hell, schwimmt er in den Schatten.
+u Є порода з очима-телескопами, які стирчать убік.
+e One breed has telescope eyes that stick out at the sides.
+d Es gibt eine Rasse mit Teleskopaugen, die seitlich herausstehen.
+trex
+u У фільмах тиранозавр не бачить того, хто завмер. Насправді він, мабуть, бачив чудово.
+e In films T. rex cannot see you if you stand still. In reality its eyesight was probably excellent.
+d Im Film sieht der T. rex niemanden, der still steht. In Wirklichkeit sah er wohl ausgezeichnet.
+u Обидва ока дивилися на ту саму ціль, як у яструба.
+e Both eyes looked at the same target, as in a hawk.
+d Beide Augen schauten auf dasselbe Ziel, wie bei einem Habicht.
+penguin
+u Пласка рогівка допомагає пінгвіну чітко бачити і на льоду, і під водою.
+e A flat cornea lets a penguin see sharply both on the ice and under water.
+d Eine flache Hornhaut lässt den Pinguin auf dem Eis und unter Wasser scharf sehen.
+u Під водою ми бачимо розмито, а пінгвін ні. Йому не потрібні окуляри.
+e Under water we see everything blurred. A penguin does not need goggles.
+d Unter Wasser sehen wir alles verschwommen. Ein Pinguin braucht keine Taucherbrille.
+yeti
+u Єті кліпає лише тоді, коли його фотографують.
+e The yeti only blinks when somebody takes its picture.
+d Der Yeti blinzelt nur, wenn man ihn fotografiert.
+u У темряві очі світяться, коли холодильник відчинено.
+e In the dark its eyes shine, as long as the fridge is open.
+d Im Dunkeln leuchten seine Augen, solange der Kühlschrank offen ist.
+# nose
+frog
+u Коли жаба пірнає, вона закриває ніздрі.
+e When a frog dives, it closes its nostrils.
+d Taucht der Frosch, schließt er die Nasenlöcher.
+u Повітря жаба бере носом, а в легені проштовхує горлом.
+e A frog takes in air through its nose and pushes it into the lungs with its throat.
+d Der Frosch holt Luft durch die Nase und drückt sie mit der Kehle in die Lunge.
+fish
+u Вода втікає в одну дірочку ніздрі й витікає з іншої.
+e Water flows in through one hole of the nostril and out through another.
+d Das Wasser strömt durch ein Loch hinein und durch ein anderes wieder hinaus.
+u Золота рибка може навчитися розрізняти запахи.
+e Goldfish can learn to tell smells apart.
+d Goldfische können lernen, Gerüche zu unterscheiden.
+trex
+u Учені порівняли гени нюху птахів і дійшли висновку: тиранозавр розрізняв запахи майже так само добре, як кішка.
+e Scientists compared the smell genes of birds and worked out that T. rex could smell nearly as well as a cat.
+d Forscher verglichen Riechgene von Vögeln und schlossen: Der T. rex roch fast so gut wie eine Katze.
+u Ніздрі сиділи на самому кінці морди.
+e The nostrils sat right at the tip of the snout.
+d Die Nasenlöcher saßen ganz vorn an der Schnauze.
+yeti
+u Якщо ніс червоний, морозиво вже близько.
+e When the nose turns red, ice cream is near.
+d Wird die Nase rot, ist Eis in der Nähe.
+u Чхання єті іноді плутають із лавиною.
+e A yeti's sneeze is sometimes taken for an avalanche.
+d Yeti-Niesen wird manchmal mit einer Lawine verwechselt.
+# ear
+frog
+u У багатьох видів барабанна перетинка самця більша, ніж у самиці.
+e In many kinds of frogs the male's eardrum is bigger than the female's.
+d Bei vielen Froscharten ist das Trommelfell der Männchen größer als das der Weibchen.
+u Жаба чує ще й легенями: вони тремтять від звуку й допомагають вухам.
+e A frog's lungs help it to hear. They tremble with the sound and pass it on to the ears.
+d Beim Hören hilft sogar die Lunge: Sie zittert mit und leitet den Schall zum Ohr.
+# tail
+fish
+u У вуалехвоста хвіст подвійний і довгий, як фата.
+e A veiltail goldfish has a double tail as long as a bridal veil.
+d Beim Schleierschwanz ist die Schwanzflosse doppelt und lang wie ein Schleier.
+u Риби б’ють хвостом убік, а дельфіни вгору й вниз. Так їх легко розрізнити.
+e Fish beat their tails sideways, dolphins up and down. That is an easy way to tell them apart.
+d Fische schlagen mit dem Schwanz zur Seite, Delfine auf und ab. So kann man sie leicht unterscheiden.
+trex
+u Старі картини показують хвіст на землі. Але поруч зі слідами динозаврів майже ніколи немає сліду хвоста.
+e Old pictures show the tail on the ground. But dinosaur footprints almost never have a tail mark beside them.
+d Alte Bilder zeigen den Schwanz am Boden. Aber neben Dinosaurierspuren findet man fast nie eine Schwanzspur.
+u Хвіст становив майже половину довжини тіла.
+e The tail was almost half of the whole length.
+d Der Schwanz war fast die halbe Körperlänge.
+penguin
+u Під водою хвіст допомагає кермувати.
+e Under water the tail helps with steering.
+d Unter Wasser hilft der Schwanz beim Lenken.
+u У деяких пінгвінів хвіст довгий і волочиться снігом. В імператорського він короткий.
+e Some penguins have long tails that brush the snow. The emperor's is short.
+d Manche Pinguine haben lange Schwänze, die über den Schnee fegen. Beim Kaiserpinguin ist er kurz.
+# belly
+trex
+u На череві були тонкі кістки, схожі на ребра. Вони підтримували живіт знизу.
+e Thin bones like extra ribs lay in the belly and held it up from below.
+d Im Bauch lagen dünne Knochen wie Extra-Rippen. Sie stützten ihn von unten.
+u За один укус тиранозавр міг відірвати десятки кілограмів м’яса.
+e In one bite T. rex could tear off dozens of kilograms of meat.
+d Mit einem Biss konnte der T. rex viele Kilogramm Fleisch abreißen.
+# leg
+penguin
+u Пінгвін часто лягає на живіт і їде по снігу, як на санчатах. Це швидше, ніж іти.
+e A penguin often lies down on its belly and slides over the snow like a sledge. It is faster than walking.
+d Oft legt sich der Pinguin auf den Bauch und rutscht wie ein Schlitten. Das geht schneller als Laufen.
+u До гнізда імператорські пінгвіни можуть іти льодом понад 50 кілометрів.
+e Emperor penguins may walk more than 50 kilometres over the ice to their colony.
+d Zur Kolonie laufen Kaiserpinguine manchmal über 50 Kilometer weit übers Eis.
+yeti
+u Замість лиж єті просто ставить ноги ширше.
+e A yeti needs no skis. It just puts its feet further apart.
+d Skier braucht der Yeti nicht. Er stellt einfach die Füße breiter.
+u За один крок він переступає через сніговика.
+e With one step it walks right over a snowman.
+d Mit einem Schritt steigt er über einen Schneemann.
+# foot
+penguin
+u Кров до ступень тече поряд із кров’ю назад і віддає їй тепло. Тому ступні холодні, а тіло тепле.
+e Warm blood flowing down to the feet heats the cold blood coming back. So the feet are cold and the body stays warm.
+d Warmes Blut auf dem Weg zu den Füßen wärmt das kalte Blut, das zurückkommt. So bleibt der Körper warm.
+u Якщо яйце скотиться на лід, за кілька хвилин воно замерзне. Тому тато майже не ворушиться.
+e If the egg rolls onto the ice, it soon freezes. That is why the father hardly moves.
+d Rollt das Ei aufs Eis, erfriert es schnell. Darum bewegt sich der Vater kaum.
+yeti
+u Сліди єті шукали навіть відомі альпіністи. Знайшли ведмежі.
+e Even famous climbers looked for yeti footprints. What they found belonged to bears.
+d Sogar berühmte Bergsteiger suchten Yeti-Spuren. Sie fanden welche von Bären.
+u Один капець єті замінює ванну.
+e One yeti slipper makes a good bathtub.
+d Ein Yeti-Pantoffel reicht als Badewanne.
+# hand
+yeti
+u Рукавичку для єті в’язали три зими.
+e It took three winters to knit a mitten for the yeti.
+d An einem Yeti-Handschuh wurde drei Winter lang gestrickt.
+u Він уміє показувати «окей», але тільки в рукавиці.
+e It can give a thumbs-up, but only in a mitten.
+d Er kann „Daumen hoch“ zeigen, aber nur im Handschuh.
+# beak
+penguin
+u Рожево-жовтогаряча смужка на дзьобі відбиває ультрафіолет. Пінгвіни його бачать, а ми ні.
+e The coloured stripe on the beak reflects ultraviolet light. Penguins can see it, we cannot.
+d Der farbige Streifen am Schnabel wirft ultraviolettes Licht zurück. Pinguine können es sehen, wir nicht.
+u Дзьобом пінгвін мастить пір’я жиром, щоб воно не промокало.
+e With its beak a penguin oils its feathers so that they stay dry.
+d Mit dem Schnabel fettet der Pinguin seine Federn ein, damit sie trocken bleiben.
+# fins
+fish
+u Верхній плавець не дає рибці перекинутися.
+e The fin on the back keeps the fish from rolling over.
+d Die Rückenflosse verhindert, dass der Fisch umkippt.
+u Грудними плавцями рибка може навіть плисти назад.
+e With its breast fins a fish can even swim backwards.
+d Mit den Brustflossen kann ein Fisch sogar rückwärts schwimmen.
+# cleithrum
+fish
+u У людини такої кістки вже немає, а в наших рибоподібних предків вона була.
+e Humans no longer have this bone, but our fish-like ancestors did.
+d Der Mensch hat diesen Knochen nicht mehr, seine fischähnlichen Vorfahren hatten ihn.
+u Плече риб прикріплене до голови. Тому повернути нею вони не можуть.
+e A fish's shoulder is fixed to its head. That is why it cannot turn its head.
+d Die Schulter ist beim Fisch am Kopf befestigt. Darum kann er ihn nicht drehen.
+# fin-rays
+fish
+u Якщо плавець трохи порвався, він може вирости знову.
+e If a fin is torn a little, it can grow back.
+d Ist eine Flosse ein wenig eingerissen, kann sie nachwachsen.
+u Промені складаються з маленьких члеників, тому гнуться.
+e The rays are made of many tiny pieces, so they can bend.
+d Die Strahlen bestehen aus vielen kleinen Gliedern, darum sind sie biegsam.
+# gill-arches
+fish
+u На дугах є ще й зубчики-грабельки. Вони не пускають їжу до зябер.
+e The arches also carry little rakes that keep food away from the gills.
+d An den Bögen sitzen kleine Rechen. Sie halten Futter von den Kiemen fern.
+u У зародка людини теж є складки, схожі на ці дуги. З них виростають щелепа й частини вуха.
+e A human embryo has folds like these arches. They grow into the jaw and parts of the ear.
+d Auch ein menschlicher Embryo hat solche Falten. Daraus werden Kiefer und Teile des Ohrs.
+# operculum
+fish
+u Порахуй, як часто відкривається кришка: це дихання рибки.
+e Count how often the cover opens. That is the fish breathing.
+d Zähl, wie oft sich der Deckel öffnet: So atmet der Fisch.
+u В акул зябрової кришки немає, у них видно щілини.
+e Sharks have no gill cover. You can see their open slits.
+d Haie haben keinen Kiemendeckel. Bei ihnen sieht man die Spalten.
+# pharyngeal
+fish
+u Зуби труться об тверду подушечку вгорі, як товкачик об ступку.
+e The teeth grind against a hard pad above them, like a pestle in a mortar.
+d Die Zähne reiben gegen eine harte Platte darüber, wie ein Stößel im Mörser.
+u Іноді золота рибка випльовує старий зуб, і його можна знайти на дні акваріума.
+e Sometimes a goldfish spits out an old tooth, and it lies at the bottom of the tank.
+d Manchmal spuckt ein Goldfisch einen alten Zahn aus, und der liegt dann am Boden des Aquariums.
+# swim-bladder
+fish
+u Золота рибка ковтає повітря, щоб наповнити міхур. У дорослої він має дві частини.
+e A goldfish can gulp air to fill it. The bladder has two parts.
+d Ein Goldfisch kann Luft schlucken, um sie zu füllen. Die Blase hat zwei Teile.
+u В акул міхура немає. Їм допомагає велика жирна печінка.
+e Sharks have no swim bladder. A big oily liver helps them instead.
+d Haie haben keine Schwimmblase. Ihnen hilft eine große, fettige Leber.
+# gills
+fish
+u Якби розгладити всі складки зябер, їхня поверхня була б набагато більша, ніж здається.
+e If you smoothed out all the folds of the gills, their surface would be much bigger than you think.
+d Glättet man alle Falten der Kiemen, ist ihre Fläche viel größer, als man denkt.
+u На повітрі пелюстки злипаються. Тому риба задихається на березі.
+e In air the petals stick together. That is why a fish cannot breathe on land.
+d An der Luft kleben die Blättchen zusammen. Darum kann ein Fisch an Land nicht atmen.
+# air-sacs
+trex,penguin
+u У птахів зазвичай дев’ять повітряних мішків.
+e Birds usually have nine air sacs.
+d Vögel haben meist neun Luftsäcke.
+trex
+u Знаємо про мішки завдяки дірочкам у хребцях: туди заходило повітря.
+e We know about the sacs from holes in the vertebrae where air went in.
+d Von den Säcken wissen wir durch Löcher in den Wirbeln. Dort ging die Luft hinein.
+penguin
+u Повітря з мішків пінгвін використовує під водою, коли довго пірнає.
+e On a long dive a penguin uses up the air in these sacs.
+d Beim langen Tauchen verbraucht der Pinguin die Luft aus diesen Säcken.
+# gizzard
+trex,penguin
+u Зубів для жування в птахів немає, тож жує шлунок.
+e Birds have no teeth for chewing, so the stomach does it.
+d Vögel haben keine Zähne zum Kauen. Das übernimmt der Magen.
+trex
+u Тиранозавр не жував. Він відривав шматок і ковтав.
+e T. rex did not chew. It tore off a chunk and swallowed it.
+d Der T. rex kaute nicht. Er riss ein Stück ab und schluckte es.
+penguin
+u Навіщо пінгвінам камінці, досі не ясно. Може, щоб молоти рибу, а може, щоб легше пірнати.
+e Nobody is sure why penguins swallow stones. Perhaps to grind fish, perhaps to dive more easily.
+d Warum Pinguine Steine schlucken, ist nicht sicher. Vielleicht zum Mahlen, vielleicht zum Tauchen.
+# furcula
+penguin
+u У тиранозавра теж була вилочка! Вона дісталася птахам від динозаврів.
+e T. rex had a wishbone too! Birds inherited it from dinosaurs.
+d Auch der T. rex hatte ein Gabelbein! Die Vögel haben es von den Dinosauriern.
+u Є звичай: двоє тягнуть за кінці курячої вилочки. У кого довший шматок, той загадує бажання.
+e There is a custom: two people pull a chicken's wishbone apart, and the longer piece grants a wish.
+d Ein Brauch: Zwei ziehen am Gabelbein eines Huhns. Wer das längere Stück hat, darf sich etwas wünschen.
+# keel
+penguin
+u У страуса кіля немає: йому не треба махати крилами.
+e An ostrich has no keel, because it does not need to flap.
+d Der Strauß hat keinen Kiel, denn er muss nicht flattern.
+u Пінгвін гребе і вниз, і вгору. Тому кіль у нього великий, хоч він і не літає.
+e A penguin pushes both on the way down and on the way up. So its keel is big, although it cannot fly.
+d Ein Pinguin rudert beim Senken und beim Heben. Darum ist sein Kiel groß, obwohl er nicht fliegt.
+# salt-gland
+penguin
+u Пінгвін трусить головою, щоб струсити солоні краплі.
+e A penguin shakes its head to get rid of the salty drops.
+d Ein Pinguin schüttelt den Kopf, um die salzigen Tropfen loszuwerden.
+u Такі залози мають чайки, а морські черепахи плачуть солоними сльозами.
+e Gulls have glands like this too, and sea turtles cry salty tears.
+d Auch Möwen haben solche Drüsen, und Meeresschildkröten weinen salzige Tränen.
+# cocoa-bladder
+yeti
+u Маршмелоу додається автоматично.
+e Marshmallows are added automatically.
+d Marshmallows kommen automatisch dazu.
+u Насправді какао росте в теплих країнах. Як єті його дістає, таємниця.
+e Real cocoa grows in hot countries. How the yeti gets it is a mystery.
+d Echter Kakao wächst in heißen Ländern. Wie der Yeti daran kommt, ist ein Geheimnis.
+# cone-stomach
+yeti
+u Вафлю єті їсть останньою, як усі розумні люди.
+e The yeti eats the cone last, like all clever people.
+d Die Waffel isst der Yeti zuletzt, wie alle klugen Leute.
+u А в справжніх звірів шлунок буває з чотирьох частин. Подивись на корову!
+e Real animals can have stomachs with four parts. Look at the cow!
+d Echte Tiere können einen Magen mit vier Teilen haben. Schau dir die Kuh an!
+# giggle-gland
+yeti
+u Найкраще працює, коли треба поводитися тихо.
+e It works best when you are supposed to be quiet.
+d Sie arbeitet am besten, wenn man leise sein soll.
+u Сміх справді існує не лише в людей: щури теж сміються, коли їх лоскочуть, тільки дуже тонко.
+e Humans are not the only ones who laugh. Rats giggle when you tickle them, but too high for our ears.
+d Nicht nur Menschen lachen. Auch Ratten kichern beim Kitzeln, nur zu hoch für unsere Ohren.
+# hug-battery
+yeti
+u Коли заряд майже скінчився, єті йде шукати друзів.
+e When the battery is low, the yeti goes looking for friends.
+d Ist die Batterie fast leer, sucht der Yeti seine Freunde.
+u Справжні обійми теж діють: вони можуть заспокоїти, і серце б’ється рівніше.
+e Real hugs work too. They can calm you down.
+d Echte Umarmungen wirken auch. Sie können beruhigen.
+# lost-sock
+yeti
+u Друга шкарпетка все ще у твоїй шухляді.
+e The other sock is still in your drawer.
+d Die zweite Socke liegt noch in deiner Schublade.
+u Секрет знайдено! Перевір свій паспорт дослідника.
+e You have found a secret! Have a look in your explorer passport.
+d Du hast ein Geheimnis gefunden! Schau in deinen Forscherpass.
+# scarf-gut
+yeti
+u Якщо її розмотати, вистачить обгорнути всю печеру.
+e Unrolled, it would go all the way round the cave.
+d Abgewickelt reicht er einmal um die ganze Höhle.
+u У людини кишка справді довга: приблизно шість метрів.
+e A human gut really is long, about six metres.
+d Ein echter Menschendarm ist wirklich lang: etwa sechs Meter.
+# snow-pocket
+yeti
+u У ній рівно 37 сніжок. Єті рахує щовечора.
+e There are exactly 37 snowballs in it. The yeti counts them every evening.
+d Genau 37 Schneebälle sind darin. Der Yeti zählt sie jeden Abend.
+u Справжній хом’як теж має кишені: у щоках він носить зерно.
+e A real hamster has pockets too. It carries grain in its cheeks.
+d Ein echter Hamster hat auch Taschen: In den Backen trägt er Körner.
+# fangs
+yeti
+u У шарі кісток їх уже немає: розтанули.
+e In the bone layer they are gone. They have melted.
+d Bei den Knochen sind sie weg. Sie sind geschmolzen.
+u Чистити їх треба холодною водою.
+e They must be brushed with cold water only.
+d Man darf sie nur mit kaltem Wasser putzen.
+# ice-horns
+yeti
+u Що старший єті, то довші бурульки.
+e The older the yeti, the longer the icicles.
+d Je älter der Yeti, desto länger die Eiszapfen.
+u Справжні роги, як у корови, мають усередині кістку, а не лід.
+e Real horns, like a cow's, have bone inside and not ice.
+d Echte Hörner wie bei der Kuh haben innen Knochen und kein Eis.
+# kidneys
+all
+u Нирки пропускають крізь себе кров, а корисне одразу повертають назад у тіло.
+e The kidneys let the blood through and hand everything useful straight back to the body.
+d Die Nieren filtern das Blut und geben alles Nützliche gleich wieder an den Körper zurück.
+# liver
+all
+u Печінка вміє відростати: навіть із частини вона може знову стати великою.
+e The liver can grow back. Even from a part it can become big again.
+d Die Leber kann nachwachsen. Sogar aus einem Teil wird sie wieder groß.
+# teeth
+fish
+u Щоб почистити такі зуби, довелося б лізти в горло.
+e To brush these teeth you would have to reach down the fish's throat.
+d Um diese Zähne zu putzen, müsste man tief in den Schlund greifen.
+trex
+u Учені знаходять зуби, які випали в тиранозавра під час їжі. Вони лежать поруч із кістками його здобичі.
+e Scientists find teeth that T. rex lost while eating. They lie next to the bones of its prey.
+d Forscher finden Zähne, die der T. rex beim Fressen verlor. Sie liegen neben den Knochen seiner Beute.

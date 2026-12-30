@@ -97,12 +97,28 @@ Sf surf(){Sf s;vec3 N=normalize(vN);if(!gl_FrontFacing)N=-N;vec3 P=vObj*uTex,w=t
   vec4 t=tri(tSkin,P*1.35,w,N,.34,q);vec2 big=triBA(tSkin,P*.16,w);s.n=q;float bare=vE0.y,tint=vE0.z;
   #ifdef HUMAN
   float lip=vE0.z,flush=vE1.x,lid=vE1.z;vec3 A=G(vec3(.835,.615,.490)),R=G(vec3(.78,.42,.345));s.c=mix(A,G(vec3(.875,.685,.565)),clamp((big.x-.35)*1.3,0.,1.));s.c=mix(s.c,R,clamp(flush*.40+(.5-big.x)*.26+(1.-cav)*.30,0.,.75));s.c*=.94+.12*t.z;s.c=mix(s.c,G(vec3(.62,.36,.28)),t.w*.16);s.c=mix(s.c,G(vec3(.76,.355,.345)),lip*.85);s.c=mix(s.c,G(vec3(.55,.30,.26)),lid*.45);s.r=mix(.47+t.z*.16,.32,lip);s.coat=.10+lip*.35;s.cr=.32;s.sss=vec3(.62,.21,.13)*.36;
+  #elif defined(COLOURED)
+  // Bare skin that brings its own colours: scaly hide, wet frog skin or fish scales. tint: wet places such as the mouth.
+  vec3 k=vCol.rgb;float wet=tint;
+  #ifdef SCALE
+  vec2 u=vObj.zy*SCALE;u.y+=u.x*.10;float far=smoothstep(.55,.18,length(fwidth(u)))*(1.-bare)*smoothstep(.15,.45,abs(N.x)+.25);vec2 id=vec2(0.);float d0=9.;vec2 r0=vec2(0.);for(int i=0;i<4;i++){float col=floor(u.x)+float(i)-1.;float sh=mod(col,2.)*.5;float row=floor(u.y-sh+.5);vec2 c=vec2(col,row+sh);vec2 r=u-c;float d=length(vec2(r.x*.80-.10,r.y*1.45));if(d<.92&&r.x<d0){d0=r.x;id=c;r0=r;}}
+  float ed=length(vec2(r0.x*.80-.10,r0.y*1.45)),rim=smoothstep(.62,.90,ed),rnd=fract(sin(dot(id,vec2(12.9,78.2)))*43758.5);vec3 bump=vec3(0.,r0.y*.55,r0.x*.40-.10);s.n=normalize(mix(q,normalize(N+bump*.62),far));k*=mix(1.,(.90+.22*rnd)*(1.12-.42*rim),far);k+=vec3(.55,.42,.20)*far*(1.-rim)*.07*rnd;s.r=mix(.40,.26,far);s.coat=1.;s.cr=.10;s.sss=k*.30;
+  #elif defined(WET)
+  vec3 q2;vec4 ce=tri(tCell,P*2.1,w,N,.30,q2);s.n=normalize(q+q2*.7);k*=.90+.20*t.z;k*=1.-.14*ce.w;s.r=.30;s.coat=1.;s.cr=.11;s.sss=k*.42;
+  #else
+  vec3 q2,q3;vec4 ce=tri(tCell,P*1.55,w,N,.95,q2),cf=tri(tCell,P*4.6,w,N,.75,q3);s.n=normalize(mix(q2*1.1+q3*.6+q*.3,q,max(bare,wet*.8)));k*=(.84+.34*t.z)*mix(1.-.50*ce.w-.22*cf.w,1.,max(bare,wet));k*=.86+.30*big.x;s.r=.60;s.coat=.16;s.cr=.36;s.sss=k*.12;
+  #endif
+  k*=mix(.52,1.,cav);s.c=k;s.r=mix(s.r,.24,wet);s.coat=mix(s.coat,.95,wet);s.cr=mix(s.cr,.12,wet);s.sss=mix(s.sss,vec3(.7,.2,.15)*.3,wet*(1.-bare));
   #else
   vec3 pink=G(vec3(.86,.585,.545)),dk=G(vec3(.075,.06,.06));vec3 un=UNDER;
   #ifdef SCALP
   s.c=un;
   #else
   float md=muz(vObj)+(triBA(tOrgan,P*.9,w).x-.5)*uMr.w,mz=1.-smoothstep(.97,1.03,md),ns=0.;bare=max(bare,mz);vec3 bc=mix(pink,dk,smoothstep(.25,.8,tint));
+  #ifdef OWN
+  bc=vCol.rgb*(.86+.28*t.z);{vec3 q2;vec4 ce=tri(tCell,P*2.2,w,N,.6,q2);s.n=normalize(mix(q,q2,bare*(1.-tint)*.9));bc*=1.-.40*ce.w*(1.-tint);}
+  #endif
+
   if(mz>.01){vec3 q2;vec4 ce=tri(tCell,P*2.5,w,N,.55,q2);s.n=normalize(mix(q,q2,mz*.75));bc*=mix(1.,.80+.32*(1.-ce.w),mz);bc=mix(bc,bc*vec3(.62,.50,.50),smoothstep(.70,1.,md)*.55);ns=(1.-smoothstep(.55,1.1,length(vec2(abs(vObj.x)-uNs.x-(vObj.y-uNs.y)*.35,vObj.y-uNs.y)/uNs.zw)))*mz;float ph=(1.-smoothstep(.0,.0011,abs(vObj.x)))*smoothstep(.1,-.5,(vObj.y-uMz.y)/uMr.y)*step(uNs.x,1.)*mz;bc*=1.-max(ns*.94,ph*.6);}
   s.c=mix(coat(vObj,vE0,vE1,.5,.30)*.62,bc,smoothstep(.15,.6,bare));
   #endif

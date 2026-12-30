@@ -9,7 +9,7 @@ export const words = () => window.LAND[T.code];
 export const everybody = () => [mine(), ...others()].filter(Boolean);
 const nick = (s) => T.pass.nick(...s.name), up = (t) => t.toUpperCase().replace(/[^\p{L}\p{N}]+/gu, '<');
 // The passport as a thing to look at: cover in the colour of the animal, picture, name and the line that machines read.
-export function card(s, W = words()) { const line = `${up(W.title)}<<${up(nick(s))}`.padEnd(30, '<').slice(0, 30); return el('div', { class: 'card', style: `--c:${LOOK[s.face].bg}` }, el('span', { class: 'c-t' }, W.title), el('span', { class: 'c-face' }, pic('face', s.face)), el('strong', {}, nick(s)), el('span', { class: 'c-paw' }, icon(s.face === 'human' ? 'heart' : 'paw')), el('code', { 'aria-hidden': 'true' }, line)); }
+export function card(s, W = words()) { const line = `${up(W.title)}<<${up(nick(s))}`.padEnd(30, '<').slice(0, 30); return el('div', { class: 'card', style: `--c:${LOOK[s.face].bg}` }, el('span', { class: 'c-t' }, W.title), el('span', { class: 'c-face' }, pic('face', s.face)), el('strong', {}, nick(s)), el('span', { class: 'c-paw' }, icon(['human', 'fish'].includes(s.face) ? 'heart' : 'paw')), el('code', { 'aria-hidden': 'true' }, line)); }
 
 // enter(animal, passport, from) is called when somebody has opened a passport; without a passport for a look around.
 export function login({ enter }) {

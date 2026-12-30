@@ -1,9 +1,11 @@
 // All Ukrainian words of the site. k = simple text for a child, a = a note for grown-ups.
+import more from './more-uk.js';
+import { merge } from './merge.js';
 const low = (s) => /^Ахілл/.test(s) ? s : s[0].toLowerCase() + s.slice(1), num = (n, [a, b, c]) => n % 10 === 1 && n % 100 !== 11 ? a : n % 10 > 1 && n % 10 < 5 && (n % 100 < 10 || n % 100 > 20) ? b : c;
 const sp = {
   cat: { n: "Кішка", g: "кішки", a: "кішку", is: "Це кішка." }, dog: { n: "Собака", g: "собаки", a: "собаку", is: "Це собака." }, horse: { n: "Кінь", g: "коня", a: "коня", is: "Це кінь." }, cow: { n: "Корова", g: "корови", a: "корову", is: "Це корова." }, human: { n: "Людина", g: "людини", a: "людину", is: "Це людина." },
 };
-export default {
+const words = {
   code: 'uk', loc: 'uk-UA', sp, low,
   units: { g: 'г', kg: 'кг', kmh: 'км/год', m: 'м', deg: '°', upTo: 'до ' },
   ui: {
@@ -155,3 +157,5 @@ export default {
   },
   links: { coat: "Масть", skeleton: "Скелет", muscles: "М’язи", skull: "Череп", body: "Тіло", belly: "Живіт", brain: "Мозок", bones: "Кістки", forepaw: "Передня лапа", hindleg: "Задня лапа", legMuscles: "Її м’язи", hyoid: "Під’язикова кістка", sternum: "Грудина", heart: "Серце", gut: "Кишка", stomach: "Шлунок", carpus: "Зап’ясток", metacarpus: "П’ясток", article: "Стаття про BodyParts3D", terms: "Умови CC BY-SA 4.0", pulse: "Пульс", teeth: "Зуби", hearing: "Слух", brainWeight: "Вага мозку", speed: "Швидкість коня", bajau: "Селезінка баджо", pee: "21 секунда", wombat: "Вомбати", horseFaces: "Коні й фотографії", heartBone: "Кісточка в серці", neurons: "Нервові клітини собак", methane: "Метан від корів" },
 };
+// The newer bodies: tools/text/new-*.mjs
+export default merge(words, more);

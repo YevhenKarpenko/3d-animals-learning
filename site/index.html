@@ -9,7 +9,7 @@
 <meta property="og:type" content="website">
 <meta property="og:image" content="https://3d-animals-learning.vercel.app/img/share.jpg">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="claude:search" content="Dreh die Welt, Spin the World, Крути світ. A 3D learning site for children: animals, geography and history. The animals part, Tiere von innen (Animals Inside Out, Звірі зсередини), is a 3D anatomy atlas for children and adults in German, English and Ukrainian: cat, dog, horse, cow and human. The welcome page takes the fur off a 3D cat while you scroll and hands out an explorer passport without a password. Turn the model with a finger and take off the layers from the fur to the muscles, organs and bones. Every part of the body has interesting facts. There is a comparison with humans, voices and heartbeats, a guided tour, a quiz and an explorer passport.">
+<meta name="claude:search" content="Dreh die Welt, Spin the World, Крути світ. A 3D learning site for children: animals, geography and history. The animals part, Tiere von innen (Animals Inside Out, Звірі зсередини), is a 3D anatomy atlas for children and adults in German, English and Ukrainian: cat, dog, horse, cow, human, frog, goldfish, T. rex, penguin and, as a joke, a yeti. The welcome page takes the fur off a 3D cat while you scroll and hands out an explorer passport without a password. Turn the model with a finger and take off the layers from the fur to the muscles, organs and bones. Every part of the body has interesting facts. There is a comparison with humans, voices and heartbeats, a guided tour, a quiz and an explorer passport.">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#2fbfb7">
 <link rel="icon" href="img/face-cat.webp">
@@ -77,7 +77,7 @@
   if (!words[code]) { code = 'en'; var list = navigator.languages || [navigator.language || 'en']; for (var i = 0; i < list.length; i++) { var c = list[i].slice(0, 2).toLowerCase(); if (words[c]) { code = c; break; } } }
   var w = words[code]; document.documentElement.lang = code; document.querySelector('.cur-brand').textContent = w[0]; document.getElementById('cur-text').textContent = w[1]; document.getElementById('cur-again').textContent = w[3]; window.LATER = w[2];
   // The welcome page opens for everybody who did not come with a link to an animal or a passport.
-  if (!/^#(cat|dog|horse|cow|human|pass=)/.test(location.hash)) {
+  if (!/^#(cat|dog|horse|cow|human|frog|fish|trex|penguin|yeti|pass=)/.test(location.hash)) {
     var L = window.LAND[code], land = document.getElementById('land'), all = land.querySelectorAll('[data-l]'); document.body.setAttribute('data-land', ''); land.hidden = false; document.title = L.brand;
     for (var k = 0; k < all.length; k++) all[k].textContent = L[all[k].getAttribute('data-l')];
     document.getElementById('l-first').src = 'img/cut-cat-0.webp'; document.getElementById('l-globe').src = 'img/planet.webp'; document.getElementById('l-lang').textContent = code === 'uk' ? 'UA' : code.toUpperCase(); land.onclick = function (e) { window.EARLY = e.target.closest('button'); };

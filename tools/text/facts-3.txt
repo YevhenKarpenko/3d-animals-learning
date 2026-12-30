@@ -143,10 +143,11 @@ u Усередині ворушаться крихітні війки. Вони,
 e Tiny hairs move inside them. Like an escalator, they carry dust up and out.
 d Innen bewegen sich winzige Härchen. Wie eine Rolltreppe tragen sie den Staub nach oben.
 # trachea
-all
+cat,dog,horse,cow,human,yeti
 u Кільця трахеї не замкнені, вони схожі на літеру С. Ззаду залишається місце, щоб проходила їжа стравоходом.
 e The rings of the windpipe are not closed. They look like the letter C and leave room for food passing behind.
 d Die Ringe der Luftröhre sind nicht geschlossen, sie sehen aus wie ein C. So ist dahinter Platz für das Essen.
+all
 u Помацай горло спереду: ці тверді кільця можна намацати пальцем.
 e Gently touch the front of your throat. You can feel these firm rings with your finger.
 d Fühl vorsichtig vorn an deinem Hals: Diese festen Ringe kannst du ertasten.
@@ -241,10 +242,11 @@ dog
 u Собаці не можна шоколад! Його печінка розкладає шоколад дуже повільно, і той стає отрутою.
 e Never give a dog chocolate! Its liver breaks it down so slowly that it becomes poison.
 d Gib einem Hund nie Schokolade! Seine Leber baut sie so langsam ab, dass sie zu Gift wird.
-all
+cat,dog,horse,cow,human,yeti
 u Печінка завжди тепла: вона одна з головних пічок тіла.
 e The liver is always warm. It is one of the body's main heaters.
 d Die Leber ist immer warm. Sie ist einer der wichtigsten Öfen des Körpers.
+all
 u У великих тварин печінка величезна: у корови вона важить кілька кілограмів.
 e Big animals have huge livers. A cow's weighs several kilograms.
 d Große Tiere haben eine riesige Leber. Bei der Kuh wiegt sie mehrere Kilogramm.
@@ -367,7 +369,7 @@ cow
 u Кожна нирка корови зібрана приблизно з двадцяти часточок.
 e Each of a cow's kidneys is made of about twenty little lobes.
 d Jede Niere der Kuh besteht aus etwa zwanzig Läppchen.
-all
+cat,dog,horse,cow,human,yeti
 u Нирки притиснуті до спини й ховаються під останніми ребрами.
 e The kidneys lie against the back, tucked under the last ribs.
 d Die Nieren liegen am Rücken und verstecken sich unter den letzten Rippen.

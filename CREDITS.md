@@ -1,6 +1,6 @@
 # Credits and licences
 
-The models were simplified, coloured and given fur for this site. You may reuse the changed animal models under their licences, CC BY-SA 4.0. Some of the dog bones and the horse's coat are for non-commercial use only, so this site must not be sold.
+The models were simplified, coloured and given fur for this site. You may reuse the changed models of the first four animals under their licences, CC BY-SA 4.0. Some of the dog bones, the horse's coat, the frog and the penguin's body are for non-commercial use only, so this site must not be sold.
 
 ## Human
 
@@ -73,13 +73,43 @@ Skeleton of a young cow: Archeologiemuseum Huis van Hilde (CC BY-SA 4.0). Wrist:
 - [Heart](https://sketchfab.com/3d-models/whole-cow-heart-fixed-c49f873ba4be4193b880bdf624957dc4)
 - [Coat](https://sketchfab.com/3d-models/dfa314a5b6bb4ec6b3fdbdc2ab59cbad)
 
+## Frog
+
+Body: laurapenwell. Skeleton: nzfauna, New Zealand. Both CC BY-NC 4.0, for non-commercial sites only. Muscles and organs were made for this site.
+
+- [Body, "Australian Tree Frog"](https://sketchfab.com/3d-models/bb554ccf931041629f710d4fed6edcce)
+- [Skeleton, "Invasive danger: A foreign frog"](https://sketchfab.com/3d-models/22c768627a8543a386980094a63ec0e6)
+
+## Goldfish
+
+Body: Jean-Christophe Sekinger, CC BY 4.0. Bones, muscles and organs were made for this site.
+
+- [Body, "Goldfish"](https://sketchfab.com/3d-models/071e439aee854058946e537949bf665e)
+
+## T. rex
+
+Skeleton: Rigsters. Body: ktkrisz10. All CC BY 4.0. Colours, muscles and organs were made for this site.
+
+- [Skeleton, "Tyrannosaurus Rex skeleton"](https://sketchfab.com/3d-models/77e21c4e5d65468bbe11780ae0557b95)
+- [Body, "T-rex"](https://sketchfab.com/3d-models/548d4b5f286f45c3a0b5dcc8d0b469f8)
+
+## Penguin
+
+Body: Marcel Porsiel, CC BY-NC 4.0, for non-commercial sites only. Bones, muscles and organs were made for this site.
+
+- [Body, "emperor penguin"](https://sketchfab.com/3d-models/310f1d21cf534fd0bcf073aa9b08a740)
+
+## Yeti
+
+A joke. Bones, muscles and some organs come from the human model, with the sources named above. The rest was made up for this site.
+
 ## The Earth
 
 The pictures from space are by NASA: Blue Marble (shaded relief and bathymetry) for the day and VIIRS City Lights 2012 for the night, from [NASA GIBS](https://earthdata.nasa.gov/gibs). The clouds are drawn.
 
 ## Sounds
 
-The recordings were shortened and levelled.
+The recordings were shortened and levelled. The sounds of the goldfish, T. rex, penguin and yeti were made on a computer (`tools/voices.mjs`).
 
 - meow: [Kinoton](https://freesound.org/people/Kinoton/sounds/584895), CC0
 - purr: [blukotek](https://freesound.org/people/blukotek/sounds/326296), CC0
@@ -89,6 +119,7 @@ The recordings were shortened and levelled.
 - snort: [ERH](https://freesound.org/people/ERH/sounds/32043), CC BY 4.0
 - moo: [JarredGibb](https://freesound.org/people/JarredGibb/sounds/233134), CC0
 - moo2: [JarredGibb](https://freesound.org/people/JarredGibb/sounds/233129), CC0
+- croak: [MichaeltheFox8621](https://commons.wikimedia.org/wiki/File:Single_Frog_Croak.oga), CC BY-SA 4.0
 - heart: [Benboncan](https://freesound.org/people/Benboncan/sounds/108207), CC BY 4.0
 
 ## Numbers
@@ -98,6 +129,8 @@ Checked against open sources: MSD Veterinary Manual, the Heffners' work on heari
 - [Pulse](https://www.msdvetmanual.com/multimedia/table/resting-heart-rates)
 - [Teeth](https://www.msdvetmanual.com/multimedia/table/dental-formulas-of-various-animal-species)
 - [Hearing](https://www.lsu.edu/deafness/HearingRange.html)
+- [Penguin hearing](https://pmc.ncbi.nlm.nih.gov/articles/PMC223504), measured in the African penguin
+- [Penguin dive](https://guinnessworldrecords.com/world-records/deepest-dive-by-a-bird)
 - [Brain weight](https://staff.washington.edu/chudler/brainsize.html)
 - [Horse speed](https://guinnessworldrecords.com/world-records/fastest-speed-for-a-race-horse)
 

@@ -72,6 +72,7 @@ all
 u Емаль зубів — найтвердіша речовина в тілі. Вона твердіша за кістки.
 e Tooth enamel is the hardest thing in the body. It is harder than bone.
 d Zahnschmelz ist das härteste Material im Körper. Er ist härter als Knochen.
+cat,dog,horse,cow,human,yeti
 u Акула змінює за життя тисячі зубів. А ми й наші звірі — лише один раз.
 e A shark goes through thousands of teeth in its life. We and our animals change them only once.
 d Ein Hai wechselt in seinem Leben Tausende Zähne. Wir und unsere Tiere nur ein einziges Mal.
