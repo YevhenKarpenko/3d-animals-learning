@@ -3,10 +3,11 @@
 import { $, audio, calm, el, icon, pic, tone } from './ui.js';
 import { LANGS, ORDER, SP, T, info } from './data.js';
 import { LOOK } from './look.js';
-import { CODES, remember, speakIn } from './lang.js';
+import { speakIn } from './lang.js';
 import { begin } from './stats.js';
 import { mine } from './book.js';
 import { card, everybody, login, words } from './login.js';
+import { closeLangs, hub, tongues, trio } from './hub.js';
 
 const L = $('#land'), rest = $('#l-rest'), fx = $('#l-fx'), body = document.body, under = ['#stage', '#top', '#panel', '#tabs', '#pins', '#whos'].map(q => $(q)), wait = (t) => new Promise(r => setTimeout(r, t));
 const clamp = (x, a = 0, b = 1) => Math.min(b, Math.max(a, x)), mix = (a, b, t) => a + (b - a) * t, smooth = (a, b, x) => { const t = clamp((x - a) / (b - a)); return t * t * (3 - 2 * t); };
@@ -39,14 +40,17 @@ addEventListener('pointerup', (e) => { const h = hold; hold = null; if (h && lan
 
 // ----- going in -----
 async function enter(sp, who, from, push = true) {
-  // Somebody else takes over while the site is already open.
+  // Somebody else takes over while the atlas is already open.
   if (!land.on) { A.pass.reload(who); A.go('look', { sp }); return; } land.on = false; land.first = sp; quiet(); hush(); fx.replaceChildren(); purr?.stop(); purr = null; closeLangs(); body.removeAttribute('data-land'); body.removeAttribute('data-live'); for (const e of under) e.inert = false; L.classList.add('bye'); setTimeout(() => { L.hidden = true; L.classList.remove('bye'); }, calm.matches ? 0 : 620); leave();
   if (A?.stage) A.stage.rest = false; start(); for (let n = 0; !(window.app?.stage && window.app.pass) && n < 1200; n++) await wait(50); A = window.app; if (!A?.stage) return; const v = A.views[0]; if (v) v.spin = true; if (A.actors[0]) A.actors[0].lookAt = null; A.pass.reload(who); await A.enter(sp, from, push);
 }
-land.login = login({ enter });
-const first = (from) => { const m = mine(); if (m) enter(m.face, m, from); else land.login(); };
+// After the passport comes the choice of the subject; whoever has already picked an animal goes straight to it.
+let straight = false; const H3 = hub({ go: (sp, who) => enter(sp, who), inside: () => !land.on, login: () => { straight = false; land.login(); }, relabel: () => { land.relabel(); H3.relabel(); } });
+land.login = login({ enter: (sp, who, from) => { if (straight || !land.on && !H3.view) { straight = false; return enter(sp, who, from); } if (!land.on) A.pass.reload(who); H3.open({ sp, who }); } });
+land.wake = () => { if (land.on) scrolled(); };
+const first = (from) => { const m = mine(); straight = false; if (m) H3.open({ sp: m.face, who: m }); else land.login(); };
 // The back button of the browser leads out again, the forward button in.
-addEventListener('popstate', async () => { const sp = location.hash.match(/^#(cat|dog|horse|cow|human)\b/)?.[1]; if (land.on && sp) return enter(sp, mine(), null, false); if (land.on || location.hash.length > 1) return; for (const d of document.querySelectorAll('dialog[open]')) d.close(); land.on = true; live = false; L.hidden = false; body.setAttribute('data-land', ''); for (const e of under) e.inert = true; land.relabel(); L.scrollTop = 0; off = 0; if (!A?.stage) return; A.pass.light(); A.layer = 0; if (await A.go('look', { sp: 'cat' }) !== false) land.live(); });
+addEventListener('popstate', async () => { const sp = location.hash.match(/^#(cat|dog|horse|cow|human)\b/)?.[1]; if (land.on && sp) return enter(sp, mine(), null, false); if (land.on || location.hash.length > 1) return; land.on = true; for (const d of document.querySelectorAll('dialog[open]')) d.close(); live = false; L.hidden = false; body.setAttribute('data-land', ''); for (const e of under) e.inert = true; land.relabel(); L.scrollTop = 0; off = 0; if (!A?.stage) return; A.pass.light(); A.layer = 0; if (await A.go('look', { sp: 'cat' }) !== false) land.live(); });
 
 // ----- the page -----
 const btn = (cls, t, f, ...x) => el('button', { class: 'pill ' + cls, onclick: (e) => f(e.currentTarget) }, ...x, t);
@@ -60,7 +64,7 @@ function ray(s, W, i) { const hum = s === 'human', size = hum ? [700, 860] : [84
 function glass(t) { look = seen.size ? requestAnimationFrame(glass) : 0; for (const r of rays) { if (!seen.has(r.box)) continue; const w = r.w ||= r.box.clientWidth, h = r.h ||= r.box.clientHeight, d = r.d ||= r.lens.offsetWidth, s = calm.matches ? 0 : t / 1000 + r.i * 1.7, held = t < r.held, gx = held ? r.gx : w * (.5 + Math.sin(s * .62) * (r.hum ? .10 : .30)), gy = held ? r.gy : h * (r.hum ? .48 + Math.cos(s * .43) * .25 : .45 + Math.cos(s * .85) * .07), k = r.x == null ? 1 : held ? .35 : .06; r.x = mix(r.x ?? gx, gx, k); r.y = mix(r.y ?? gy, gy, k); const x = r.x - d / 2, y = r.y - d / 2; r.lens.style.transform = `translate(${x.toFixed(1)}px,${y.toFixed(1)}px)`; r.inner.style.transform = `translate(${(-x).toFixed(1)}px,${(-y).toFixed(1)}px)`; } }
 const eye = new IntersectionObserver((l) => { for (const e of l) { if (e.isIntersecting) seen.add(e.target); else seen.delete(e.target); } if (seen.size && !look) look = requestAnimationFrame(glass); }, { root: L });
 // Straight to an animal: with the open passport, or by way of the passport window.
-const into = (s, from) => { const m = mine(); if (m) enter(s, m, from); else land.login('fresh', s); };
+const into = (s, from) => { const m = mine(); if (m) enter(s, m, from); else { straight = true; land.login('fresh', s); } };
 
 let last = '';
 function quiz(W) { const box = el('div', { class: 'q-box' }), ask = () => { const all = [...ORDER].sort(() => Math.random() - .5), good = all.find(s => s !== last); last = good; const three = [good, ...all.filter(s => s !== good).slice(0, 2)].sort(() => Math.random() - .5), say = el('p', { class: 'q-say', role: 'status' });
@@ -70,6 +74,7 @@ function build() { const W = words(), P = [['dog', 5, 2], ['cow', 2, 4], ['cat',
   rest.replaceChildren(...W.steps.map(step),
     el('section', { class: 'l-band l-rays' }, el('div', { class: 'l-head' }, el('h2', {}, W.rayH), el('p', {}, W.rayP)), el('div', { class: 'rays' }, ['dog', 'horse', 'cow', 'human'].map((s, i) => ray(s, W, i)))),
     el('section', { class: 'l-band l-quiz' }, el('h2', {}, W.quizH), quiz(W)),
+    el('section', { class: 'l-band l-more' }, el('h2', {}, W.hub.landH), el('p', {}, W.hub.landP), trio((k, b) => (k === 'animals' ? first(b) : H3.pick(k, b)))),
     el('section', { class: 'l-band l-pass' }, el('div', { class: 'fan', 'aria-hidden': 'true' }, P.map(([face, a, b]) => card({ face, name: [a, b] }))), el('div', { class: 'l-say' }, el('h2', {}, W.passH), el('p', {}, W.passP), btn('sun big', mine() ? W.start : W.passGo, () => first()))),
     el('section', { class: 'l-band l-ad' }, el('h2', {}, W.adH), el('ul', {}, W.ad.map(t => el('li', {}, icon('check'), el('span', {}, t)))), btn('soft', W.about, async (b) => { b.disabled = true; start(); for (let n = 0; !window.app?.about && n < 400; n++) await wait(50); b.disabled = false; window.app?.about?.(); }, icon('info'))),
     el('section', { class: 'l-full l-end' }, el('h2', {}, W.endH), el('div', { class: 'l-gap' }, el('img', { class: 'cut', alt: '', loading: 'lazy', width: 1000, height: 800, src: 'img/cut-cat-0.webp' })), el('div', { class: 'l-five' }, ORDER.map(s => el('button', { style: `--c:${LOOK[s].bg}`, onclick: (e) => into(s, e.currentTarget) }, pic('face', s), el('span', {}, SP[s].n))))));
@@ -77,17 +82,14 @@ function build() { const W = words(), P = [['dog', 5, 2], ['cow', 2, 4], ['cat',
 land.relabel = () => { const W = words(), m = mine(), y = L.scrollTop / H; quiet(); for (const e of L.querySelectorAll('[data-l]')) e.textContent = W[e.dataset.l]; document.title = W.brand; $('#l-lang').textContent = T.code === 'uk' ? 'UA' : T.code.toUpperCase(); $('#l-lang').setAttribute('aria-label', `${W.lang}: ${LANGS[T.code]}`);
   const g = $('#l-go'), i = $('#l-in'); g.replaceChildren(...(m ? [pic('face', m.face), el('span', {}, W.on(T.pass.nick(...m.name)))] : [el('span', {}, W.go)])); i.replaceChildren(...(m ? [pic('face', m.face)] : []), el('span', {}, W.start)); $('#l-have').textContent = everybody().length ? W.else : W.have; $('.l-hint').replaceChildren(el('span', {}, W.hint), icon('down')); if (land.on) build(); measure(); L.scrollTop = y * H; };
 
-// ----- languages -----
-let menu = null; const lb = $('#l-lang'), closeLangs = () => { menu?.remove(); menu = null; lb.setAttribute('aria-expanded', false); };
-lb.onclick = () => { if (menu) return closeLangs(); const r = lb.getBoundingClientRect(); menu = el('div', { class: 'langs', role: 'group', 'aria-label': words().lang, style: `top:${Math.round(r.bottom + 8)}px;right:${Math.round(innerWidth - r.right)}px` }, CODES.map(c => el('button', { lang: c, 'aria-current': c === T.code, onclick: async () => { closeLangs(); lb.focus(); if (c === T.code) return; if (window.app?.pass) return window.app.tongue(c); try { await speakIn(c); } catch (e) { console.error(e); return; } remember(c); land.relabel(); } }, LANGS[c]))); body.append(menu); lb.setAttribute('aria-expanded', true); menu.querySelector('[aria-current=true]').focus({ preventScroll: true }); };
-addEventListener('pointerdown', (e) => { if (menu && !menu.contains(e.target) && !e.target.closest?.('#l-lang')) closeLangs(); }, true); addEventListener('keydown', (e) => { if (e.key === 'Escape') closeLangs(); });
+$('#l-lang').onclick = (e) => tongues(e.currentTarget, () => land.relabel()); addEventListener('keydown', (e) => { if (e.key === 'Escape') closeLangs(); });
 
 // ----- start -----
 (async () => {
   for (const e of under) e.inert = true; const code = document.documentElement.lang; try { await speakIn(code); } catch (e) { console.error(e); return; }
-  begin(code); L.onclick = null; $('#l-go').onclick = (e) => first(e.currentTarget); $('#l-in').onclick = (e) => first(e.currentTarget); $('#l-have').onclick = () => land.login(everybody().length ? 'who' : 'move'); $('#l-logo').onclick = () => L.scrollTo({ top: 0, behavior: calm.matches ? 'auto' : 'smooth' });
+  begin(code); L.onclick = null; $('#l-go').onclick = (e) => first(e.currentTarget); $('#l-in').onclick = (e) => first(e.currentTarget); $('#l-have').onclick = () => { straight = false; land.login(everybody().length ? 'who' : 'move'); }; $('#l-logo').onclick = () => L.scrollTo({ top: 0, behavior: calm.matches ? 'auto' : 'smooth' });
   land.relabel(); L.addEventListener('scroll', scrolled, { passive: true }); const again = () => { for (const r of rays) r.w = r.h = r.d = 0; measure(); }; new ResizeObserver(again).observe(L); document.fonts?.ready.then(again); document.fonts?.addEventListener?.('loadingdone', again);
-  const early = window.EARLY; if (early?.id) early.click();
+  const early = window.EARLY; if (!H3.sync() && early?.id) early.click();
   // The model is about as heavy as a short video: whoever saves data only gets the pictures until they go in.
   const net = navigator.connection; if (net?.saveData || /2g/.test(net?.effectiveType || '')) return; if (document.readyState !== 'complete') await new Promise(r => addEventListener('load', r, { once: true })); await wait(250); if (land.on) start();
 })();

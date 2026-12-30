@@ -1,0 +1,6 @@
+// Still pictures of the Earth and the time machine for the welcome page and for browsers without 3D. SITE=http://127.0.0.1:8801 node world-pics.mjs
+import fs from 'node:fs'; import { spawn } from 'node:child_process'; import path from 'node:path';
+const S = process.env.SCRATCH || '/tmp', U = process.env.SITE || 'http://127.0.0.1:8801', j = `${S}/world-pics.json`;
+const shot = (k) => `(async()=>{const w=W.w.${k},o=W.w.${k === 'geo' ? 'hist' : 'geo'};o.show=false;o.a=0;w.show=true;w.a=1;w.box={x:0,y:0,s:640};w.slow=0;W.frame(0);const f=await new Promise(r=>W.c.toBlob(r,'image/webp',.8)),u=new Uint8Array(await f.arrayBuffer());let s='';for(const q of u)s+=String.fromCharCode(q);return btoa(s)})()`;
+fs.writeFileSync(j, JSON.stringify({ url: `${U}/index.html`, w: 700, h: 700, dpr: 1, mobile: false, limit: 40, steps: [{ eval: `(async()=>{const m=await import('./js/worlds.js'),c=document.createElement('canvas');c.style.cssText='position:fixed;left:0;top:0;width:640px;height:640px';document.body.append(c);window.W=new m.Worlds(c);W.frame(0);return 'ready'})()` }, { eval: shot('geo'), save: path.resolve('../site/img/world-geo.webp') }, { eval: shot('hist'), save: path.resolve('../site/img/world-hist.webp') }] }));
+spawn('node', ['shot.mjs', j], { stdio: 'inherit' }).on('close', () => fs.rmSync(j));
