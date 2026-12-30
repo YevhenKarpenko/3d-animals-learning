@@ -73,6 +73,10 @@ Skeleton of a young cow: Archeologiemuseum Huis van Hilde (CC BY-SA 4.0). Wrist:
 - [Heart](https://sketchfab.com/3d-models/whole-cow-heart-fixed-c49f873ba4be4193b880bdf624957dc4)
 - [Coat](https://sketchfab.com/3d-models/dfa314a5b6bb4ec6b3fdbdc2ab59cbad)
 
+## The Earth
+
+The pictures from space are by NASA: Blue Marble (shaded relief and bathymetry) for the day and VIIRS City Lights 2012 for the night, from [NASA GIBS](https://earthdata.nasa.gov/gibs). The clouds are drawn.
+
 ## Sounds
 
 The recordings were shortened and levelled.

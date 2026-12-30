@@ -2,14 +2,14 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<title>Tiere von innen</title>
-<meta name="description" content="Katze, Hund, Pferd, Kuh und Mensch in 3D: Fell, Muskeln, Organe und Knochen. Kostenlos, ohne Konto. Auf Deutsch, Englisch und Ukrainisch.">
-<meta property="og:title" content="Tiere von innen · Animals Inside Out · Звірі зсередини">
-<meta property="og:description" content="Was steckt unter dem Fell? What’s under the fur? Що ховається під шерстю?">
+<title>Dreh die Welt</title>
+<meta name="description" content="Tiere, Erde und Geschichte in 3D: Schau unter das Fell, dreh die Erde und flieg durch die Zeit. Kostenlos, ohne Konto. Auf Deutsch, Englisch und Ukrainisch.">
+<meta property="og:title" content="Dreh die Welt · Spin the World · Крути світ">
+<meta property="og:description" content="Tiere, Erde und Geschichte in 3D. Animals, Earth and history in 3D. Тварини, Земля та історія в 3D.">
 <meta property="og:type" content="website">
 <meta property="og:image" content="https://3d-animals-learning.vercel.app/img/share.jpg">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="claude:search" content="Tiere von innen, Animals Inside Out, Звірі зсередини. A 3D anatomy atlas for children and adults in German, English and Ukrainian: cat, dog, horse, cow and human. The welcome page takes the fur off a 3D cat while you scroll and hands out an explorer passport without a password. Turn the model with a finger and take off the layers from the fur to the muscles, organs and bones. Every part of the body has interesting facts. There is a comparison with humans, voices and heartbeats, a guided tour, a quiz and an explorer passport.">
+<meta name="claude:search" content="Dreh die Welt, Spin the World, Крути світ. A 3D learning site for children: animals, geography and history. The animals part, Tiere von innen (Animals Inside Out, Звірі зсередини), is a 3D anatomy atlas for children and adults in German, English and Ukrainian: cat, dog, horse, cow and human. The welcome page takes the fur off a 3D cat while you scroll and hands out an explorer passport without a password. Turn the model with a finger and take off the layers from the fur to the muscles, organs and bones. Every part of the body has interesting facts. There is a comparison with humans, voices and heartbeats, a guided tour, a quiz and an explorer passport.">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#2fbfb7">
 <link rel="icon" href="img/face-cat.webp">
@@ -24,11 +24,13 @@
   <header class="l-bar"><button id="l-logo" class="l-logo" type="button"><img src="img/face-cat.webp" alt="" width="36" height="36"><span data-l="brand"></span></button><button id="l-lang" class="round" type="button" aria-expanded="false"></button><button id="l-in" class="pill sun" type="button"><span data-l="start"></span></button></header>
   <section class="l-full l-hero">
     <div class="l-text"><h1 data-l="h"></h1><p data-l="p"></p></div>
-    <div class="l-gap"><img class="cut" id="l-first" alt="" width="1000" height="800"></div>
+    <div class="l-gap"><img class="cut" id="l-first" alt="" width="1000" height="800"><img class="globe" id="l-globe" alt="" width="1100" height="1100"></div>
     <div class="l-cta"><button id="l-go" class="pill sun big" type="button"><span data-l="go"></span></button><button id="l-have" class="pill clear" type="button"><span data-l="have"></span></button><p class="l-hint"><span data-l="hint"></span></p></div>
   </section>
   <div id="l-rest"></div>
 </div>
+<div id="l-sky" aria-hidden="true"><i></i></div>
+<div id="l-3d" aria-hidden="true"></div>
 <div id="l-fx" aria-hidden="true"></div>
 <canvas id="stage" tabindex="0" role="img"></canvas>
 <div id="air" aria-hidden="true"></div>
@@ -78,7 +80,7 @@
   if (!/^#(cat|dog|horse|cow|human|pass=)/.test(location.hash)) {
     var L = window.LAND[code], land = document.getElementById('land'), all = land.querySelectorAll('[data-l]'); document.body.setAttribute('data-land', ''); land.hidden = false; document.title = L.brand;
     for (var k = 0; k < all.length; k++) all[k].textContent = L[all[k].getAttribute('data-l')];
-    document.getElementById('l-first').src = 'img/cut-cat-0.webp'; document.getElementById('l-lang').textContent = code === 'uk' ? 'UA' : code.toUpperCase(); land.onclick = function (e) { window.EARLY = e.target.closest('button'); };
+    document.getElementById('l-first').src = 'img/cut-cat-0.webp'; document.getElementById('l-globe').src = 'img/planet.webp'; document.getElementById('l-lang').textContent = code === 'uk' ? 'UA' : code.toUpperCase(); land.onclick = function (e) { window.EARLY = e.target.closest('button'); };
   }
 })();
 </script>

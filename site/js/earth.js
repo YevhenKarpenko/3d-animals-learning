@@ -1,4 +1,4 @@
-// The outlines of the land, drawn by hand for a toy globe: [longitude, latitude]. Good enough to recognise, not for navigation.
+// Rough outlines of the continents: [longitude, latitude]. They only give the names; what is land and what is water comes from the map itself.
 const P = (s) => s.trim().split(/\s+/).map(q => q.split(',').map(Number));
 export const LAND = [
   ['africa', P('-6,35 0,36 10,37 11,33 20,31 25,32 32,31 34,27 37,21 39,15 43,12 51,12 48,5 42,-2 39,-7 41,-15 35,-20 35,-24 32,-27 28,-33 20,-35 18,-32 14,-22 12,-16 13,-9 9,-1 9,4 4,6 -4,5 -8,4 -13,8 -17,13 -17,21 -13,28 -9,32')],
@@ -20,4 +20,5 @@ const inside = (l, x, y) => { let c = false; for (let i = 0, j = l.length - 1; i
 export const landAt = (lon, lat) => LAND.find(([, l]) => inside(l, lon, lat))?.[0] || null;
 // Which ocean lies here. The borders follow Cape Horn, Cape Agulhas and Tasmania; small seas count to the ocean next to them.
 export function oceanAt(lon, lat) { if (lat < -60) return 'southern'; if (lat > 30 && lat < 47.5) { if (lon > 46 && lon < 56) return 'caspian'; if (lon > 27.4 && lon < 43 && lat > 40.4) return 'black'; if (lon > -5.4 && lon < 37 && lat < 46) return 'med'; } if (lat > 68) return 'arctic'; if (lat < 0) return lon > -68 && lon < 20 ? 'atlantic' : lon >= 20 && lon < (lat < -20 ? 147 : 118) ? 'indian' : 'pacific'; if (lat < 31 && lon > 32 && lon < 99) return 'indian'; if (lon > 99 || lon < -100) return 'pacific'; if (lat < 17 && lon < -84 + (17 - lat) * .9) return 'pacific'; return 'atlantic'; }
-export const placeAt = (lon, lat) => landAt(lon, lat) || oceanAt(lon, lat);
+// Water or land is known from the map; the outline that lies nearest gives land its name. wet(lon, lat) asks the map.
+export function nameAt(lon, lat, wet) { const here = landAt(lon, lat), k = 1 / Math.max(.2, Math.cos(lat * Math.PI / 180)), round = (r) => Array.from({ length: 12 }, (_, i) => landAt(lon + Math.cos(i * Math.PI / 6) * r * k, lat + Math.sin(i * Math.PI / 6) * r)); const lake = here && round(3).every(Boolean); if (here === 'antarctica' || here === 'greenland') return here; if (wet(lon, lat) && !lake) return oceanAt(lon, lat); if (here) return here; for (const r of [1, 2, 3, 4.5, 6]) { const n = round(r).find(Boolean); if (n) return n; } return oceanAt(lon, lat); }

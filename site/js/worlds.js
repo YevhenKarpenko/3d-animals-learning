@@ -1,7 +1,7 @@
-// The 3D things behind "geography" and "history": a toy Earth and a time machine with five eras. Everything is built here, nothing is downloaded.
-// Each world is drawn into a square of the screen; moving the square lets it fly out of its circle.
+// The 3D things behind "geography" and "history": the Earth and a time machine with five eras. The eras are built here.
+// The pictures of the Earth are NASA's. Each world is drawn into a square of the screen; moving the square lets it fly out of its circle.
 import * as THREE from 'three';
-import { LAND, landAt, placeAt } from './earth.js';
+import { landAt, nameAt } from './earth.js';
 import { calm } from './ui.js';
 
 const { Vector3: V, Group } = THREE, TAU = Math.PI * 2, clamp = (x, a, b) => Math.min(b, Math.max(a, x));
@@ -12,33 +12,37 @@ const at = (lon, lat, r = 1) => { const a = lon * Math.PI / 180, b = lat * Math.
 const stand = (o, lon, lat, r) => { o.position.copy(at(lon, lat, r)); o.quaternion.setFromUnitVectors(new V(0, 1, 0), o.position.clone().normalize()); return o; };
 function lights(s) { s.add(new THREE.HemisphereLight('#ffffff', '#b9a4c9', 1.75)); const l = new THREE.DirectionalLight('#fff4dd', 2.7); l.position.set(-2.2, 3.4, 3); s.add(l); return l; }
 
-// ----- the Earth -----
-const DESERT = [[10, 23, 30, 9], [47, 23, 11, 8], [132, -25, 13, 6], [98, 42, 14, 5], [22, -23, 6, 5], [-70, -24, 3, 6], [-113, 34, 7, 5]], JUNGLE = [[-62, -4, 14, 9], [22, 0, 11, 6], [108, 2, 20, 9], [142, -5, 9, 5]];
-const hit = (l, x, y) => l.some(([a, b, c, d]) => ((x - a) / c) ** 2 + ((y - b) / d) ** 2 < 1);
-const PEAKS = [[-72, -33], [-70, -24], [-69, -15], [-77, -8], [-78, -1], [-75, 5], [-107, 39], [-113, 46], [-119, 52], [-126, 58], [-150, 63], [8, 46], [12, 47], [44, 42.5], [74, 36], [80, 31], [87, 28.5], [93, 30], [86, 43], [59, 58], [37, -3], [38, 9], [148, -36], [170, -44], [-5, 32]];
-const TREES = [[-64, -3], [-60, -8], [-55, -4], [-68, -7], [-52, -12], [18, 1], [24, -2], [28, 2], [13, 3], [102, 0], [114, 1], [141, -5], [-80, 49], [-95, 53], [-110, 57], [-75, 50], [-85, 36], [20, 62], [35, 60], [50, 60], [70, 61], [85, 60], [100, 61], [115, 60], [125, 56], [10, 51], [25, 53], [108, 26], [78, 22], [30, -12], [-48, -20], [145, -20]];
-function earth() {
-  const g = new Group(), W = 2048, H = 1024, X = (lon) => (lon + 180) / 360 * W, Y = (lat) => (90 - lat) / 180 * H;
-  const sheet = () => { const c = document.createElement('canvas'); c.width = W; c.height = H; return [c, c.getContext('2d', { willReadFrequently: true })]; };
-  const path = (c, l) => { const q = l.map(([a, b]) => [X(a), Y(b)]), n = q.length, mid = (i) => [(q[i % n][0] + q[(i + 1) % n][0]) / 2, (q[i % n][1] + q[(i + 1) % n][1]) / 2]; c.beginPath(); c.moveTo(...mid(n - 1)); for (let i = 0; i < n; i++) c.quadraticCurveTo(...q[i], ...mid(i)); c.closePath(); };
-  const [mask, m] = sheet(), [skin, c] = sheet(); m.fillStyle = '#000'; m.fillRect(0, 0, W, H); m.fillStyle = m.strokeStyle = '#fff'; m.lineWidth = 7; m.lineJoin = 'round'; for (const [k, l] of LAND) { if (k === 'antarctica') { m.beginPath(); l.forEach(([a, b], i) => m[i ? 'lineTo' : 'moveTo'](X(a), Y(b))); } else path(m, l); m.fill(); m.stroke(); }
-  // Paint: sea with a light shore, then the land with deserts, forests and snow.
-  c.fillStyle = '#2a7fe8'; c.fillRect(0, 0, W, H); const [shore, s] = sheet(); c.lineJoin = s.lineJoin = 'round'; c.strokeStyle = '#7cc6ff2e'; for (const w of [54, 44, 34, 25, 17]) { c.lineWidth = w; for (const [, l] of LAND) { path(c, l); c.stroke(); } } s.fillStyle = s.strokeStyle = '#58c063'; s.lineWidth = 8; for (const [, l] of LAND) { path(s, l); s.fill(); s.stroke(); }
-  s.globalCompositeOperation = 'source-atop'; const spot = (l, col) => { for (const [a, b, w, h] of l) { const r = s.createRadialGradient(0, 0, .25, 0, 0, 1.15); r.addColorStop(0, col); r.addColorStop(1, col + '00'); s.save(); s.translate(X(a), Y(b)); s.scale(w / 360 * W, h / 180 * H); s.fillStyle = r; s.fillRect(-1.2, -1.2, 2.4, 2.4); s.restore(); } };
-  spot(DESERT, '#f6cf73'); spot(JUNGLE, '#2f9d52'); s.fillStyle = '#fff'; s.fillRect(0, Y(-60), W, H); path(s, LAND.find(l => l[0] === 'greenland')[1]); s.fill(); const n = s.createLinearGradient(0, Y(80), 0, Y(66)); n.addColorStop(0, '#fff'); n.addColorStop(1, '#ffffff00'); s.fillStyle = n; s.fillRect(0, 0, W, Y(66)); c.drawImage(shore, 0, 0);
-  const ice = c.createLinearGradient(0, 0, 0, Y(80)); ice.addColorStop(.6, '#fff'); ice.addColorStop(1, '#ffffff00'); c.fillStyle = ice; c.fillRect(0, 0, W, Y(80));
-  const bits = m.getImageData(0, 0, W, H).data, high = (u, v) => { let t = 0; for (let y = -2; y <= 2; y++) for (let x = -2; x <= 2; x++) t += bits[(clamp(Math.round(v * H) + y * 2, 0, H - 1) * W + ((Math.round(u * W) + x * 2 + W) % W)) * 4]; return t / 6375; };
-  const geo = new THREE.SphereGeometry(1, 288, 144), p = geo.attributes.position, uv = geo.attributes.uv; for (let i = 0; i < p.count; i++) { const u = uv.getX(i), v = 1 - uv.getY(i), k = high(u, v), r = 1 + .034 * k * k * (3 - 2 * k), q = at(u * 360 - 180, 90 - v * 180, r); p.setXYZ(i, q.x, q.y, q.z); } geo.computeVertexNormals();
-  // The first and the last column are the same line: give both the same light.
-  const nn = geo.attributes.normal; for (let y = 0; y <= 144; y++) { const a = y * 289, b = a + 288, q = new V(nn.getX(a) + nn.getX(b), nn.getY(a) + nn.getY(b), nn.getZ(a) + nn.getZ(b)).normalize(); for (const i of [a, b]) nn.setXYZ(i, q.x, q.y, q.z); }
-  const map = new THREE.CanvasTexture(skin); map.colorSpace = THREE.SRGBColorSpace; map.anisotropy = 4; const globe = new THREE.Mesh(geo, new THREE.MeshStandardMaterial({ map, roughness: .7 })); g.add(globe);
-  for (const [lon, lat] of PEAKS) { const k = new Group(), h = .075 + (Math.abs(lon * 7 + lat) % 5) * .008; add(k, cone(.036, h, 6), '#8d7f86', 0, h / 2); add(k, cone(.0165, h * .45, 6), '#ffffff', 0, h * .785); g.add(stand(k, lon, lat, 1.028)); }
-  for (const [lon, lat] of TREES) for (let i = 0; i < 3; i++) { const k = new Group(), cold = lat > 40; add(k, tube(.004, .004, .02, 5), '#8a5a3b', 0, .01); if (cold) add(k, cone(.016, .046, 7), '#1f7a4a', 0, .04); else add(k, ball(.017, 8), '#23864a', 0, .032); const a = lon + [0, 3.4, 1.2][i] / Math.cos(lat * Math.PI / 180), b = lat + [0, .6, -2.8][i]; if (landAt(a, b)) g.add(stand(k, a, b, 1.028)); }
-  // Clouds and a small plane go round by themselves.
-  const sky = new Group(), white = mat('#ffffff', { roughness: 1 }); for (const [lon, lat, z] of [[-30, 35, 1], [60, -18, .9], [150, 28, 1.1], [-120, -12, 1], [10, -45, .8], [-75, 58, .7]]) { const k = new Group(); for (const [x, y, w, r] of [[0, 0, 0, .06], [.065, -.008, .01, .044], [-.062, -.01, 0, .046], [.02, -.005, .05, .04]]) add(k, ball(r * z, 12), white, x * z, y * z, w * z); k.children.forEach(o => { o.scale.y = .62; }); sky.add(stand(k, lon, lat, 1.17)); } g.add(sky);
-  const air = new Group(), pl = new Group(); air.rotation.set(.5, 0, .55); air.add(pl); pl.position.x = 1.2; const body = add(pl, new THREE.CapsuleGeometry(.021, .1, 4, 10), '#ffffff'); body.rotation.x = Math.PI / 2; add(pl, box(.008, .19, .035), '#ff6a55', 0, 0, .005); add(pl, box(.008, .075, .02), '#ff6a55', 0, 0, -.06); add(pl, box(.04, .006, .025), '#ff6a55', .022, 0, -.06); g.add(air);
-  const pin = new Group(); add(pin, cone(.03, .1, 12), '#ff4d5e', 0, .05, 0, o => { o.rotation.x = Math.PI; }); add(pin, ball(.045, 14), '#ff4d5e', 0, .12); add(pin, ball(.018, 10), '#ffffff', 0, .125, .034); pin.visible = false; g.add(pin);
-  return { g, globe, sky, air, pin };
+// ----- the Earth: pictures from space (NASA), lit by a sun of our own -----
+const SUN = new V(-.62, .42, .66).normalize();
+const shot = (url, srgb) => new Promise((ok, no) => new THREE.TextureLoader().load(url, (t) => { t.wrapS = THREE.RepeatWrapping; t.anisotropy = 8; t.colorSpace = THREE.NoColorSpace; ok(t); }, undefined, no));
+const VERT = 'varying vec2 vUv;varying vec3 vN,vP,vE,vS;void main(){vUv=uv;vN=normalize(normalMatrix*normal);vec4 p=modelViewMatrix*vec4(position,1.);vP=p.xyz;vE=normalize(normalMatrix*vec3(position.z,0.,-position.x)+1e-5);vS=normalize(normalMatrix*vec3(0.,1.,0.));gl_Position=projectionMatrix*p;}';
+const GROUND = `uniform sampler2D uDay,uNight,uCloud;uniform vec3 uSun;uniform float uTurn,uPx;varying vec2 vUv;varying vec3 vN,vP,vE,vS;
+float lum(vec3 c){return dot(c,vec3(.3,.59,.11));}float sea(vec3 c){return smoothstep(.02,.13,c.b-max(c.r,c.g*.82));}
+void main(){vec3 N=normalize(vN),V=normalize(-vP),L=uSun,c=texture2D(uDay,vUv).rgb;float w=sea(c);
+// The shaded relief of the picture also tilts the ground a little, so that mountains catch the light.
+vec2 d=vec2(uPx,uPx*2.);float hx=lum(texture2D(uDay,vUv+vec2(d.x,0.)).rgb)-lum(texture2D(uDay,vUv-vec2(d.x,0.)).rgb),hy=lum(texture2D(uDay,vUv+vec2(0.,d.y)).rgb)-lum(texture2D(uDay,vUv-vec2(0.,d.y)).rgb);vec3 E=normalize(vE),S=normalize(cross(N,E));vec3 M=normalize(N-(E*hx+S*hy)*1.1*(1.-w));
+float sun=dot(N,L),lit=smoothstep(-.10,.34,sun),rough=mix(max(dot(M,L),0.),max(sun,0.),w);
+vec3 day=pow(c,vec3(.92));day=mix(day,day*vec3(.82,1.02,1.18)+vec3(0.,.012,.045),w);
+float shade=texture2D(uCloud,vUv+vec2(uTurn-.004,.004)).r;vec3 col=day*(.30+1.02*rough)*(1.-.42*shade);
+vec3 H=normalize(L+V);col+=vec3(1.,.93,.78)*w*(pow(max(dot(N,H),0.),70.)*.55+pow(max(dot(N,H),0.),14.)*.12)*(1.-shade);
+vec3 n=texture2D(uNight,vUv).rgb;vec3 dark=day*vec3(.05,.075,.15)+pow(max(n-.10,0.),vec3(1.25))*vec3(2.6,2.0,1.15)*(1.-.6*shade);
+col=mix(dark,col,lit);col=mix(col,col*vec3(1.16,.86,.66),smoothstep(.30,0.,abs(sun-.06))*.45*lit);
+float f=pow(1.-max(dot(N,V),0.),2.6);col+=vec3(.30,.62,1.)*f*(.12+.95*smoothstep(-.25,.5,sun));gl_FragColor=vec4(col,1.);}`;
+const CLOUD = `uniform sampler2D uCloud;uniform vec3 uSun;varying vec2 vUv;varying vec3 vN,vP;void main(){vec3 N=normalize(vN),V=normalize(-vP);float a=texture2D(uCloud,vUv).r,e=texture2D(uCloud,vUv+vec2(-.0022,.0022)).r,s=dot(N,uSun),l=smoothstep(-.12,.4,s);vec3 c=mix(vec3(.10,.13,.22),mix(vec3(.80,.86,.95),vec3(1.),clamp(.72+(a-e)*2.2,0.,1.)),l);a*=.93*smoothstep(0.,.22,dot(N,V))*mix(.35,1.,l);gl_FragColor=vec4(c*a,a);}`;
+const AIR = `uniform vec3 uSun;varying vec3 vN,vP;void main(){vec3 N=normalize(vN),V=normalize(-vP);float r=clamp(-dot(N,V)/.44,0.,1.),a=pow(r,2.4)*(.16+.95*smoothstep(-.45,.55,dot(N,uSun)));gl_FragColor=vec4(vec3(.36,.68,1.)*a,a*.75);}`;
+function earth(coarse) {
+  const g = new Group(), U = { uDay: { value: null }, uNight: { value: null }, uCloud: { value: null }, uSun: { value: SUN }, uTurn: { value: 0 }, uPx: { value: 1 / 2048 } }, own = (f, o) => new THREE.ShaderMaterial({ uniforms: U, vertexShader: VERT, fragmentShader: f, ...o }), blend = { transparent: true, depthWrite: false, blending: THREE.CustomBlending, blendSrc: THREE.OneFactor, blendDst: THREE.OneMinusSrcAlphaFactor, blendSrcAlpha: THREE.OneFactor, blendDstAlpha: THREE.OneMinusSrcAlphaFactor };
+  // The first column of the maps is 180 degrees west.
+  const round = (r, n) => { const q = new THREE.SphereGeometry(r, n, n / 2); q.rotateY(-Math.PI / 2); return q; }, globe = new THREE.Mesh(round(1, 128), own(GROUND)), sky = new THREE.Mesh(round(1.012, 96), own(CLOUD, blend)), halo = new THREE.Mesh(round(1.10, 96), own(AIR, { ...blend, side: THREE.BackSide })); g.add(globe, sky, halo);
+  const air = new Group(), pl = new Group(); air.rotation.set(.5, 0, .55); air.add(pl); pl.position.x = 1.07; pl.scale.setScalar(.42); const body = add(pl, new THREE.CapsuleGeometry(.021, .1, 4, 10), '#ffffff'); body.rotation.x = Math.PI / 2; add(pl, box(.008, .19, .035), '#ff6a55', 0, 0, .005); add(pl, box(.008, .075, .02), '#ff6a55', 0, 0, -.06); add(pl, box(.04, .006, .025), '#ff6a55', .022, 0, -.06); g.add(air);
+  const pin = new Group(); add(pin, cone(.03, .1, 16), '#ff4d5e', 0, .05, 0, o => { o.rotation.x = Math.PI; }); add(pin, ball(.045, 20), '#ff4d5e', 0, .12); add(pin, ball(.02, 12), '#ffffff', 0, .125, .034); pin.visible = false; g.add(pin);
+  // A small copy of the map tells land from water when somebody taps.
+  let bits = null; const read = (img) => { const c = document.createElement('canvas'); c.width = 1024; c.height = 512; const q = c.getContext('2d', { willReadFrequently: true }); q.drawImage(img, 0, 0, 1024, 512); bits = q.getImageData(0, 0, 1024, 512).data; };
+  const wet = (lon, lat) => { if (!bits) return !landAt(lon, lat); const i = (clamp(Math.floor((90 - lat) / 180 * 512), 0, 511) * 1024 + ((Math.floor((lon + 180) / 360 * 1024) % 1024) + 1024) % 1024) * 4, r = bits[i], v = bits[i + 1], b = bits[i + 2]; return b - Math.max(r, v * .82) > 14; };
+  const ready = Promise.all([shot('img/earth-2k.webp'), shot('img/earth-night.webp'), shot('img/earth-clouds.webp')]).then(([d, n, c]) => { U.uDay.value = d; U.uNight.value = n; U.uCloud.value = c; read(d.image); });
+  // The sharp map comes when somebody looks at the Earth alone.
+  let sharp = null; const fine = () => { if (sharp || coarse || navigator.connection?.saveData) return; sharp = ready.then(() => shot('img/earth-4k.webp')).then((t) => { const old = U.uDay.value; U.uDay.value = t; U.uPx.value = 1 / 4096; old.dispose(); }).catch(() => { sharp = null; }); };
+  return { g, globe, sky, air, pin, U, ready, fine, wet };
 }
 
 // ----- five eras on a turning island -----
@@ -63,33 +67,36 @@ function times() {
   const sets = ERAS.map((e) => { const s = new Group(), mv = []; e.make(s, mv); s.visible = false; isle.add(s); return { s, mv, st: { act: 0 } }; }); return { g, isle, top, sets };
 }
 
+// The sights of the five eras on the edge of the planet, for the welcome page. The place on top stays free for the cat.
+function sights() { const g = new Group(), mv = []; for (const [i, turn, k] of [[0, -36, .24], [1, -58, .22], [4, 21, .25], [2, 43, .22], [3, 68, .2], [2, -84, .2]]) { const s = new Group(), a = turn * Math.PI / 180, own = []; ERAS[i].make(s, own); s.position.set(Math.sin(a) * .992, Math.cos(a) * .992, 0); s.rotation.z = -a; s.scale.setScalar(k); s.traverse(o => { o.castShadow = o.receiveShadow = false; }); g.add(s); mv.push([own, { act: 0 }]); } g.visible = false; return { g, mv }; }
+
 export class Worlds {
-  constructor(canvas) {
+  constructor(canvas, opt = {}) {
     this.c = canvas; const R = this.R = new THREE.WebGLRenderer({ canvas, alpha: true, antialias: true, powerPreference: 'high-performance' }); R.setClearColor(0, 0); R.autoClear = false; R.shadowMap.enabled = true; R.shadowMap.type = THREE.PCFSoftShadowMap; this.t = 0; this.on = {}; this.size();
     // az, el: how it is turned. vaz: swing after letting go. box: where on the page. big: how much of it shows.
-    this.w = { geo: { ...earth(), az: -.35, el: .32, vaz: 0, fov: 24, dist: 6.2 }, hist: { ...times(), az: -.62, el: .30, vaz: 0, fov: 24, dist: 5.75, era: 0, turn: 0 } };
+    this.w = { geo: { ...earth(opt.coarse), az: -.35, el: .32, vaz: 0, fov: 24, dist: 5.9, zoom: 1, zG: 1 }, hist: { ...times(), az: -.62, el: .30, vaz: 0, fov: 24, dist: 5.75, era: 0, turn: 0 } };
     for (const [k, w] of Object.entries(this.w)) { w.k = k; w.scene = new THREE.Scene(); w.scene.add(w.g); const l = lights(w.scene); if (k === 'hist') { l.castShadow = true; l.shadow.mapSize.set(1024, 1024); const c = l.shadow.camera; c.left = c.bottom = -1.5; c.right = c.top = 1.5; c.far = 9; l.shadow.normalBias = .02; l.shadow.radius = 4; } w.cam = new THREE.PerspectiveCamera(w.fov, 1, 1, 20); w.box = { x: 0, y: 0, s: 0 }; w.a = 0; }
-    this.w.hist.sets[0].s.visible = true;
+    this.w.geo.rim = sights(); this.w.geo.scene.add(this.w.geo.rim.g); this.w.hist.sets[0].s.visible = true; this.ready = this.w.geo.ready;
   }
   size() { const w = this.c.clientWidth || innerWidth, h = this.c.clientHeight || innerHeight; if (w === this.W && h === this.H) return; this.W = w; this.H = h; this.R.setPixelRatio(Math.min(2, devicePixelRatio || 1)); this.R.setSize(w, h, false); }
   // Jumps to an era: the island turns once and the scenery changes behind its back.
   era(n) { const w = this.w.hist; if (n === w.era) return; w.dir = Math.sign(n - w.era); w.era = n; w.turn = calm.matches ? .001 : 1; w.swap = false; if (calm.matches) this.swap(w); }
   swap(w) { w.swap = true; w.sets.forEach((s, i) => { s.s.visible = i === w.era; s.st.act = 0; }); w.top.material.color.set(ERAS[w.era].ground); }
-  ray(k, x, y) { const w = this.w[k], b = w.box, r = new THREE.Raycaster(); const wide = k === 'hist'; r.setFromCamera(wide ? new THREE.Vector2((x - b.x) / b.s - .5, 1 - (y - b.y + b.s) / b.s) : new THREE.Vector2((x - b.x) / b.s * 2 - 1, 1 - (y - b.y) / b.s * 2), w.cam); return r; }
+  ray(k, x, y) { const w = this.w[k], b = w.box, r = new THREE.Raycaster(); const wide = k === 'hist'; r.setFromCamera(k === 'geo' ? new THREE.Vector2((x - b.x + b.s) / b.s / 1.5 - 1, 1 - (y - b.y + b.s) / b.s / 1.5) : wide ? new THREE.Vector2((x - b.x) / b.s - .5, 1 - (y - b.y + b.s) / b.s) : new THREE.Vector2((x - b.x) / b.s * 2 - 1, 1 - (y - b.y) / b.s * 2), w.cam); return r; }
   // Which place of the Earth was touched.
-  place(x, y) { const w = this.w.geo, h = this.ray('geo', x, y).intersectObject(w.globe)[0]; if (!h) return null; const p = w.g.worldToLocal(h.point.clone()).normalize(), lat = Math.asin(p.y) * 180 / Math.PI, lon = Math.atan2(p.x, p.z) * 180 / Math.PI; stand(w.pin, lon, lat, landAt(lon, lat) ? 1.03 : 1); w.pin.visible = true; w.drop = 1; return placeAt(lon, lat); }
+  place(x, y) { const w = this.w.geo, h = this.ray('geo', x, y).intersectObject(w.globe)[0]; if (!h) return null; const p = w.g.worldToLocal(h.point.clone()).normalize(), lat = Math.asin(p.y) * 180 / Math.PI, lon = Math.atan2(p.x, p.z) * 180 / Math.PI; stand(w.pin, lon, lat, 1); w.pin.visible = true; w.drop = 1; return nameAt(lon, lat, w.wet); }
   // Touching the island sets the era in motion.
   poke(x, y) { const w = this.w.hist; if (!this.ray('hist', x, y).intersectObject(w.isle, true).some(h => h.object.visible) || w.turn) return false; const s = w.sets[w.era]; if (s.st.act) return false; s.st.act = 1; w.hop = 1; return true; }
   frame(dt) {
     this.t += dt; this.size(); const R = this.R, G = this.w.geo, T = this.w.hist, still = calm.matches; R.setScissorTest(false); R.clear();
-    if (!still) { G.sky.rotation.y += dt * .05; G.air.rotation.y += dt * .5; } if (G.drop) { G.drop = Math.max(0, G.drop - dt * 2.6); const n = G.pin.position.clone().normalize(); G.pin.position.copy(n.multiplyScalar((landAt(...this.ll(G.pin)) ? 1.03 : 1) + (still ? 0 : G.drop ** 2 * .5))); }
+    if (!still) { G.sky.rotation.y += dt * .008; G.air.rotation.y += dt * .14; } if (G.drop) { G.drop = Math.max(0, G.drop - dt * 2.6); const n = G.pin.position.clone().normalize(); G.pin.position.copy(n.multiplyScalar(1 + (still ? 0 : G.drop ** 2 * .5))); }
+    G.U.uTurn.value = -G.sky.rotation.y / TAU; G.zoom += (G.zG - G.zoom) * (1 - Math.exp(-dt * 9)); G.pin.scale.setScalar(1 / Math.sqrt(G.zoom));
     if (T.turn) { T.turn = Math.max(0, T.turn - dt * 1.25); const u = 1 - T.turn, e = u * u * (3 - 2 * u); if (u > .5 && !T.swap) this.swap(T); T.isle.rotation.y = T.dir * e * TAU; const q = Math.abs(u - .5) * 2; T.sets.forEach(s => s.s.scale.setScalar(.15 + .85 * Math.min(1, q * q * 1.15))); if (!T.turn) { T.isle.rotation.y = 0; T.sets.forEach(s => s.s.scale.setScalar(1)); } }
     T.hop = Math.max(0, (T.hop || 0) - dt * 1.7); if (!still) { const s = Math.sin((1 - T.hop) * Math.PI * 3) * T.hop * .09; T.isle.scale.set(1 + s, 1 - s, 1 + s); T.isle.position.y = -.45 + Math.sin(this.t * 1.1) * .012; }
-    const cur = T.sets[T.era]; if (cur.st.act) cur.st.act = Math.max(0, cur.st.act - dt / 3.6); for (const f of cur.mv) f(this.t, dt, cur.st);
-    for (const w of [G, T]) { w.vaz *= Math.exp(-dt * 2.2); w.az += w.vaz * dt + (w.held || still ? 0 : dt * (w.k === 'geo' ? .16 : .10) * (w.slow ?? 1)); w.a += ((w.show ? 1 : 0) - w.a) * (still ? 1 : 1 - Math.exp(-dt * 11)); const b = w.box; if (w.a < .02 || b.s < 4) continue;
-      const s = b.s * w.a, x = b.x + (b.s - s) / 2, y = b.y + (b.s - s) / 2; const d = w.dist, ce = Math.cos(w.el); if (w.k === 'geo') { w.g.rotation.set(w.el, w.az, 0, 'XYZ'); w.cam.position.set(0, 0, d); } else { w.g.rotation.y = w.az; w.cam.position.set(0, Math.sin(w.el) * d, ce * d); } w.cam.lookAt(0, 0, 0); // The island gets twice the room, so that the rocket can leave the square.
-       w.scene.updateMatrixWorld(); if (w.k === 'hist') { w.cam.setViewOffset(1, 1, -.5, -1, 2, 2); R.setViewport(x - s / 2, this.H - y - s, s * 2, s * 2); } else R.setViewport(x, this.H - y - s, s, s); R.render(w.scene, w.cam); }
+    const cur = T.sets[T.era]; if (cur.st.act) cur.st.act = Math.max(0, cur.st.act - dt / 3.6); for (const f of cur.mv) f(this.t, dt, cur.st); if (G.rim.g.visible) { if (!still) G.rim.g.rotation.z = Math.sin(this.t * .4) * .022; for (const [l, st] of G.rim.mv) for (const f of l) f(this.t, dt, st); }
+    for (const w of [G, T]) { w.vaz *= Math.exp(-dt * 2.2); w.az += w.vaz * dt + (w.held || still ? 0 : dt * (w.k === 'geo' ? .09 / w.zoom : .10) * (w.slow ?? 1)); w.a += ((w.show ? 1 : 0) - w.a) * (still ? 1 : 1 - Math.exp(-dt * 11)); const b = w.box; if (w.a < .02 || b.s < 4) continue;
+      const s = b.s * w.a, x = b.x + (b.s - s) / 2, y = b.y + (b.s - s) / 2; if (y - s > this.H || y + s * 2 < 0) continue; const d = w.dist, ce = Math.cos(w.el); if (w.k === 'geo') { w.g.rotation.set(w.el, w.az, 0, 'XYZ'); w.cam.zoom = w.zoom; w.cam.updateProjectionMatrix(); w.cam.position.set(0, 0, d); } else { w.g.rotation.y = w.az; w.cam.position.set(0, Math.sin(w.el) * d, ce * d); } w.cam.lookAt(0, 0, 0); // The island gets twice the room, so that the rocket can leave the square; the Earth three times, for coming closer.
+       w.scene.updateMatrixWorld(); if (w.k === 'hist') { w.cam.setViewOffset(1, 1, -.5, -1, 2, 2); R.setViewport(x - s / 2, this.H - y - s, s * 2, s * 2); } else { w.cam.setViewOffset(1, 1, -1, -1, 3, 3); R.setViewport(x - s, this.H - y - s * 2, s * 3, s * 3); } R.render(w.scene, w.cam); }
   }
-  ll(o) { const p = o.position.clone().normalize(); return [Math.atan2(p.x, p.z) * 180 / Math.PI, Math.asin(p.y) * 180 / Math.PI]; }
   end() { this.R.dispose(); this.R.forceContextLoss(); }
 }

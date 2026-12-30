@@ -286,7 +286,7 @@ div.pin{pointer-events:none;min-height:28px;padding:4px 10px;font-size:13.5px}
   .duo div:nth-child(1){text-align:right}
 }
 @media (max-height:520px) and (min-aspect-ratio:5/4){
-  .sp{width:46px;height:46px}#species{gap:7px}#top{padding-top:12px}#tabs{top:12px;height:48px}.tab{font-size:14px;padding:0 10px 0 8px}#name{font-size:28px}#latin{font-size:14px}
+  .sp{width:46px;height:46px}#species{gap:7px}#top{padding-top:12px}#tabs{top:12px;height:48px}.tab{font-size:14px;padding:0 10px 0 8px}.tab[data-m]:not([aria-current=true])>span:last-child{position:absolute;clip-path:inset(50%);width:1px;overflow:hidden}#name{font-size:28px}#latin{display:none}
   .wonder{width:46px;padding:0}.wonder span{position:absolute;left:-999em}.wonder svg.ic{margin:0}[data-sheet]:not([data-mode=compare]) #tools{display:none}[data-sheet]:not([data-mode=compare]) #panel{right:calc(min(390px,36vw) + 30px)}
   #panel{bottom:10px}#sheet{bottom:10px;max-height:calc(100vh - 80px);padding:12px 16px}#layers,#tools{max-width:400px}#layers{height:48px}.knob{height:38px}
 }
